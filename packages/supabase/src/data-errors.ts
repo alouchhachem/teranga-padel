@@ -63,6 +63,15 @@ const sport = (value: string) => (isSportId(value) ? `@core.sports.${value}.inli
  * Les `%` de Postgres deviennent des groupes ; `params` les nomme (et les convertit si besoin).
  */
 const SQL_MESSAGES: { pattern: RegExp; key: string; params?: (match: RegExpExecArray) => Record<string, string | number> }[] = [
+  // Classement ASPS
+  { pattern: /^Place (\d+) hors du tournoi \((\d+) paires\)\.$/, key: "rankOutside", params: (m) => ({ place: Number(m[1]), pairs: Number(m[2]) }) },
+  { pattern: /^Un tournoi dames ne compte que des joueuses\.$/, key: "womenOnly" },
+  { pattern: /^Réservé à l'ASPS\.$/, key: "aspsOnly" },
+  { pattern: /^Tournoi introuvable ou déjà envoyé\.$/, key: "rankingSubmitted" },
+  { pattern: /^Tournoi introuvable ou déjà validé\.$/, key: "rankingValidated" },
+  { pattern: /^Votre compte est déjà relié à une fiche du classement\.$/, key: "accountLinked" },
+  { pattern: /^Cette fiche est déjà reliée à un compte\.$/, key: "playerLinked" },
+  { pattern: /^Demande introuvable ou déjà traitée\.$/, key: "claimResolved" },
   { pattern: /^Le propriétaire du tournoi ne peut pas être changé\.$/, key: "ownerLocked" },
   { pattern: /^Le sport ne peut plus être changé : le tournoi a déjà des tableaux\.$/, key: "sportLocked" },
   { pattern: /^Un tableau sort des nouvelles dates du tournoi : modifiez d'abord sa période\.$/, key: "drawOutsideDates" },

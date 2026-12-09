@@ -2225,7 +2225,15 @@
       "reminderTeamsCount": "Choisissez entre 1 et 200 équipes à relancer.",
       "paymentInstructionsTooLong": "« Comment payer » : 500 caractères au plus.",
       "paymentDeadlineInvalid": "Date limite de paiement invalide.",
-      "reminderStageUnknown": "Relance automatique inconnue."
+      "reminderStageUnknown": "Relance automatique inconnue.",
+      "rankOutside": "Place {place} hors du tournoi ({pairs} paires).",
+      "womenOnly": "Un tournoi dames ne compte que des joueuses.",
+      "aspsOnly": "Réservé à l'ASPS.",
+      "rankingSubmitted": "Tournoi introuvable ou déjà envoyé.",
+      "rankingValidated": "Tournoi introuvable ou déjà validé.",
+      "accountLinked": "Votre compte est déjà relié à une fiche du classement.",
+      "playerLinked": "Cette fiche est déjà reliée à un compte.",
+      "claimResolved": "Demande introuvable ou déjà traitée."
     },
     "score": {
       "chooseWalkover": "Choisissez l'équipe déclarée forfait.",

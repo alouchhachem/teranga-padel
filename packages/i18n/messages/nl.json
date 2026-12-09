@@ -2225,7 +2225,15 @@
       "reminderTeamsCount": "Kies tussen 1 en 200 teams.",
       "paymentInstructionsTooLong": "‘Zo betaal je’: hoogstens 500 tekens.",
       "paymentDeadlineInvalid": "Ongeldige uiterste betaaldatum.",
-      "reminderStageUnknown": "Onbekende automatische herinnering."
+      "reminderStageUnknown": "Onbekende automatische herinnering.",
+      "rankOutside": "Plaats {place} valt buiten het toernooi ({pairs} paren).",
+      "womenOnly": "Een damestoernooi telt alleen speelsters.",
+      "aspsOnly": "Voorbehouden aan de ASPS.",
+      "rankingSubmitted": "Toernooi niet gevonden of al ingediend.",
+      "rankingValidated": "Toernooi niet gevonden of al gevalideerd.",
+      "accountLinked": "Je account is al gekoppeld aan een ranglijstprofiel.",
+      "playerLinked": "Dit profiel is al aan een account gekoppeld.",
+      "claimResolved": "Verzoek niet gevonden of al behandeld."
     },
     "score": {
       "chooseWalkover": "Kies het team dat forfait geeft.",

@@ -2225,7 +2225,15 @@
       "reminderTeamsCount": "Wähle zwischen 1 und 200 Teams.",
       "paymentInstructionsTooLong": "„So bezahlst du“: höchstens 500 Zeichen.",
       "paymentDeadlineInvalid": "Ungültige Zahlungsfrist.",
-      "reminderStageUnknown": "Unbekannte automatische Erinnerung."
+      "reminderStageUnknown": "Unbekannte automatische Erinnerung.",
+      "rankOutside": "Platz {place} liegt außerhalb des Turniers ({pairs} Paare).",
+      "womenOnly": "Ein Damenturnier umfasst nur Spielerinnen.",
+      "aspsOnly": "Der ASPS vorbehalten.",
+      "rankingSubmitted": "Turnier nicht gefunden oder bereits eingereicht.",
+      "rankingValidated": "Turnier nicht gefunden oder bereits bestätigt.",
+      "accountLinked": "Ihr Konto ist bereits mit einem Ranglisteneintrag verknüpft.",
+      "playerLinked": "Dieser Eintrag ist bereits mit einem Konto verknüpft.",
+      "claimResolved": "Anfrage nicht gefunden oder bereits bearbeitet."
     },
     "score": {
       "chooseWalkover": "Wählen Sie das Team, das nicht antritt.",

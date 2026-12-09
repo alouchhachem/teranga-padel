@@ -2225,7 +2225,15 @@
       "reminderTeamsCount": "Elige entre 1 y 200 equipos.",
       "paymentInstructionsTooLong": "«Cómo pagar»: 500 caracteres como máximo.",
       "paymentDeadlineInvalid": "Fecha límite de pago no válida.",
-      "reminderStageUnknown": "Recordatorio automático desconocido."
+      "reminderStageUnknown": "Recordatorio automático desconocido.",
+      "rankOutside": "El puesto {place} está fuera del torneo ({pairs} parejas).",
+      "womenOnly": "Un torneo femenino solo incluye jugadoras.",
+      "aspsOnly": "Reservado a la ASPS.",
+      "rankingSubmitted": "Torneo no encontrado o ya enviado.",
+      "rankingValidated": "Torneo no encontrado o ya validado.",
+      "accountLinked": "Tu cuenta ya está vinculada a una ficha de la clasificación.",
+      "playerLinked": "Esta ficha ya está vinculada a una cuenta.",
+      "claimResolved": "Solicitud no encontrada o ya tramitada."
     },
     "score": {
       "chooseWalkover": "Elige el equipo que no se presenta.",

@@ -2225,7 +2225,15 @@
       "reminderTeamsCount": "Wybierz od 1 do 200 drużyn.",
       "paymentInstructionsTooLong": "„Jak zapłacić”: najwyżej 500 znaków.",
       "paymentDeadlineInvalid": "Nieprawidłowy termin płatności.",
-      "reminderStageUnknown": "Nieznane automatyczne przypomnienie."
+      "reminderStageUnknown": "Nieznane automatyczne przypomnienie.",
+      "rankOutside": "Miejsce {place} jest poza turniejem ({pairs} par).",
+      "womenOnly": "Turniej kobiet obejmuje tylko zawodniczki.",
+      "aspsOnly": "Zarezerwowane dla ASPS.",
+      "rankingSubmitted": "Nie znaleziono turnieju lub już został wysłany.",
+      "rankingValidated": "Nie znaleziono turnieju lub już został zatwierdzony.",
+      "accountLinked": "Twoje konto jest już powiązane z wpisem w rankingu.",
+      "playerLinked": "Ten wpis jest już powiązany z kontem.",
+      "claimResolved": "Nie znaleziono prośby lub została już rozpatrzona."
     },
     "score": {
       "chooseWalkover": "Wybierz drużynę, która oddaje mecz walkowerem.",

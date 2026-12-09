@@ -2225,7 +2225,15 @@
       "reminderTeamsCount": "Choose between 1 and 200 teams to remind.",
       "paymentInstructionsTooLong": "“How to pay”: 500 characters max.",
       "paymentDeadlineInvalid": "Invalid payment deadline.",
-      "reminderStageUnknown": "Unknown automatic reminder."
+      "reminderStageUnknown": "Unknown automatic reminder.",
+      "rankOutside": "Place {place} is outside the tournament ({pairs} pairs).",
+      "womenOnly": "A women's tournament only includes women players.",
+      "aspsOnly": "Reserved for the ASPS.",
+      "rankingSubmitted": "Tournament not found or already submitted.",
+      "rankingValidated": "Tournament not found or already validated.",
+      "accountLinked": "Your account is already linked to a ranking entry.",
+      "playerLinked": "This ranking entry is already linked to an account.",
+      "claimResolved": "Request not found or already handled."
     },
     "score": {
       "chooseWalkover": "Choose the team that gives a walkover.",
