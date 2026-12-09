@@ -36,7 +36,7 @@ import { getEntryFees, type PublicEntryFees, type PublicTournamentData } from '@
 import { useRouter } from 'expo-router';
 import * as WebBrowser from 'expo-web-browser';
 import { useEffect, useState } from 'react';
-import { Image, Linking, Pressable, ScrollView, Text, View } from 'react-native';
+import { Linking, Pressable, ScrollView, Text, View } from 'react-native';
 import { useTranslations } from 'use-intl';
 
 import { PublicPartners } from '@/components/sponsors/public-partners';
@@ -423,7 +423,6 @@ export function InfosSection({ data }: { data: PublicTournamentData }) {
     };
   }, [data.publicSlug]);
   const feeDraws = fees ? data.board.draws.filter((d) => fees.fees[d.id]) : [];
-  const tm = useTranslations('tournamentMedia');
   const i18n = useCoreI18n();
   const { board, page } = data;
   const contact = contactLink(page.contact);
@@ -432,18 +431,8 @@ export function InfosSection({ data }: { data: PublicTournamentData }) {
   const same = firsts.every((f) => f === firsts[0]) && lasts.every((l) => l === lasts[0]);
   const hours = board.days.length ? t(same ? 'hours' : 'hoursRange', { from: minutesToTime(Math.min(...firsts)), to: minutesToTime(Math.max(...lasts)) }) : null;
   const open = (url: string) => (url.startsWith('http') ? WebBrowser.openBrowserAsync(url) : Linking.openURL(url)).catch(() => {});
-  const poster = data.media.poster;
   return (
     <>
-      {poster && (
-        <Pressable
-          accessibilityRole="imagebutton"
-          accessibilityLabel={tm('posterAlt', { tournament: board.tournament.name })}
-          onPress={() => open(poster.url)}
-          style={[styles.poster, { aspectRatio: poster.width / poster.height }, poster.orientation === 'portrait' && styles.posterPortrait]}>
-          <Image source={{ uri: poster.url }} resizeMode="contain" style={styles.posterImage} />
-        </Pressable>
-      )}
       {!!page.description && <Text style={styles.description}>{page.description}</Text>}
       {page.sections.infos && (
         <View style={styles.card}>
@@ -558,9 +547,6 @@ const useStyles = createThemedStyles((c) => ({
   bracketShare: { position: 'absolute', right: 4, bottom: 4 },
   ts: { minWidth: 44, paddingVertical: 3, borderRadius: 10, backgroundColor: c.accent, color: c.onAccent, textAlign: 'center', fontFamily: fontFamily.display, fontSize: 13, overflow: 'hidden' },
   description: { fontFamily: fontFamily.body, fontSize: 15, lineHeight: 22, color: c.text },
-  poster: { width: '100%', borderRadius: 18, overflow: 'hidden', backgroundColor: c.card, alignSelf: 'center' },
-  posterPortrait: { width: '86%' },
-  posterImage: { width: '100%', height: '100%' },
   info: { paddingVertical: 12, paddingHorizontal: 14, gap: 2 },
   link: { marginTop: 6, fontFamily: fontFamily.bodySemiBold, fontSize: 14, color: c.accent },
 }));

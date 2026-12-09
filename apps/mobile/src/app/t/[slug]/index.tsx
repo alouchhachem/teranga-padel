@@ -19,7 +19,7 @@ import { followTournament, getDataErrorMessage, type GalleryData, type Predictio
 import * as Clipboard from 'expo-clipboard';
 import { useLocalSearchParams, useRouter, type Href } from 'expo-router';
 import { useCallback, useMemo, useState } from 'react';
-import { Modal, Pressable, ScrollView, Share, Text, View } from 'react-native';
+import { Image, Linking, Modal, Pressable, ScrollView, Share, Text, View } from 'react-native';
 import Svg, { Path, Rect } from 'react-native-svg';
 import { useTranslations } from 'use-intl';
 
@@ -141,6 +141,7 @@ function Page({ data: loaded, slug, today, refresh, offline }: { data: PublicTou
   const [followError, setFollowError] = useState<string | null>(null);
   const [askSignIn, setAskSignIn] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
+  const tm = useTranslations('tournamentMedia');
   const tabs = publicTabs(page, { predictions: data.predictions.enabled && data.predictions.draws.length > 0, photos: data.gallery.enabled });
   // `?onglet=pronostics` / `?onglet=photos` : retour sur l'onglet après la connexion.
   const wanted: PublicTab | null = onglet === 'pronostics' ? 'predictions' : onglet === 'photos' ? 'photos' : null;
@@ -200,6 +201,15 @@ function Page({ data: loaded, slug, today, refresh, offline }: { data: PublicTou
               </Text>
             </View>
           </View>
+          {data.media.poster && (
+            <Pressable
+              accessibilityRole="imagebutton"
+              accessibilityLabel={tm('posterAlt', { tournament: board.tournament.name })}
+              onPress={() => data.media.poster && Linking.openURL(data.media.poster.url).catch(() => {})}
+              style={[styles.poster, { aspectRatio: data.media.poster.width / data.media.poster.height }]}>
+              <Image source={{ uri: data.media.poster.url }} resizeMode="cover" style={styles.posterImage} />
+            </Pressable>
+          )}
           {data.sponsorDisplay.header && <PresentedBy sponsors={data.sponsors} />}
           <View style={styles.badges}>
             {page.sections.results && live.length > 0 && (
@@ -412,6 +422,8 @@ const useStyles = createThemedStyles((c) => ({
   logo: { flex: 1, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 5 },
   logoText: { fontFamily: fontFamily.display, fontSize: 16, color: c.text },
   accent: { color: c.accent },
+  poster: { width: '100%', maxWidth: 520, alignSelf: 'center', borderRadius: 20, overflow: 'hidden', backgroundColor: c.card },
+  posterImage: { width: '100%', height: '100%' },
   header: { paddingHorizontal: 20, paddingBottom: 20, backgroundColor: c.backgroundDeep, gap: 12 },
   preview: { padding: 10, borderRadius: 12, backgroundColor: c.warningSurface, borderWidth: 1, borderColor: c.warningBorder, color: c.warning, fontFamily: fontFamily.body, fontSize: 13 },
   identity: { flexDirection: 'row', alignItems: 'center', gap: 14 },
