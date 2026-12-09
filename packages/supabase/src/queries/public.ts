@@ -280,7 +280,7 @@ export async function savePublicPage(
   const data = await rpc<{ public_page: Json; public_slug: string }[]>(
     supabase
       .from("tournaments")
-      .update({ public_page: parsed.data as unknown as Json, public_slug: parsedSlug.data })
+      .update({ public_page: parsed.data as unknown as NonNullable<Json>, public_slug: parsedSlug.data })
       .eq("id", tournamentId)
       .select("public_page, public_slug"),
   );

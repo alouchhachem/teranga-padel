@@ -153,7 +153,7 @@ describe("couleurs et adresse", () => {
       expect(c.background).toMatch(/^#/);
     }
     expect(shareColors("craie").dark).toBe(false);
-    expect(shareColors("stade").textMuted).toBe("rgba(244, 241, 232, 0.72)");
+    expect(shareColors("stade").textMuted).toBe("rgba(242, 244, 238, 0.72)");
   });
   it("lien du tournoi sans https://", () => {
     expect(shareLink("open-du-lac")).toBe("tournaone.com/t/open-du-lac");

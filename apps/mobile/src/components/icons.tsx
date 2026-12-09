@@ -196,3 +196,14 @@ export function ShareIcon({ size = 20, color, strokeWidth = 2 }: IconProps) {
     </Svg>
   );
 }
+
+/** Classement (podium à trois marches). */
+export function PodiumIcon({ size = 22, color, strokeWidth = 2 }: IconProps) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24" fill="none">
+      <Path d="M9 20V8h6v12" {...common(color, strokeWidth)} />
+      <Path d="M3 20v-7h6M15 20v-5h6v5" {...common(color, strokeWidth)} />
+      <Path d="M2 20h20" {...common(color, strokeWidth)} />
+    </Svg>
+  );
+}

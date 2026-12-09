@@ -92,6 +92,7 @@ function ThemedApp() {
         <Stack.Screen name="auth/google" />
         <Stack.Screen name="apparence" />
         <Stack.Screen name="decouvrir" />
+        <Stack.Screen name="classement-asps" />
         <Stack.Screen name="t/[slug]/index" />
         <Stack.Screen name="t/[slug]/direct" />
         <Stack.Screen name="rejoindre/[code]" />

@@ -1288,7 +1288,10 @@
       "explore": "Explore",
       "create": "Organise a tournament",
       "alerts": "Alerts",
-      "profile": "Profile"
+      "profile": "Profile",
+      "tournaments": "Tournaments",
+      "ranking": "Ranking",
+      "calendar": "Calendar"
     },
     "alerts": {
       "title": "Alerts",
@@ -1304,7 +1307,8 @@
       "organized": "Tournaments I organise",
       "organizedEmpty": "You're not organising any tournament yet. Tap <strong>+</strong> at the bottom of the screen to create yours.",
       "seeAll": "See all ({count})",
-      "today": "Today {time}"
+      "today": "Today {time}",
+      "createTournament": "Create a tournament"
     },
     "profile": {
       "title": "Profile",
@@ -1327,6 +1331,42 @@
       "draft": "Draft",
       "toPublish": "to publish",
       "registeredTeams": "{count, plural, one {team registered} other {teams registered}}"
+    },
+    "ranking": {
+      "title": "Ranking",
+      "men": "Men",
+      "women": "Women",
+      "search": "Search a player",
+      "points": "{points, plural, one {# pt} other {# pts}}",
+      "rankOf": "{rank, selectordinal, one {#st} two {#nd} few {#rd} other {#th}} of {total}",
+      "myRank": "My ranking",
+      "evolutionNew": "New",
+      "evolutionUp": "▲ {count}",
+      "evolutionDown": "▼ {count}",
+      "evolutionSame": "=",
+      "tournaments": "{count, plural, one {# tournament} other {# tournaments}}",
+      "alsoIn": "Also ranked in the men's ranking: {rank, selectordinal, one {#st} two {#nd} few {#rd} other {#th}}",
+      "notLinkedTitle": "Find your ranking",
+      "notLinkedText": "Your account is not linked to an ASPS ranking entry yet. Your profile name must exactly match the ranking.",
+      "linkButton": "Link my account",
+      "linking": "Searching…",
+      "link_linked": "Your account is linked to your ranking entry.",
+      "link_already_linked": "Your account is already linked.",
+      "link_taken": "This entry is already linked to another account. Contact the ASPS.",
+      "link_ambiguous": "Several players share this name: the ASPS will review your request.",
+      "link_not_found": "No ranked player with this name. Check your profile name.",
+      "visitorTitle": "Official ASPS ranking",
+      "visitorText": "Create your account to see your player card.",
+      "empty": "No player found.",
+      "rules": "Best 7 results over a rolling 12 months · ties share the same rank",
+      "seeRanking": "See the ASPS ranking",
+      "rankLabel": "Rank"
+    },
+    "calendar": {
+      "title": "My upcoming matches",
+      "intro": "Your next matches in the tournaments you entered.",
+      "empty": "No upcoming match. Enter a tournament from the Tournaments tab.",
+      "unscheduled": "Time to be announced"
     }
   },
   "core": {
@@ -1683,15 +1723,15 @@
     "themes": {
       "auto": {
         "name": "Automatic",
-        "description": "Light: Chalk · Dark: Stadium green"
+        "description": "Night Court in light and dark mode"
       },
       "craie": {
         "name": "Chalk & turf",
-        "description": "Light · default theme"
+        "description": "Light"
       },
       "stade": {
-        "name": "Stadium green & lime",
-        "description": "Dark · neon energy"
+        "name": "Night Court",
+        "description": "Dark · default theme"
       },
       "petrole": {
         "name": "Petrol & mint",

@@ -105,7 +105,7 @@ export async function savePredictionSettings(
   if (!parsed.success) throw new DataError("invalid", parsed.error.issues[0]?.message ?? DATA_ERROR_MESSAGES.invalid);
   const { data, error } = await supabase
     .from("tournaments")
-    .update({ predictions: parsed.data as unknown as Json })
+    .update({ predictions: parsed.data as unknown as NonNullable<Json> })
     .eq("id", tournamentId)
     .select("predictions");
   if (error) throw toDataError(error);

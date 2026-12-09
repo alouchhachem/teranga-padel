@@ -4,7 +4,7 @@ import { useTranslations } from 'use-intl';
 import { TabBar } from '@/components/tab-bar';
 import { useTheme } from '@/theme';
 
-/** Espace connecté : barre d'onglets du bas (Accueil, Explorer, +, Alertes, Profil). */
+/** Espace connecté : barre d'onglets du bas (Tournois, Calendrier, Classement au centre, Profil) ; Alertes reste accessible depuis Tournois. */
 export default function AppTabsLayout() {
   const { colors } = useTheme();
   const t = useTranslations('mobile.tabs');
@@ -12,9 +12,9 @@ export default function AppTabsLayout() {
     <Tabs
       tabBar={(props) => <TabBar {...props} />}
       screenOptions={{ headerShown: false, sceneStyle: { backgroundColor: colors.background } }}>
-      <Tabs.Screen name="accueil" options={{ title: t('home') }} />
-      <Tabs.Screen name="explorer" options={{ title: t('explore') }} />
-      <Tabs.Screen name="creer" options={{ title: t('create') }} />
+      <Tabs.Screen name="accueil" options={{ title: t('tournaments') }} />
+      <Tabs.Screen name="calendrier" options={{ title: t('calendar') }} />
+      <Tabs.Screen name="classement" options={{ title: t('ranking') }} />
       <Tabs.Screen name="alertes" options={{ title: t('alerts') }} />
       <Tabs.Screen name="profil" options={{ title: t('profile') }} />
     </Tabs>

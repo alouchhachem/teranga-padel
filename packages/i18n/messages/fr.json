@@ -1288,7 +1288,10 @@
       "explore": "Explorer",
       "create": "Organiser un tournoi",
       "alerts": "Alertes",
-      "profile": "Profil"
+      "profile": "Profil",
+      "tournaments": "Tournois",
+      "ranking": "Classement",
+      "calendar": "Calendrier"
     },
     "alerts": {
       "title": "Alertes",
@@ -1304,7 +1307,8 @@
       "organized": "Tournois organisés",
       "organizedEmpty": "Vous n'organisez encore aucun tournoi. Touchez <strong>+</strong> en bas de l'écran pour créer le vôtre.",
       "seeAll": "Tout voir ({count})",
-      "today": "Auj. {time}"
+      "today": "Auj. {time}",
+      "createTournament": "Créer un tournoi"
     },
     "profile": {
       "title": "Profil",
@@ -1327,6 +1331,42 @@
       "draft": "Brouillon",
       "toPublish": "à publier",
       "registeredTeams": "{count, plural, one {équipe inscrite} other {équipes inscrites}}"
+    },
+    "ranking": {
+      "title": "Classement",
+      "men": "Messieurs",
+      "women": "Dames",
+      "search": "Rechercher un joueur",
+      "points": "{points, plural, one {# pt} other {# pts}}",
+      "rankOf": "{rank, selectordinal, one {#er} other {#e}} sur {total}",
+      "myRank": "Mon classement",
+      "evolutionNew": "Nouveau",
+      "evolutionUp": "▲ {count}",
+      "evolutionDown": "▼ {count}",
+      "evolutionSame": "=",
+      "tournaments": "{count, plural, one {# tournoi} other {# tournois}}",
+      "alsoIn": "Aussi classée chez les messieurs : {rank, selectordinal, one {#re} other {#e}}",
+      "notLinkedTitle": "Retrouvez votre classement",
+      "notLinkedText": "Votre compte n'est pas encore relié à une fiche du classement ASPS. Le nom de votre profil doit correspondre exactement à celui du classement.",
+      "linkButton": "Relier mon compte",
+      "linking": "Recherche…",
+      "link_linked": "Votre compte est relié à votre fiche.",
+      "link_already_linked": "Votre compte est déjà relié.",
+      "link_taken": "Cette fiche est déjà reliée à un autre compte. Contactez l'ASPS.",
+      "link_ambiguous": "Plusieurs joueurs portent ce nom : l'ASPS validera votre demande.",
+      "link_not_found": "Aucun joueur classé à ce nom. Vérifiez le nom de votre profil.",
+      "visitorTitle": "Classement officiel ASPS",
+      "visitorText": "Créez votre compte pour voir votre carte joueur.",
+      "empty": "Aucun joueur trouvé.",
+      "rules": "7 meilleurs résultats sur 12 mois glissants · ex æquo au même rang",
+      "seeRanking": "Voir le classement ASPS",
+      "rankLabel": "Rang"
+    },
+    "calendar": {
+      "title": "Mes matchs à venir",
+      "intro": "Vos prochains matchs dans les tournois où vous êtes engagé.",
+      "empty": "Aucun match à venir. Inscrivez-vous à un tournoi depuis l'onglet Tournois.",
+      "unscheduled": "Horaire à venir"
     }
   },
   "core": {
@@ -1683,15 +1723,15 @@
     "themes": {
       "auto": {
         "name": "Automatique",
-        "description": "Clair : Craie · Sombre : Vert stade"
+        "description": "Night Court, en clair comme en sombre"
       },
       "craie": {
         "name": "Craie & gazon",
-        "description": "Clair · thème par défaut"
+        "description": "Clair"
       },
       "stade": {
-        "name": "Vert stade & citron",
-        "description": "Sombre · énergie fluo"
+        "name": "Night Court",
+        "description": "Sombre · thème par défaut"
       },
       "petrole": {
         "name": "Pétrole & menthe",

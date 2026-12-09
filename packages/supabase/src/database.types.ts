@@ -11,7 +11,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.18"
+    PostgrestVersion: "17.1"
   }
   public: {
     Tables: {
@@ -26,6 +26,7 @@ export type Database = {
           message: string
           tournament_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -67,6 +68,7 @@ export type Database = {
         Row: {
           email: string
         }
+        ComputedFields: never
         Insert: {
           email: string
         }
@@ -80,6 +82,7 @@ export type Database = {
           created_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           user_id: string
@@ -87,6 +90,96 @@ export type Database = {
         Update: {
           created_at?: string
           user_id?: string
+        }
+        Relationships: []
+      }
+      asps_admins: {
+        Row: {
+          created_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          user_id: string
+        }
+        Update: {
+          created_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      asps_points_scale: {
+        Row: {
+          band: number
+          category: Database["public"]["Enums"]["asps_category"]
+          points: number
+          rank: number
+        }
+        ComputedFields: never
+        Insert: {
+          band: number
+          category: Database["public"]["Enums"]["asps_category"]
+          points: number
+          rank: number
+        }
+        Update: {
+          band?: number
+          category?: Database["public"]["Enums"]["asps_category"]
+          points?: number
+          rank?: number
+        }
+        Relationships: []
+      }
+      club_members: {
+        Row: {
+          club_id: string
+          created_at: string
+          role: Database["public"]["Enums"]["club_role"]
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          club_id: string
+          created_at?: string
+          role?: Database["public"]["Enums"]["club_role"]
+          user_id: string
+        }
+        Update: {
+          club_id?: string
+          created_at?: string
+          role?: Database["public"]["Enums"]["club_role"]
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "club_members_club_id_fkey"
+            columns: ["club_id"]
+            isOneToOne: false
+            referencedRelation: "clubs"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      clubs: {
+        Row: {
+          city: string
+          created_at: string
+          id: string
+          name: string
+        }
+        ComputedFields: never
+        Insert: {
+          city?: string
+          created_at?: string
+          id?: string
+          name: string
+        }
+        Update: {
+          city?: string
+          created_at?: string
+          id?: string
+          name?: string
         }
         Relationships: []
       }
@@ -99,6 +192,7 @@ export type Database = {
           sponsor_id: string | null
           tournament_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -137,19 +231,20 @@ export type Database = {
           bracket: string
           draw_id: string
           phase: Database["public"]["Enums"]["draw_phase"]
-          score_format: Json
+          score_format: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
           bracket?: string
           draw_id: string
           phase: Database["public"]["Enums"]["draw_phase"]
-          score_format: Json
+          score_format: NonNullable<Json>
         }
         Update: {
           bracket?: string
           draw_id?: string
           phase?: Database["public"]["Enums"]["draw_phase"]
-          score_format?: Json
+          score_format?: NonNullable<Json>
         }
         Relationships: [
           {
@@ -191,6 +286,7 @@ export type Database = {
           updated_at: string
           waitlist_auto_accept: boolean
         }
+        ComputedFields: never
         Insert: {
           consolation?: string
           created_at?: string
@@ -261,7 +357,7 @@ export type Database = {
       }
       feedback: {
         Row: {
-          context: Json
+          context: NonNullable<Json>
           created_at: string
           id: string
           kind: Database["public"]["Enums"]["feedback_kind"]
@@ -274,9 +370,11 @@ export type Database = {
           status: Database["public"]["Enums"]["feedback_status"]
           updated_at: string
           user_id: string | null
+          feedback_admin_row: Json | null
         }
+        ComputedFields: "feedback_admin_row"
         Insert: {
-          context?: Json
+          context?: NonNullable<Json>
           created_at?: string
           id?: string
           kind: Database["public"]["Enums"]["feedback_kind"]
@@ -291,7 +389,7 @@ export type Database = {
           user_id?: string | null
         }
         Update: {
-          context?: Json
+          context?: NonNullable<Json>
           created_at?: string
           id?: string
           kind?: Database["public"]["Enums"]["feedback_kind"]
@@ -314,6 +412,7 @@ export type Database = {
           tournament_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           sent_at?: string | null
@@ -342,6 +441,7 @@ export type Database = {
           created_at: string
           id: number
         }
+        ComputedFields: never
         Insert: {
           actor: string
           created_at?: string
@@ -363,6 +463,7 @@ export type Database = {
           score_by: string | null
           tournament_id: string
         }
+        ComputedFields: never
         Insert: {
           live_at?: string | null
           live_by?: string | null
@@ -408,6 +509,7 @@ export type Database = {
           scheduled_at: string | null
           tournament_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -451,19 +553,20 @@ export type Database = {
         Row: {
           device: string | null
           draw_id: string
-          events: Json
+          events: NonNullable<Json>
           match_id: string
-          removed: Json
+          removed: NonNullable<Json>
           revision: number
           tournament_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           device?: string | null
           draw_id: string
-          events?: Json
+          events?: NonNullable<Json>
           match_id: string
-          removed?: Json
+          removed?: NonNullable<Json>
           revision?: number
           tournament_id: string
           updated_at?: string
@@ -471,9 +574,9 @@ export type Database = {
         Update: {
           device?: string | null
           draw_id?: string
-          events?: Json
+          events?: NonNullable<Json>
           match_id?: string
-          removed?: Json
+          removed?: NonNullable<Json>
           revision?: number
           tournament_id?: string
           updated_at?: string
@@ -510,6 +613,7 @@ export type Database = {
           match_id: string
           tournament_id: string
         }
+        ComputedFields: never
         Insert: {
           count?: number
           draw_id: string
@@ -556,6 +660,7 @@ export type Database = {
           match_id: string
           total: number
         }
+        ComputedFields: never
         Insert: {
           actor: string
           emoji: string
@@ -594,6 +699,7 @@ export type Database = {
           updated_at: string
           winner: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           finish: string
@@ -671,6 +777,7 @@ export type Database = {
           updated_at: string
           winner: string | null
         }
+        ComputedFields: never
         Insert: {
           bracket?: string
           court_id?: string | null
@@ -801,6 +908,7 @@ export type Database = {
           updated_at: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           announcement_id?: string | null
           body?: string | null
@@ -908,6 +1016,7 @@ export type Database = {
           team_id: string | null
           tournament_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -960,6 +1069,7 @@ export type Database = {
           team_id: string
           tournament_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           team_id: string
@@ -1008,6 +1118,7 @@ export type Database = {
           tournament_id: string
           unsubscribe_hash: string | null
         }
+        ComputedFields: never
         Insert: {
           channel: string
           created_at?: string
@@ -1087,6 +1198,7 @@ export type Database = {
           updated_at: string
           updated_by_name: string | null
         }
+        ComputedFields: never
         Insert: {
           amount: number
           cancel_reason?: string | null
@@ -1153,12 +1265,62 @@ export type Database = {
           },
         ]
       }
+      player_claims: {
+        Row: {
+          created_at: string
+          id: string
+          message: string | null
+          player_id: string
+          profile_id: string
+          resolved_at: string | null
+          resolved_by: string | null
+          status: Database["public"]["Enums"]["claim_status"]
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          id?: string
+          message?: string | null
+          player_id: string
+          profile_id: string
+          resolved_at?: string | null
+          resolved_by?: string | null
+          status?: Database["public"]["Enums"]["claim_status"]
+        }
+        Update: {
+          created_at?: string
+          id?: string
+          message?: string | null
+          player_id?: string
+          profile_id?: string
+          resolved_at?: string | null
+          resolved_by?: string | null
+          status?: Database["public"]["Enums"]["claim_status"]
+        }
+        Relationships: [
+          {
+            foreignKeyName: "player_claims_player_id_fkey"
+            columns: ["player_id"]
+            isOneToOne: false
+            referencedRelation: "ranked_players"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "player_claims_profile_id_fkey"
+            columns: ["profile_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       pool_teams: {
         Row: {
           pool_id: string
           position: number
           team_id: string
         }
+        ComputedFields: never
         Insert: {
           pool_id: string
           position: number
@@ -1194,6 +1356,7 @@ export type Database = {
           name: string
           position: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           draw_id: string
@@ -1222,21 +1385,22 @@ export type Database = {
         Row: {
           created_at: string
           draw_id: string
-          picks: Json
+          picks: NonNullable<Json>
           submitted_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           draw_id: string
-          picks: Json
+          picks: NonNullable<Json>
           submitted_at?: string
           user_id: string
         }
         Update: {
           created_at?: string
           draw_id?: string
-          picks?: Json
+          picks?: NonNullable<Json>
           submitted_at?: string
           user_id?: string
         }
@@ -1261,6 +1425,7 @@ export type Database = {
           notify_push: boolean
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -1292,6 +1457,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           device_name?: string | null
@@ -1310,6 +1476,245 @@ export type Database = {
         }
         Relationships: []
       }
+      ranked_players: {
+        Row: {
+          club: string | null
+          created_at: string
+          full_name: string
+          id: string
+          license_season: number | null
+          linked_at: string | null
+          name_key: string | null
+          profile_id: string | null
+          sex: Database["public"]["Enums"]["ranking_gender"]
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          club?: string | null
+          created_at?: string
+          full_name: string
+          id?: string
+          license_season?: number | null
+          linked_at?: string | null
+          name_key?: never
+          profile_id?: string | null
+          sex: Database["public"]["Enums"]["ranking_gender"]
+          updated_at?: string
+        }
+        Update: {
+          club?: string | null
+          created_at?: string
+          full_name?: string
+          id?: string
+          license_season?: number | null
+          linked_at?: string | null
+          name_key?: never
+          profile_id?: string | null
+          sex?: Database["public"]["Enums"]["ranking_gender"]
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "ranked_players_profile_id_fkey"
+            columns: ["profile_id"]
+            isOneToOne: true
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      ranking_editions: {
+        Row: {
+          as_of: string
+          gender: Database["public"]["Enums"]["ranking_gender"]
+          id: string
+          label: string
+          notes: string | null
+          published_at: string
+          published_by: string | null
+          source: Database["public"]["Enums"]["ranking_source"]
+        }
+        ComputedFields: never
+        Insert: {
+          as_of: string
+          gender: Database["public"]["Enums"]["ranking_gender"]
+          id?: string
+          label: string
+          notes?: string | null
+          published_at?: string
+          published_by?: string | null
+          source: Database["public"]["Enums"]["ranking_source"]
+        }
+        Update: {
+          as_of?: string
+          gender?: Database["public"]["Enums"]["ranking_gender"]
+          id?: string
+          label?: string
+          notes?: string | null
+          published_at?: string
+          published_by?: string | null
+          source?: Database["public"]["Enums"]["ranking_source"]
+        }
+        Relationships: []
+      }
+      ranking_entries: {
+        Row: {
+          edition_id: string
+          player_id: string
+          points: number
+          rank: number
+          tournaments_played: number
+        }
+        ComputedFields: never
+        Insert: {
+          edition_id: string
+          player_id: string
+          points: number
+          rank: number
+          tournaments_played?: number
+        }
+        Update: {
+          edition_id?: string
+          player_id?: string
+          points?: number
+          rank?: number
+          tournaments_played?: number
+        }
+        Relationships: [
+          {
+            foreignKeyName: "ranking_entries_edition_id_fkey"
+            columns: ["edition_id"]
+            isOneToOne: false
+            referencedRelation: "current_ranking"
+            referencedColumns: ["edition_id"]
+          },
+          {
+            foreignKeyName: "ranking_entries_edition_id_fkey"
+            columns: ["edition_id"]
+            isOneToOne: false
+            referencedRelation: "ranking_editions"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "ranking_entries_player_id_fkey"
+            columns: ["player_id"]
+            isOneToOne: false
+            referencedRelation: "ranked_players"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      ranking_results: {
+        Row: {
+          player_id: string
+          points: number
+          rank_from: number
+          rank_to: number
+          tournament_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          player_id: string
+          points: number
+          rank_from: number
+          rank_to: number
+          tournament_id: string
+        }
+        Update: {
+          player_id?: string
+          points?: number
+          rank_from?: number
+          rank_to?: number
+          tournament_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "ranking_results_player_id_fkey"
+            columns: ["player_id"]
+            isOneToOne: false
+            referencedRelation: "ranked_players"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "ranking_results_tournament_id_fkey"
+            columns: ["tournament_id"]
+            isOneToOne: false
+            referencedRelation: "ranking_tournaments"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      ranking_tournaments: {
+        Row: {
+          category: Database["public"]["Enums"]["asps_category"]
+          club_id: string | null
+          created_at: string
+          created_by: string | null
+          draw_id: string | null
+          ends_on: string
+          gender: Database["public"]["Enums"]["ranking_gender"]
+          id: string
+          name: string
+          pairs_count: number
+          starts_on: string
+          status: Database["public"]["Enums"]["ranking_tournament_status"]
+          submitted_at: string | null
+          validated_at: string | null
+          validated_by: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          category: Database["public"]["Enums"]["asps_category"]
+          club_id?: string | null
+          created_at?: string
+          created_by?: string | null
+          draw_id?: string | null
+          ends_on: string
+          gender: Database["public"]["Enums"]["ranking_gender"]
+          id?: string
+          name: string
+          pairs_count: number
+          starts_on: string
+          status?: Database["public"]["Enums"]["ranking_tournament_status"]
+          submitted_at?: string | null
+          validated_at?: string | null
+          validated_by?: string | null
+        }
+        Update: {
+          category?: Database["public"]["Enums"]["asps_category"]
+          club_id?: string | null
+          created_at?: string
+          created_by?: string | null
+          draw_id?: string | null
+          ends_on?: string
+          gender?: Database["public"]["Enums"]["ranking_gender"]
+          id?: string
+          name?: string
+          pairs_count?: number
+          starts_on?: string
+          status?: Database["public"]["Enums"]["ranking_tournament_status"]
+          submitted_at?: string | null
+          validated_at?: string | null
+          validated_by?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "ranking_tournaments_club_id_fkey"
+            columns: ["club_id"]
+            isOneToOne: false
+            referencedRelation: "clubs"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "ranking_tournaments_draw_id_fkey"
+            columns: ["draw_id"]
+            isOneToOne: true
+            referencedRelation: "draws"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       registration_notifications: {
         Row: {
           created_at: string
@@ -1319,6 +1724,7 @@ export type Database = {
           sent_at: string | null
           team_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           decision: Database["public"]["Enums"]["team_status"]
@@ -1367,6 +1773,7 @@ export type Database = {
           team_id: string
           terms_accepted_at: string | null
         }
+        ComputedFields: never
         Insert: {
           cancel_token_hash?: string | null
           created_at?: string
@@ -1419,6 +1826,7 @@ export type Database = {
           id: number
           link_id: string
         }
+        ComputedFields: never
         Insert: {
           actor: string
           created_at?: string
@@ -1450,6 +1858,7 @@ export type Database = {
           waived_by: string | null
           waived_by_name: string | null
         }
+        ComputedFields: never
         Insert: {
           team_id: string
           tournament_id: string
@@ -1491,6 +1900,7 @@ export type Database = {
           slot: number
           team_id: string
         }
+        ComputedFields: never
         Insert: {
           full_name: string
           id?: string
@@ -1531,6 +1941,7 @@ export type Database = {
           updated_at: string
           waitlist_position: number | null
         }
+        ComputedFields: never
         Insert: {
           confirmed_at?: string | null
           contact_phone?: string | null
@@ -1578,6 +1989,7 @@ export type Database = {
           last_match_at: string
           tournament_id: string
         }
+        ComputedFields: never
         Insert: {
           day: string
           first_match_at?: string
@@ -1606,6 +2018,7 @@ export type Database = {
           tournament_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           tournament_id: string
@@ -1640,6 +2053,7 @@ export type Database = {
           tournament_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           enabled?: boolean
@@ -1688,6 +2102,7 @@ export type Database = {
           tournament_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           device?: string | null
@@ -1733,6 +2148,7 @@ export type Database = {
           photo_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           photo_id: string
@@ -1766,6 +2182,7 @@ export type Database = {
           tournament_id: string
           width: number
         }
+        ComputedFields: never
         Insert: {
           author_id?: string | null
           by_team?: boolean
@@ -1813,6 +2230,7 @@ export type Database = {
           tournament_id: string
           url: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -1852,14 +2270,15 @@ export type Database = {
           call_email_fallback: boolean
           call_reminder_minutes: number | null
           city: string
+          club_id: string | null
           created_at: string
           currency: string
           default_match_minutes: number
-          display_settings: Json
+          display_settings: NonNullable<Json>
           ends_on: string
-          gallery: Json
+          gallery: NonNullable<Json>
           id: string
-          media: Json
+          media: NonNullable<Json>
           name: string
           organizer_name: string | null
           owner_id: string
@@ -1868,10 +2287,10 @@ export type Database = {
           payment_instructions: string | null
           payment_receipts_default: boolean
           player_score_entry: boolean
-          predictions: Json
-          public_page: Json
+          predictions: NonNullable<Json>
+          public_page: NonNullable<Json>
           public_slug: string
-          sponsor_display: Json
+          sponsor_display: NonNullable<Json>
           sport: Database["public"]["Enums"]["sport"]
           starts_on: string
           status: Database["public"]["Enums"]["tournament_status"]
@@ -1879,18 +2298,20 @@ export type Database = {
           venue: string
           visibility: Database["public"]["Enums"]["tournament_visibility"]
         }
+        ComputedFields: never
         Insert: {
           call_email_fallback?: boolean
           call_reminder_minutes?: number | null
           city: string
+          club_id?: string | null
           created_at?: string
           currency?: string
           default_match_minutes?: number
-          display_settings?: Json
+          display_settings?: NonNullable<Json>
           ends_on: string
-          gallery?: Json
+          gallery?: NonNullable<Json>
           id?: string
-          media?: Json
+          media?: NonNullable<Json>
           name: string
           organizer_name?: string | null
           owner_id?: string
@@ -1899,10 +2320,10 @@ export type Database = {
           payment_instructions?: string | null
           payment_receipts_default?: boolean
           player_score_entry?: boolean
-          predictions?: Json
-          public_page?: Json
+          predictions?: NonNullable<Json>
+          public_page?: NonNullable<Json>
           public_slug?: string
-          sponsor_display?: Json
+          sponsor_display?: NonNullable<Json>
           sport: Database["public"]["Enums"]["sport"]
           starts_on: string
           status?: Database["public"]["Enums"]["tournament_status"]
@@ -1914,14 +2335,15 @@ export type Database = {
           call_email_fallback?: boolean
           call_reminder_minutes?: number | null
           city?: string
+          club_id?: string | null
           created_at?: string
           currency?: string
           default_match_minutes?: number
-          display_settings?: Json
+          display_settings?: NonNullable<Json>
           ends_on?: string
-          gallery?: Json
+          gallery?: NonNullable<Json>
           id?: string
-          media?: Json
+          media?: NonNullable<Json>
           name?: string
           organizer_name?: string | null
           owner_id?: string
@@ -1930,10 +2352,10 @@ export type Database = {
           payment_instructions?: string | null
           payment_receipts_default?: boolean
           player_score_entry?: boolean
-          predictions?: Json
-          public_page?: Json
+          predictions?: NonNullable<Json>
+          public_page?: NonNullable<Json>
           public_slug?: string
-          sponsor_display?: Json
+          sponsor_display?: NonNullable<Json>
           sport?: Database["public"]["Enums"]["sport"]
           starts_on?: string
           status?: Database["public"]["Enums"]["tournament_status"]
@@ -1941,7 +2363,15 @@ export type Database = {
           venue?: string
           visibility?: Database["public"]["Enums"]["tournament_visibility"]
         }
-        Relationships: []
+        Relationships: [
+          {
+            foreignKeyName: "tournaments_club_id_fkey"
+            columns: ["club_id"]
+            isOneToOne: false
+            referencedRelation: "clubs"
+            referencedColumns: ["id"]
+          },
+        ]
       }
       waitlist_notifications: {
         Row: {
@@ -1953,6 +2383,7 @@ export type Database = {
           team_id: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           draw_id: string
@@ -1990,10 +2421,40 @@ export type Database = {
       }
     }
     Views: {
-      [_ in never]: never
+      current_ranking: {
+        Row: {
+          as_of: string | null
+          club: string | null
+          edition_id: string | null
+          full_name: string | null
+          gender: Database["public"]["Enums"]["ranking_gender"] | null
+          has_account: boolean | null
+          label: string | null
+          player_id: string | null
+          points: number | null
+          previous_points: number | null
+          previous_rank: number | null
+          rank: number | null
+          sex: Database["public"]["Enums"]["ranking_gender"] | null
+          tournaments_played: number | null
+        }
+        ComputedFields: never
+        Relationships: [
+          {
+            foreignKeyName: "ranking_entries_player_id_fkey"
+            columns: ["player_id"]
+            isOneToOne: false
+            referencedRelation: "ranked_players"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
     }
     Functions: {
-      account_deletion_summary: { Args: never; Returns: Json }
+      account_deletion_summary: {
+        Args: Record<PropertyKey, never>
+        Returns: Json
+      }
       add_waitlist_team: {
         Args: {
           p_draw_id: string
@@ -2003,7 +2464,7 @@ export type Database = {
         }
         Returns: string
       }
-      admin_list_feedback: { Args: never; Returns: Json }
+      admin_list_feedback: { Args: Record<PropertyKey, never>; Returns: Json }
       admin_update_feedback: {
         Args: {
           p_id: string
@@ -2020,6 +2481,15 @@ export type Database = {
           p_winner: string
         }
         Returns: undefined
+      }
+      asps_pair_band: { Args: { p_pairs: number }; Returns: number }
+      asps_points: {
+        Args: {
+          p_category: Database["public"]["Enums"]["asps_category"]
+          p_pairs: number
+          p_rank: number
+        }
+        Returns: number
       }
       call_match: { Args: { p_match_id: string }; Returns: Json }
       can_delete_tournament_photo: {
@@ -2057,13 +2527,32 @@ export type Database = {
         Args: { p_draw_id: string; p_picks: Json }
         Returns: boolean
       }
-      claim_guest_registrations: { Args: never; Returns: number }
+      claim_guest_registrations: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
+      claim_player: {
+        Args: { p_message?: string; p_player: string }
+        Returns: string
+      }
       cleanup_anonymous_users: {
         Args: { p_grace_days?: number }
         Returns: number
       }
       clear_draw_generation: { Args: { p_draw_id: string }; Returns: undefined }
       clear_match_result: { Args: { p_match_id: string }; Returns: undefined }
+      compute_ranking: {
+        Args: {
+          p_as_of: string
+          p_gender: Database["public"]["Enums"]["ranking_gender"]
+        }
+        Returns: {
+          player_id: string
+          points: number
+          rank: number
+          tournaments_played: number
+        }[]
+      }
       confirm_tournament_photo: {
         Args: { p_photo_id: string }
         Returns: string
@@ -2120,7 +2609,12 @@ export type Database = {
         Returns: undefined
       }
       feedback_admin_row: {
-        Args: { f: Database["public"]["Tables"]["feedback"]["Row"] }
+        Args: {
+          f: Omit<
+            Database["public"]["Tables"]["feedback"]["Row"],
+            Database["public"]["Tables"]["feedback"]["ComputedFields"]
+          >
+        }
         Returns: Json
       }
       feedback_notification: { Args: { p_id: string }; Returns: Json }
@@ -2159,13 +2653,19 @@ export type Database = {
         Args: { p_limit?: number; p_secret: string }
         Returns: Json
       }
-      gallery_max_per_hour: { Args: never; Returns: number }
-      gallery_max_photos: { Args: never; Returns: number }
-      gallery_nightly: { Args: never; Returns: Json }
+      gallery_max_per_hour: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
+      gallery_max_photos: { Args: Record<PropertyKey, never>; Returns: number }
+      gallery_nightly: { Args: Record<PropertyKey, never>; Returns: Json }
       gallery_open: { Args: { p: Json; p_ends_on: string }; Returns: boolean }
       gallery_photo_id: { Args: { p_name: string }; Returns: string }
-      gallery_purge: { Args: never; Returns: number }
-      gallery_report_threshold: { Args: never; Returns: number }
+      gallery_purge: { Args: Record<PropertyKey, never>; Returns: number }
+      gallery_report_threshold: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
       gallery_settings: { Args: { p: Json }; Returns: Json }
       gallery_until: { Args: { p: Json; p_ends_on: string }; Returns: string }
       gallery_viewer_can_see: {
@@ -2227,8 +2727,10 @@ export type Database = {
         }
       }
       hide_announcement: { Args: { p_id: string }; Returns: undefined }
-      is_anonymous_user: { Args: never; Returns: boolean }
-      is_app_admin: { Args: never; Returns: boolean }
+      is_anonymous_user: { Args: Record<PropertyKey, never>; Returns: boolean }
+      is_app_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
+      is_asps_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
+      is_club_member: { Args: { p_club: string }; Returns: boolean }
       is_display_settings: { Args: { p: Json }; Returns: boolean }
       is_draw_member: { Args: { p_draw_id: string }; Returns: boolean }
       is_feedback_context: { Args: { p: Json }; Returns: boolean }
@@ -2275,8 +2777,13 @@ export type Database = {
         Args: { p_email: string; p_user_id: string }
         Returns: number
       }
+      link_my_player: { Args: { p_full_name?: string }; Returns: string }
       link_pin: {
         Args: { p_link_id: string; p_nonce: string }
+        Returns: string
+      }
+      link_player_by_name: {
+        Args: { p_full_name: string; p_profile: string }
         Returns: string
       }
       live_push: {
@@ -2288,13 +2795,17 @@ export type Database = {
         Returns: Record<string, unknown>
       }
       match_score_winner: { Args: { p_score: Json }; Returns: string }
-      my_followed_tournaments: { Args: never; Returns: Json }
-      my_link_access: { Args: never; Returns: Json }
-      my_player_matches: { Args: never; Returns: Json }
-      my_push_devices: { Args: never; Returns: number }
+      my_followed_tournaments: {
+        Args: Record<PropertyKey, never>
+        Returns: Json
+      }
+      my_link_access: { Args: Record<PropertyKey, never>; Returns: Json }
+      my_player_matches: { Args: Record<PropertyKey, never>; Returns: Json }
+      my_push_devices: { Args: Record<PropertyKey, never>; Returns: number }
       my_registrations: { Args: { p_draw_id?: string }; Returns: Json }
       my_team_in_match: { Args: { p_match_id: string }; Returns: string }
       optout_payment_reminders: { Args: { p_token: string }; Returns: Json }
+      player_name_key: { Args: { p_name: string }; Returns: string }
       pool_standings: {
         Args: { p_draw_id: string }
         Returns: {
@@ -2336,14 +2847,25 @@ export type Database = {
       }
       prediction_state: { Args: { p_draw_id: string }; Returns: string }
       predictions_enabled: { Args: { p_draw_id: string }; Returns: boolean }
-      process_notifications: { Args: never; Returns: number }
+      process_notifications: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
       promote_waitlist: { Args: { p_draw_id: string }; Returns: number }
+      publish_computed_ranking: {
+        Args: {
+          p_as_of: string
+          p_gender: Database["public"]["Enums"]["ranking_gender"]
+          p_label: string
+        }
+        Returns: string
+      }
       publish_tournament_photo: {
         Args: { p_photo_id: string }
         Returns: undefined
       }
-      purge_notifications: { Args: never; Returns: number }
-      random_token: { Args: never; Returns: string }
+      purge_notifications: { Args: Record<PropertyKey, never>; Returns: number }
+      random_token: { Args: Record<PropertyKey, never>; Returns: string }
       react_to_match: {
         Args: { p_device: string; p_emoji: string; p_match_id: string }
         Returns: Json
@@ -2422,7 +2944,7 @@ export type Database = {
         Returns: undefined
       }
       report_tournament_photo: { Args: { p_photo_id: string }; Returns: number }
-      request_ip: { Args: never; Returns: string }
+      request_ip: { Args: Record<PropertyKey, never>; Returns: string }
       resend_payment_receipt: { Args: { p_payment_id: string }; Returns: Json }
       reserve_tournament_photo: {
         Args: {
@@ -2438,12 +2960,16 @@ export type Database = {
         Args: { p_bracket: string; p_draw_id: string; p_source: Json }
         Returns: string
       }
+      resolve_player_claim: {
+        Args: { p_approve: boolean; p_claim: string }
+        Returns: undefined
+      }
       respond_match_score: {
         Args: { p_accept: boolean; p_match_id: string }
         Returns: undefined
       }
-      retention_nightly: { Args: never; Returns: Json }
-      run_call_reminders: { Args: never; Returns: number }
+      retention_nightly: { Args: Record<PropertyKey, never>; Returns: Json }
+      run_call_reminders: { Args: Record<PropertyKey, never>; Returns: number }
       run_payment_reminders: { Args: { p_now?: string }; Returns: number }
       save_draw: {
         Args: {
@@ -2624,6 +3150,10 @@ export type Database = {
         }
         Returns: string
       }
+      submit_ranking_tournament: {
+        Args: { p_tournament: string }
+        Returns: undefined
+      }
       swap_pool_teams: {
         Args: { p_team_a: string; p_team_b: string }
         Returns: undefined
@@ -2688,9 +3218,16 @@ export type Database = {
         }
         Returns: undefined
       }
+      validate_ranking_tournament: {
+        Args: { p_tournament: string }
+        Returns: string
+      }
       withdraw_registration: { Args: { p_team_id: string }; Returns: undefined }
     }
     Enums: {
+      asps_category: "P50" | "P100" | "P250" | "P500"
+      claim_status: "pending" | "approved" | "rejected"
+      club_role: "manager" | "staff"
       draw_kind: "single" | "double" | "team"
       draw_phase:
         | "poules"
@@ -2705,6 +3242,9 @@ export type Database = {
       feedback_status: "new" | "in_progress" | "planned" | "done" | "rejected"
       match_status: "scheduled" | "in_progress" | "finished" | "cancelled"
       member_role: "organizer" | "co_organizer" | "referee"
+      ranking_gender: "M" | "F"
+      ranking_source: "import" | "computed"
+      ranking_tournament_status: "draft" | "submitted" | "validated"
       sport:
         | "football"
         | "basketball"
@@ -2843,12 +3383,18 @@ export type CompositeTypes<
 export const Constants = {
   public: {
     Enums: {
+      asps_category: ["P50", "P100", "P250", "P500"],
+      claim_status: ["pending", "approved", "rejected"],
+      club_role: ["manager", "staff"],
       draw_kind: ["single", "double", "team"],
       draw_phase: ["poules", "barrages", "r64", "r32", "r16", "r8", "r4", "r2"],
       feedback_kind: ["idea", "bug", "question"],
       feedback_status: ["new", "in_progress", "planned", "done", "rejected"],
       match_status: ["scheduled", "in_progress", "finished", "cancelled"],
       member_role: ["organizer", "co_organizer", "referee"],
+      ranking_gender: ["M", "F"],
+      ranking_source: ["import", "computed"],
+      ranking_tournament_status: ["draft", "submitted", "validated"],
       sport: [
         "football",
         "basketball",
@@ -2864,3 +3410,4 @@ export const Constants = {
     },
   },
 } as const
+

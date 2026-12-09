@@ -22,6 +22,7 @@ export default function WelcomeScreen() {
   const t = useTranslations('mobile.welcome');
   const ta = useTranslations('staff.access');
   const i18n = useCoreI18n();
+  const tr = useTranslations('mobile.ranking');
   const router = useRouter();
   const { anonymous } = useAuth();
   const [access, setAccess] = useState<LinkAccess[]>([]);
@@ -91,6 +92,7 @@ export default function WelcomeScreen() {
         <View style={styles.actions}>
           <Button label={t('signIn')} href="/connexion" />
           <Button label={t('visit')} href="/decouvrir" variant="outline" />
+          <Button label={tr('seeRanking')} href="/classement-asps" variant="outline" />
           <View style={styles.legal}>
             {LEGAL_DOCS.map((doc) => (
               <Pressable key={doc} accessibilityRole="link" hitSlop={6} onPress={() => router.push(LEGAL_PATHS[doc] as Href)}>

@@ -59,6 +59,8 @@ export default function DashboardScreen() {
         {isNew && <Text style={styles.subtitle}>{t('welcomeNew')}</Text>}
       </View>
 
+      <PillButton label={t('createTournament')} onPress={() => router.push('/nouveau-tournoi')} />
+
       <SearchLink />
 
       {(loading || error) && organized.length === 0 ? (

@@ -74,22 +74,23 @@ export const themes = {
       warningBorder: "#E0B23C",
     },
   },
+  // « Night Court » : thème de Teranga Padel (maquette B) — terrain de nuit, balle citron, chiffres façon tableau d'affichage.
   stade: {
     scheme: "dark",
     colors: {
-      background: "#0B2423",
-      backgroundDeep: "#081B1A",
-      glow: "#2B5A40",
-      card: "#133230",
-      accent: "#AEF006",
-      onAccent: "#0B2524",
-      text: "#F4F1E8",
-      textMuted: "rgba(244, 241, 232, 0.72)",
-      border: "rgba(244, 241, 232, 0.3)",
-      fieldBorder: "rgba(244, 241, 232, 0.22)",
-      borderSubtle: "rgba(244, 241, 232, 0.12)",
-      placeholder: "rgba(244, 241, 232, 0.5)",
-      danger: "#FF8A80",
+      background: "#0B0C0A",
+      backgroundDeep: "#060705",
+      glow: "#26330C",
+      card: "#16181A",
+      accent: "#C8F031",
+      onAccent: "#0B0C0A",
+      text: "#F2F4EE",
+      textMuted: "rgba(242, 244, 238, 0.7)",
+      border: "rgba(242, 244, 238, 0.3)",
+      fieldBorder: "rgba(242, 244, 238, 0.22)",
+      borderSubtle: "rgba(242, 244, 238, 0.1)",
+      placeholder: "rgba(242, 244, 238, 0.5)",
+      danger: "#FF7A66",
       live: "#D92D20",
       warning: "#F5C451",
       warningSurface: "rgba(245, 196, 81, 0.12)",
@@ -153,11 +154,12 @@ export const THEME_PREFERENCES = ["auto", ...THEME_IDS] as ThemePreference[];
 /** Thème d'un tournoi : imposé par l'organisateur, ou `visitor` (chacun voit son propre thème). */
 export type TournamentTheme = ThemeId | "visitor";
 
-export const DEFAULT_THEME: ThemeId = "craie";
+/** Night Court par défaut, en clair comme en sombre (choix de Teranga Padel). */
+export const DEFAULT_THEME: ThemeId = "stade";
 /** Thème retenu par `auto` quand l'appareil est en mode sombre. */
 export const AUTO_DARK_THEME: ThemeId = "stade";
 /** Clé de stockage local de la préférence (localStorage sur le web, AsyncStorage sur mobile). */
-export const THEME_STORAGE_KEY = "tournaone-theme";
+export const THEME_STORAGE_KEY = "teranga-padel-theme";
 
 export function isThemeId(value: unknown): value is ThemeId {
   return typeof value === "string" && Object.prototype.hasOwnProperty.call(themes, value);

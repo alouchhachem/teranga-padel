@@ -103,7 +103,7 @@ export async function saveDisplaySettings(supabase: TypedSupabaseClient, tournam
   if (!parsed.success) throw new DataError("invalid", parsed.error.issues[0]?.message ?? DATA_ERROR_MESSAGES.invalid);
   const { data, error } = await supabase
     .from("tournaments")
-    .update({ display_settings: parsed.data as unknown as Json })
+    .update({ display_settings: parsed.data as unknown as NonNullable<Json> })
     .eq("id", tournamentId)
     .select("display_settings");
   if (error) throw toDataError(error);
