@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TournaONE//Public page//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Open de padel du Lac · mes matchs
+BEGIN:VEVENT
+UID:4dc1b4d9-a05f-4b09-a8b9-810d2b314b9d@tournaone.com
+DTSTAMP:20261119T172831Z
+SEQUENCE:918488
+DTSTART:20261117T073000Z
+DTEND:20261117T085000Z
+SUMMARY:Hammoud / Bichara – Issa / Zein
+LOCATION:Court 5 · Padel Club du Lac\, Annecy
+DESCRIPTION:Open de padel du Lac · P500 Hommes · Poule C\nhttps://tournao
+ ne.com/t/7d3beaacc4
+URL:https://tournaone.com/t/7d3beaacc4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a1eef1e7-27aa-4c97-975f-9f49bb63e766@tournaone.com
+DTSTAMP:20261119T172831Z
+SEQUENCE:918488
+DTSTART:20261117T101000Z
+DTEND:20261117T113000Z
+SUMMARY:Sagne / Diene – Hammoud / Bichara
+LOCATION:Court 1 · Padel Club du Lac\, Annecy
+DESCRIPTION:Open de padel du Lac · P500 Hommes · Poule C\nhttps://tournao
+ ne.com/t/7d3beaacc4
+URL:https://tournaone.com/t/7d3beaacc4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:532026a5-9406-4d97-978f-3439c9ecc50e@tournaone.com
+DTSTAMP:20261119T172831Z
+SEQUENCE:918488
+DTSTART:20261117T113000Z
+DTEND:20261117T125000Z
+SUMMARY:Hammoud / Bichara – Haddad / Morel
+LOCATION:Court 3 · Padel Club du Lac\, Annecy
+DESCRIPTION:Open de padel du Lac · P500 Hommes · Poule C\nhttps://tournao
+ ne.com/t/7d3beaacc4
+URL:https://tournaone.com/t/7d3beaacc4
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

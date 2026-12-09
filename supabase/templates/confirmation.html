@@ -1,0 +1,78 @@
+<!--
+  Confirmation d'inscription (modèle Go de Supabase Auth).
+  Le lien pointe directement vers {{ .RedirectTo }} : la route /auth/confirm du site, ou le lien
+  profond de l'app (tournois://auth/confirm, exp://…/--/auth/confirm), qui appellent
+  verifyOtp({ token_hash, type: "email" }). Un seul mécanisme pour le web et le mobile.
+  Les apps passent TOUJOURS une URL de redirection sans paramètre (pas de « ? ») : les modèles
+  Supabase n'ont pas de fonction pour chercher dans une chaîne, on ajoute donc « ?token_hash=… ».
+  Langue : branche selon .Data.locale (métadonnées du compte : envoyée à l'inscription,
+  puis synchronisée depuis profiles.locale). Français par défaut. Textes générés pour
+  les 6 langues (fr, en, es, de, pl, nl) : garder les branches alignées.
+-->
+<!doctype html>
+<html lang="{{ if eq (print .Data.locale) "en" }}en{{ else if eq (print .Data.locale) "es" }}es{{ else if eq (print .Data.locale) "de" }}de{{ else if eq (print .Data.locale) "pl" }}pl{{ else if eq (print .Data.locale) "nl" }}nl{{ else }}fr{{ end }}">
+  <body style="margin:0;padding:0;background:#F4F1E8;font-family:'Space Grotesk',Arial,sans-serif;color:#0B2423">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#F4F1E8">
+      <tr>
+        <td align="center" style="padding:40px 16px">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:480px;background:#FFFFFF;border-radius:18px">
+            <tr>
+              <td style="padding:32px 28px">
+                <p style="margin:0 0 24px;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:24px">Tourna<span style="color:#0F6B3A">ONE</span></p>
+                {{ if eq (print .Data.locale) "en" }}
+                <h1 style="margin:0 0 12px;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:26px;line-height:1.1">Confirm your email</h1>
+                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">Welcome to TournaONE! Click the button below to activate your account ({{ .Email }}): you will be signed in automatically.</p>
+                <p style="margin:0 0 24px">
+                  <a href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&amp;type=email"
+                     style="display:inline-block;padding:16px 28px;border-radius:28px;background:#0F6B3A;color:#F4F1E8;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:15px;letter-spacing:1px;text-decoration:none">ACTIVATE MY ACCOUNT</a>
+                </p>
+                <p style="margin:0;font-size:14px;line-height:1.5;color:#3E504D">This link is valid for one hour. If you did not create an account, simply ignore this email.</p>
+                {{ else if eq (print .Data.locale) "es" }}
+                <h1 style="margin:0 0 12px;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:26px;line-height:1.1">Confirma tu correo</h1>
+                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">¡Te damos la bienvenida a TournaONE! Haz clic en el botón de abajo para activar tu cuenta ({{ .Email }}): iniciarás sesión automáticamente.</p>
+                <p style="margin:0 0 24px">
+                  <a href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&amp;type=email"
+                     style="display:inline-block;padding:16px 28px;border-radius:28px;background:#0F6B3A;color:#F4F1E8;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:15px;letter-spacing:1px;text-decoration:none">ACTIVAR MI CUENTA</a>
+                </p>
+                <p style="margin:0;font-size:14px;line-height:1.5;color:#3E504D">Este enlace es válido durante una hora. Si no has creado ninguna cuenta, ignora este correo.</p>
+                {{ else if eq (print .Data.locale) "de" }}
+                <h1 style="margin:0 0 12px;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:26px;line-height:1.1">Bestätigen Sie Ihre E-Mail</h1>
+                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">Willkommen bei TournaONE! Klicken Sie auf die Schaltfläche unten, um Ihr Konto ({{ .Email }}) zu aktivieren: Sie werden automatisch angemeldet.</p>
+                <p style="margin:0 0 24px">
+                  <a href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&amp;type=email"
+                     style="display:inline-block;padding:16px 28px;border-radius:28px;background:#0F6B3A;color:#F4F1E8;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:15px;letter-spacing:1px;text-decoration:none">KONTO AKTIVIEREN</a>
+                </p>
+                <p style="margin:0;font-size:14px;line-height:1.5;color:#3E504D">Dieser Link ist eine Stunde gültig. Wenn Sie kein Konto erstellt haben, ignorieren Sie diese E-Mail einfach.</p>
+                {{ else if eq (print .Data.locale) "pl" }}
+                <h1 style="margin:0 0 12px;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:26px;line-height:1.1">Potwierdź e-mail</h1>
+                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">Witamy w TournaONE! Kliknij przycisk poniżej, aby aktywować konto ({{ .Email }}): zalogujemy Cię automatycznie.</p>
+                <p style="margin:0 0 24px">
+                  <a href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&amp;type=email"
+                     style="display:inline-block;padding:16px 28px;border-radius:28px;background:#0F6B3A;color:#F4F1E8;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:15px;letter-spacing:1px;text-decoration:none">AKTYWUJ KONTO</a>
+                </p>
+                <p style="margin:0;font-size:14px;line-height:1.5;color:#3E504D">Link jest ważny przez godzinę. Jeśli to nie Ty zakładasz konto, po prostu zignoruj tę wiadomość.</p>
+                {{ else if eq (print .Data.locale) "nl" }}
+                <h1 style="margin:0 0 12px;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:26px;line-height:1.1">Bevestig je e-mail</h1>
+                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">Welkom bij TournaONE! Klik op de knop hieronder om je account ({{ .Email }}) te activeren: je wordt automatisch ingelogd.</p>
+                <p style="margin:0 0 24px">
+                  <a href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&amp;type=email"
+                     style="display:inline-block;padding:16px 28px;border-radius:28px;background:#0F6B3A;color:#F4F1E8;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:15px;letter-spacing:1px;text-decoration:none">ACCOUNT ACTIVEREN</a>
+                </p>
+                <p style="margin:0;font-size:14px;line-height:1.5;color:#3E504D">Deze link is een uur geldig. Heb je geen account aangemaakt? Negeer deze e-mail dan gewoon.</p>
+                {{ else }}
+                <h1 style="margin:0 0 12px;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:26px;line-height:1.1">Confirmez votre e-mail</h1>
+                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">Bienvenue sur TournaONE ! Cliquez sur le bouton ci-dessous pour activer votre compte ({{ .Email }}) : vous serez connecté automatiquement.</p>
+                <p style="margin:0 0 24px">
+                  <a href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&amp;type=email"
+                     style="display:inline-block;padding:16px 28px;border-radius:28px;background:#0F6B3A;color:#F4F1E8;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:15px;letter-spacing:1px;text-decoration:none">ACTIVER MON COMPTE</a>
+                </p>
+                <p style="margin:0;font-size:14px;line-height:1.5;color:#3E504D">Ce lien est valable une heure. Si vous n'avez pas créé de compte, ignorez simplement cet e-mail.</p>
+                {{ end }}
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "cli": { "version": ">= 16.0.0", "appVersionSource": "local" },
+  "build": {
+    "preview": {
+      "distribution": "internal",
+      "android": { "buildType": "apk" },
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://scebpjwjzqgbbetphwhp.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY": "sb_publishable_ymUyVl7TP54OB3v6zWxbJg_I0lzsd86",
+        "EXPO_PUBLIC_SITE_URL": "https://tournaone.com"
+      }
+    },
+    "production": {
+      "android": { "buildType": "app-bundle" },
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://scebpjwjzqgbbetphwhp.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY": "sb_publishable_ymUyVl7TP54OB3v6zWxbJg_I0lzsd86",
+        "EXPO_PUBLIC_SITE_URL": "https://tournaone.com"
+      }
+    }
+  }
+}

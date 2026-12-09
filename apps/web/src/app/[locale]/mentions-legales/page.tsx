@@ -1,0 +1,13 @@
+import { getTranslations } from "next-intl/server";
+import { LEGAL_PATHS } from "@tournois/core";
+import { LegalPage } from "@/components/legal/legal-page";
+import { pageMetadata } from "@/lib/i18n-server";
+
+export async function generateMetadata() {
+  const t = await getTranslations("legal.docs.notice");
+  return pageMetadata(LEGAL_PATHS.notice, t("title"), t("description"));
+}
+
+export default function Page() {
+  return <LegalPage doc="notice" />;
+}

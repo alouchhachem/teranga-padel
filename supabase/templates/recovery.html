@@ -1,0 +1,77 @@
+<!--
+  Réinitialisation du mot de passe (modèle Go de Supabase Auth).
+  Même mécanisme que confirmation.html : {{ .RedirectTo }} (route /auth/confirm du site ou lien
+  profond de l'app) reçoit token_hash et type=recovery, puis verifyOtp ouvre une session et l'app
+  affiche l'écran « Nouveau mot de passe ».
+  Les apps passent TOUJOURS une URL de redirection sans paramètre (pas de « ? »).
+  Langue : branche selon .Data.locale (métadonnées du compte : envoyée à l'inscription,
+  puis synchronisée depuis profiles.locale). Français par défaut. Textes générés pour
+  les 6 langues (fr, en, es, de, pl, nl) : garder les branches alignées.
+-->
+<!doctype html>
+<html lang="{{ if eq (print .Data.locale) "en" }}en{{ else if eq (print .Data.locale) "es" }}es{{ else if eq (print .Data.locale) "de" }}de{{ else if eq (print .Data.locale) "pl" }}pl{{ else if eq (print .Data.locale) "nl" }}nl{{ else }}fr{{ end }}">
+  <body style="margin:0;padding:0;background:#F4F1E8;font-family:'Space Grotesk',Arial,sans-serif;color:#0B2423">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#F4F1E8">
+      <tr>
+        <td align="center" style="padding:40px 16px">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:480px;background:#FFFFFF;border-radius:18px">
+            <tr>
+              <td style="padding:32px 28px">
+                <p style="margin:0 0 24px;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:24px">Tourna<span style="color:#0F6B3A">ONE</span></p>
+                {{ if eq (print .Data.locale) "en" }}
+                <h1 style="margin:0 0 12px;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:26px;line-height:1.1">New password</h1>
+                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">You asked to change the password of your TournaONE account ({{ .Email }}). Click the button below to choose a new one.</p>
+                <p style="margin:0 0 24px">
+                  <a href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&amp;type=recovery"
+                     style="display:inline-block;padding:16px 28px;border-radius:28px;background:#0F6B3A;color:#F4F1E8;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:15px;letter-spacing:1px;text-decoration:none">CHOOSE A PASSWORD</a>
+                </p>
+                <p style="margin:0;font-size:14px;line-height:1.5;color:#3E504D">This link is valid for one hour. If you did not ask for anything, ignore this email: your current password remains valid.</p>
+                {{ else if eq (print .Data.locale) "es" }}
+                <h1 style="margin:0 0 12px;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:26px;line-height:1.1">Nueva contraseña</h1>
+                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">Has pedido cambiar la contraseña de tu cuenta de TournaONE ({{ .Email }}). Haz clic en el botón de abajo para elegir una nueva.</p>
+                <p style="margin:0 0 24px">
+                  <a href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&amp;type=recovery"
+                     style="display:inline-block;padding:16px 28px;border-radius:28px;background:#0F6B3A;color:#F4F1E8;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:15px;letter-spacing:1px;text-decoration:none">ELEGIR CONTRASEÑA</a>
+                </p>
+                <p style="margin:0;font-size:14px;line-height:1.5;color:#3E504D">Este enlace es válido durante una hora. Si no lo has pedido, ignora este correo: tu contraseña actual sigue siendo válida.</p>
+                {{ else if eq (print .Data.locale) "de" }}
+                <h1 style="margin:0 0 12px;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:26px;line-height:1.1">Neues Passwort</h1>
+                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">Sie haben angefordert, das Passwort Ihres TournaONE-Kontos ({{ .Email }}) zu ändern. Klicken Sie auf die Schaltfläche unten, um ein neues festzulegen.</p>
+                <p style="margin:0 0 24px">
+                  <a href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&amp;type=recovery"
+                     style="display:inline-block;padding:16px 28px;border-radius:28px;background:#0F6B3A;color:#F4F1E8;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:15px;letter-spacing:1px;text-decoration:none">PASSWORT FESTLEGEN</a>
+                </p>
+                <p style="margin:0;font-size:14px;line-height:1.5;color:#3E504D">Dieser Link ist eine Stunde gültig. Wenn Sie nichts angefordert haben, ignorieren Sie diese E-Mail: Ihr aktuelles Passwort bleibt gültig.</p>
+                {{ else if eq (print .Data.locale) "pl" }}
+                <h1 style="margin:0 0 12px;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:26px;line-height:1.1">Nowe hasło</h1>
+                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">Otrzymaliśmy prośbę o zmianę hasła do konta TournaONE ({{ .Email }}). Kliknij przycisk poniżej, aby ustawić nowe.</p>
+                <p style="margin:0 0 24px">
+                  <a href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&amp;type=recovery"
+                     style="display:inline-block;padding:16px 28px;border-radius:28px;background:#0F6B3A;color:#F4F1E8;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:15px;letter-spacing:1px;text-decoration:none">USTAW HASŁO</a>
+                </p>
+                <p style="margin:0;font-size:14px;line-height:1.5;color:#3E504D">Link jest ważny przez godzinę. Jeśli to nie Ty, zignoruj tę wiadomość: obecne hasło pozostaje ważne.</p>
+                {{ else if eq (print .Data.locale) "nl" }}
+                <h1 style="margin:0 0 12px;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:26px;line-height:1.1">Nieuw wachtwoord</h1>
+                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">Je hebt gevraagd om het wachtwoord van je TournaONE-account ({{ .Email }}) te wijzigen. Klik op de knop hieronder om een nieuw wachtwoord te kiezen.</p>
+                <p style="margin:0 0 24px">
+                  <a href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&amp;type=recovery"
+                     style="display:inline-block;padding:16px 28px;border-radius:28px;background:#0F6B3A;color:#F4F1E8;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:15px;letter-spacing:1px;text-decoration:none">WACHTWOORD KIEZEN</a>
+                </p>
+                <p style="margin:0;font-size:14px;line-height:1.5;color:#3E504D">Deze link is een uur geldig. Heb je niets aangevraagd? Negeer deze e-mail dan: je huidige wachtwoord blijft geldig.</p>
+                {{ else }}
+                <h1 style="margin:0 0 12px;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:26px;line-height:1.1">Nouveau mot de passe</h1>
+                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">Vous avez demandé à changer le mot de passe de votre compte TournaONE ({{ .Email }}). Cliquez sur le bouton ci-dessous pour en choisir un nouveau.</p>
+                <p style="margin:0 0 24px">
+                  <a href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&amp;type=recovery"
+                     style="display:inline-block;padding:16px 28px;border-radius:28px;background:#0F6B3A;color:#F4F1E8;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:15px;letter-spacing:1px;text-decoration:none">CHOISIR UN MOT DE PASSE</a>
+                </p>
+                <p style="margin:0;font-size:14px;line-height:1.5;color:#3E504D">Ce lien est valable une heure. Si vous n'avez rien demandé, ignorez cet e-mail : votre mot de passe actuel reste valable.</p>
+                {{ end }}
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "ios": {
+    "NSCameraUsageDescription": "TournaONE używa aparatu, aby zrobić zdjęcie do udostępnianej grafiki. Zdjęcie zostaje na Twoim telefonie.",
+    "NSPhotoLibraryUsageDescription": "TournaONE korzysta z Twoich zdjęć, aby wybrać tło udostępnianej grafiki. Zdjęcie zostaje na Twoim telefonie.",
+    "NSPhotoLibraryAddUsageDescription": "TournaONE zapisuje utworzone grafiki w Twoich zdjęciach."
+  }
+}

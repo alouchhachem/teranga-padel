@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+/*
+ * Les valeurs des couleurs viennent des thèmes de @tournois/core (brand.ts) :
+ * app/layout.tsx génère une règle [data-theme="<id>"] { --brand-…: … } par thème
+ * (lib/theme.ts), et le script de <head> pose data-theme sur <html>.
+ */
+@theme inline {
+  --color-background: var(--brand-background);
+  --color-background-deep: var(--brand-background-deep);
+  --color-glow: var(--brand-glow);
+  --color-card: var(--brand-card);
+  --color-accent: var(--brand-accent);
+  --color-on-accent: var(--brand-on-accent);
+  --color-foreground: var(--brand-text);
+  --color-muted: var(--brand-text-muted);
+  --color-line: var(--brand-border);
+  --color-field: var(--brand-field-border);
+  --color-line-subtle: var(--brand-border-subtle);
+  --color-placeholder: var(--brand-placeholder);
+  --color-danger: var(--brand-danger);
+  --color-live: var(--brand-live);
+  --color-warning: var(--brand-warning);
+  --color-warning-surface: var(--brand-warning-surface);
+  --color-warning-line: var(--brand-warning-border);
+  --font-display: var(--font-saira);
+  --font-sans: var(--font-space-grotesk);
+}
+
+body {
+  background: var(--brand-background);
+  color: var(--brand-text);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Défilé des prochains tournois (page d'accueil) */
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+.marquee-track {
+  animation: marquee 50s linear infinite;
+}
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+}
+
+/* Écran TV : bande des terrains et bandeau qui défilent en continu (liste dupliquée pour boucler). */
+@keyframes display-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+.display-band {
+  animation: display-scroll var(--band-duration, 40s) linear infinite;
+}
+.display-ticker {
+  animation: display-scroll var(--ticker-duration, 30s) linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .display-band,
+  .display-ticker {
+    animation: none;
+  }
+  /* Sans mouvement : les terrains passent à la ligne au lieu de défiler. */
+  .display-band {
+    width: auto;
+    flex-wrap: wrap;
+    row-gap: 0.875rem;
+  }
+  .display-band > [aria-hidden="true"] {
+    display: none;
+  }
+}
