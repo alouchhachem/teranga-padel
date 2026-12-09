@@ -1379,6 +1379,17 @@
       "visitorIntro": "Le calendrier des prochains tournois. Connectez-vous pour voir vos propres matchs.",
       "visitorEmpty": "Aucun tournoi à venir pour l'instant.",
       "visitorError": "Le calendrier n'a pas pu être chargé. Réessayez."
+    },
+    "featured": {
+      "title": "À l'affiche",
+      "live": "En direct",
+      "ongoing": "En cours",
+      "upcoming": "{count, plural, =0 {Aujourd'hui} one {Dans # jour} other {Dans # jours}}",
+      "asps": "Homologué ASPS",
+      "men": "{category} H",
+      "women": "{category} F",
+      "pairs": "{count, plural, one {# paire} other {# paires}}",
+      "open": "Voir le tournoi"
     }
   },
   "core": {

@@ -1379,6 +1379,17 @@
       "visitorIntro": "El calendario de los próximos torneos. Inicia sesión para ver tus propios partidos.",
       "visitorEmpty": "Aún no hay torneos próximos.",
       "visitorError": "No se pudo cargar el calendario. Inténtalo de nuevo."
+    },
+    "featured": {
+      "title": "Destacados",
+      "live": "En directo",
+      "ongoing": "En curso",
+      "upcoming": "{count, plural, =0 {Hoy} one {En # día} other {En # días}}",
+      "asps": "Homologado ASPS",
+      "men": "{category} M",
+      "women": "{category} F",
+      "pairs": "{count, plural, one {# pareja} other {# parejas}}",
+      "open": "Ver el torneo"
     }
   },
   "core": {

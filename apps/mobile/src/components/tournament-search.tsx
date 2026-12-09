@@ -1,7 +1,7 @@
 import { SPORT_IDS, formatDateArrow, sportLabel, type SportId } from '@tournois/core';
 import { followTournament } from '@tournois/supabase';
 import { useRouter } from 'expo-router';
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import { ActivityIndicator, Pressable, ScrollView, Text, TextInput, View } from 'react-native';
 import { useTranslations } from 'use-intl';
 
@@ -18,7 +18,18 @@ import { createThemedStyles, fontFamily, useTheme } from '@/theme';
  * (en cours et à venir d'abord) avec « Suivre » ; toucher un tournoi ouvre sa page publique.
  * « Près de chez vous » attend la position de l'appareil et des tournois géolocalisés : liste par date à la place.
  */
-export function TournamentSearch({ onCancel, autoFocus, canFollow = true }: { onCancel?: () => void; autoFocus?: boolean; canFollow?: boolean }) {
+export function TournamentSearch({
+  onCancel,
+  autoFocus,
+  canFollow = true,
+  header,
+}: {
+  onCancel?: () => void;
+  autoFocus?: boolean;
+  canFollow?: boolean;
+  /** Bloc affiché au-dessus de la recherche (carrousel « À l'affiche » de l'espace visiteur) */
+  header?: ReactNode;
+}) {
   const styles = useStyles();
   const { colors } = useTheme();
   const t = useTranslations('mobile.search');
@@ -49,6 +60,7 @@ export function TournamentSearch({ onCancel, autoFocus, canFollow = true }: { on
       style={styles.root}
       keyboardShouldPersistTaps="handled"
       contentContainerStyle={[styles.content, { paddingTop }]}>
+      {header}
       <View style={styles.searchRow}>
         <View style={styles.inputWrap}>
           <View style={styles.inputIcon} pointerEvents="none">

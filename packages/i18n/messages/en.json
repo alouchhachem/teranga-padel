@@ -1379,6 +1379,17 @@
       "visitorIntro": "The schedule of upcoming tournaments. Sign in to see your own matches.",
       "visitorEmpty": "No upcoming tournaments yet.",
       "visitorError": "The schedule could not be loaded. Try again."
+    },
+    "featured": {
+      "title": "Featured",
+      "live": "Live",
+      "ongoing": "Ongoing",
+      "upcoming": "{count, plural, =0 {Today} one {In # day} other {In # days}}",
+      "asps": "ASPS approved",
+      "men": "{category} Men",
+      "women": "{category} Women",
+      "pairs": "{count, plural, one {# pair} other {# pairs}}",
+      "open": "View tournament"
     }
   },
   "core": {

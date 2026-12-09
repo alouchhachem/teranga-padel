@@ -223,6 +223,52 @@ export async function searchPublicTournaments(
   }));
 }
 
+/** Tournoi « À l'affiche » (onglet Tournois) : affiche, paires engagées et catégories ASPS. */
+export type FeaturedTournament = {
+  id: string;
+  name: string;
+  city: string;
+  venue: string;
+  organizerName: string | null;
+  startsOn: string;
+  endsOn: string;
+  publicSlug: string;
+  following: boolean;
+  liveCount: number;
+  teamCount: number;
+  media: TournamentMedia;
+  /** Catégories ASPS : « P500 M », « P100 F »… */
+  categories: { category: string; gender: "M" | "F" }[];
+};
+
+/** Tournois publics en cours puis à venir, pour le carrousel « À l'affiche ». */
+export async function getFeaturedTournaments(supabase: TypedSupabaseClient, limit = 6): Promise<FeaturedTournament[]> {
+  const rows = await rpc<
+    {
+      id: string; name: string; city: string; venue: string; organizer_name: string | null; starts_on: string; ends_on: string;
+      public_slug: string; following: boolean; live_count: number; team_count: number; media: Json; categories: string[];
+    }[]
+  >(supabase.rpc("featured_tournaments", { p_limit: limit }));
+  return (rows ?? []).map((r) => ({
+    id: r.id,
+    name: r.name,
+    city: r.city,
+    venue: r.venue,
+    organizerName: r.organizer_name,
+    startsOn: r.starts_on,
+    endsOn: r.ends_on,
+    publicSlug: r.public_slug,
+    following: r.following,
+    liveCount: r.live_count,
+    teamCount: r.team_count,
+    media: tournamentMedia(supabase, r.media),
+    categories: (r.categories ?? []).map((c) => {
+      const [category = "", gender] = c.split(" ");
+      return { category, gender: gender === "F" ? "F" : "M" };
+    }),
+  }));
+}
+
 /** Tournoi suivi (tableau de bord) : direct, prochain match et finale à venir. */
 export type FollowedTournamentRow = {
   id: string;

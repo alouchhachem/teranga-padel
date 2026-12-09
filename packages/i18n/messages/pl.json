@@ -1379,6 +1379,17 @@
       "visitorIntro": "Kalendarz najbliższych turniejów. Zaloguj się, aby zobaczyć swoje mecze.",
       "visitorEmpty": "Brak nadchodzących turniejów.",
       "visitorError": "Nie udało się wczytać kalendarza. Spróbuj ponownie."
+    },
+    "featured": {
+      "title": "Polecane",
+      "live": "Na żywo",
+      "ongoing": "W trakcie",
+      "upcoming": "{count, plural, =0 {Dzisiaj} one {Za # dzień} few {Za # dni} many {Za # dni} other {Za # dnia}}",
+      "asps": "Zatwierdzony przez ASPS",
+      "men": "{category} M",
+      "women": "{category} K",
+      "pairs": "{count, plural, one {# para} few {# pary} many {# par} other {# pary}}",
+      "open": "Zobacz turniej"
     }
   },
   "core": {

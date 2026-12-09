@@ -17,6 +17,7 @@ import {
   SearchLink,
   SectionTitle,
 } from '@/components/dashboard';
+import { FeaturedTournaments } from '@/components/featured-tournaments';
 import { LoadState } from '@/components/tournament/ui';
 import { useAuth, useDisplayName } from '@/lib/auth';
 import { useCoreI18n } from '@/lib/i18n';
@@ -58,6 +59,8 @@ export default function DashboardScreen() {
         </Text>
         {isNew && <Text style={styles.subtitle}>{t('welcomeNew')}</Text>}
       </View>
+
+      <FeaturedTournaments />
 
       <PillButton label={t('createTournament')} onPress={() => router.push('/nouveau-tournoi')} />
 

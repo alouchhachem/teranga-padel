@@ -1379,6 +1379,17 @@
       "visitorIntro": "Der Kalender der nächsten Turniere. Melden Sie sich an, um Ihre eigenen Spiele zu sehen.",
       "visitorEmpty": "Noch keine kommenden Turniere.",
       "visitorError": "Der Kalender konnte nicht geladen werden. Versuchen Sie es erneut."
+    },
+    "featured": {
+      "title": "Im Fokus",
+      "live": "Live",
+      "ongoing": "Läuft",
+      "upcoming": "{count, plural, =0 {Heute} one {In # Tag} other {In # Tagen}}",
+      "asps": "ASPS-anerkannt",
+      "men": "{category} Herren",
+      "women": "{category} Damen",
+      "pairs": "{count, plural, one {# Paar} other {# Paare}}",
+      "open": "Turnier ansehen"
     }
   },
   "core": {

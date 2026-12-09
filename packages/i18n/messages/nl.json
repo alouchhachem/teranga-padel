@@ -1379,6 +1379,17 @@
       "visitorIntro": "De kalender van de komende toernooien. Log in om je eigen wedstrijden te zien.",
       "visitorEmpty": "Nog geen komende toernooien.",
       "visitorError": "De kalender kon niet worden geladen. Probeer het opnieuw."
+    },
+    "featured": {
+      "title": "Uitgelicht",
+      "live": "Live",
+      "ongoing": "Bezig",
+      "upcoming": "{count, plural, =0 {Vandaag} one {Over # dag} other {Over # dagen}}",
+      "asps": "Erkend door ASPS",
+      "men": "{category} Heren",
+      "women": "{category} Dames",
+      "pairs": "{count, plural, one {# koppel} other {# koppels}}",
+      "open": "Toernooi bekijken"
     }
   },
   "core": {

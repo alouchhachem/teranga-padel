@@ -1,4 +1,3 @@
-// Fichier généré par `supabase gen types typescript` (projet Teranga Padel, schéma public) : `pnpm db:types` en local.
 export type Json =
   | string
   | number
@@ -2608,6 +2607,24 @@ export type Database = {
         Args: { p_tournament_id: string }
         Returns: undefined
       }
+      featured_tournaments: {
+        Args: { p_limit?: number }
+        Returns: {
+          categories: string[]
+          city: string
+          ends_on: string
+          following: boolean
+          id: string
+          live_count: number
+          media: Json
+          name: string
+          organizer_name: string
+          public_slug: string
+          starts_on: string
+          team_count: number
+          venue: string
+        }[]
+      }
       feedback_admin_row: {
         Args: {
           f: Omit<
@@ -3425,4 +3442,3 @@ export const Constants = {
     },
   },
 } as const
-
