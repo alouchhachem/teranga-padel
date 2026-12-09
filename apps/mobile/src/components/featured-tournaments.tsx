@@ -16,8 +16,8 @@ const CORAL = '#FF7A66';
 const GAP = 12;
 
 /**
- * « À l'affiche » : carrousel des tournois publics en cours et à venir. Chaque carte montre l'affiche du
- * tournoi en entier, puis un bandeau avec l'état (en direct, en cours, à venir), les dates, le lieu, les catégories
+ * « À l'affiche » : carrousel compact des tournois publics en cours et à venir. Chaque carte montre la miniature
+ * de l'affiche, puis l'état (en direct, en cours, à venir), les dates, le lieu, les catégories
  * ASPS et le nombre de paires ; toucher la carte ouvre la page publique du tournoi.
  */
 export function FeaturedTournaments({ horizontalPadding = 20 }: { horizontalPadding?: number }) {
@@ -59,7 +59,7 @@ export function FeaturedTournaments({ horizontalPadding = 20 }: { horizontalPadd
       {items.length > 1 && (
         <View style={styles.dots} aria-hidden>
           {items.map((item, i) => (
-            <View key={item.id} style={[styles.dot, i === index && { width: 22, backgroundColor: colors.accent }]} />
+            <View key={item.id} style={[styles.dot, i === index && { width: 16, backgroundColor: colors.accent }]} />
           ))}
         </View>
       )}
@@ -78,35 +78,27 @@ function FeaturedCard({ tournament, width }: { tournament: FeaturedTournament; w
   const days = Math.round((Date.parse(`${tournament.startsOn}T00:00:00Z`) - Date.parse(`${today}T00:00:00Z`)) / 86_400_000);
   const statusColor = status === 'live' ? CORAL : status === 'ongoing' ? AQUA : colors.accent;
   const poster = tournament.media.poster;
-  const posterHeight = poster ? Math.round((width * poster.height) / poster.width) : Math.round(width * 0.6);
 
   return (
     <Pressable
       accessibilityRole="link"
       accessibilityLabel={`${tournament.name} · ${t('open')}`}
       onPress={() => router.push({ pathname: '/t/[slug]', params: { slug: tournament.publicSlug } })}
-      style={({ pressed }) => [styles.card, { width }, pressed && styles.pressed]}>
+      style={({ pressed }) => [styles.card, { width, borderLeftColor: colors.accent }, pressed && styles.pressed]}>
       {poster ? (
-        <Image source={{ uri: poster.url }} resizeMode="cover" style={[styles.poster, { height: posterHeight }]} accessibilityIgnoresInvertColors />
+        <Image source={{ uri: poster.url }} resizeMode="cover" style={styles.poster} accessibilityIgnoresInvertColors />
       ) : (
-        <View style={[styles.poster, styles.noPoster, { height: posterHeight }]}>
-          <CupIcon size={96} color={colors.accent} />
+        <View style={[styles.poster, styles.noPoster]}>
+          <CupIcon size={36} color={colors.accent} />
         </View>
       )}
-
-
-      <View style={[styles.panel, { borderLeftColor: colors.accent }]}>
+      <View style={styles.body}>
         <View style={styles.statusRow}>
           <View style={[styles.statusDot, { backgroundColor: statusColor }]} />
-          <Text style={[styles.status, { color: statusColor }]}>
+          <Text style={[styles.status, { color: statusColor }]} numberOfLines={1}>
             {status === 'upcoming' ? t('upcoming', { count: days }) : t(status)}
           </Text>
-          {tournament.categories.length > 0 && (
-            <View style={styles.asps}>
-              <View style={[styles.aspsDot, { backgroundColor: colors.accent }]} />
-              <Text style={styles.aspsText}>{t('asps')}</Text>
-            </View>
-          )}
+          {tournament.categories.length > 0 && <Text style={[styles.asps, { color: colors.accent }]}>ASPS</Text>}
         </View>
         <Text style={styles.name} numberOfLines={2}>
           {tournament.name}
@@ -114,22 +106,15 @@ function FeaturedCard({ tournament, width }: { tournament: FeaturedTournament; w
         <Text style={styles.meta} numberOfLines={1}>
           {formatDateArrow(i18n.locale, tournament.startsOn, tournament.endsOn)} · {tournament.venue}
         </Text>
-        {tournament.categories.length > 0 && (
-          <View style={styles.chips}>
-            {tournament.categories.map((c) => (
-              <View key={`${c.category}-${c.gender}`} style={[styles.chip, { borderColor: colors.accent }]}>
-                <Text style={[styles.chipText, { color: colors.accent }]}>
-                  {t(c.gender === 'F' ? 'women' : 'men', { category: c.category })}
-                </Text>
-              </View>
-            ))}
-          </View>
-        )}
-        <View style={styles.footer}>
+        <View style={styles.chips}>
+          {tournament.categories.map((c) => (
+            <View key={`${c.category}-${c.gender}`} style={[styles.chip, { borderColor: colors.accent }]}>
+              <Text style={[styles.chipText, { color: colors.accent }]}>
+                {t(c.gender === 'F' ? 'women' : 'men', { category: c.category })}
+              </Text>
+            </View>
+          ))}
           <Text style={styles.pairs}>{t('pairs', { count: tournament.teamCount })}</Text>
-          <View style={[styles.cta, { backgroundColor: colors.accent }]}>
-            <Text style={[styles.ctaText, { color: colors.onAccent }]}>{t('open')}</Text>
-          </View>
         </View>
       </View>
     </Pressable>
@@ -137,42 +122,30 @@ function FeaturedCard({ tournament, width }: { tournament: FeaturedTournament; w
 }
 
 const useStyles = createThemedStyles((colors) => ({
-  section: { gap: 12 },
-  title: { fontFamily: fontFamily.display, fontSize: 22, lineHeight: 26, color: colors.text, fontStyle: 'italic', textTransform: 'uppercase' },
-  card: { borderRadius: 26, overflow: 'hidden', backgroundColor: colors.card, alignSelf: 'flex-start' },
-  poster: { width: '100%' },
-  noPoster: { alignItems: 'center', justifyContent: 'center' },
-  asps: {
-    marginLeft: 'auto',
+  section: { gap: 10 },
+  title: { fontFamily: fontFamily.display, fontSize: 18, lineHeight: 22, color: colors.text, fontStyle: 'italic', textTransform: 'uppercase' },
+  card: {
     flexDirection: 'row',
-    alignItems: 'center',
-    gap: 6,
-    paddingHorizontal: 9,
-    paddingVertical: 4,
-    borderRadius: 999,
-    backgroundColor: colors.background,
-  },
-  aspsDot: { width: 7, height: 7, borderRadius: 4 },
-  aspsText: { fontFamily: fontFamily.bodySemiBold, fontSize: 11, color: colors.text, letterSpacing: 0.6, textTransform: 'uppercase' },
-  panel: {
-    padding: 16,
-    gap: 6,
+    gap: 12,
+    padding: 10,
+    borderRadius: 20,
     borderLeftWidth: 4,
     backgroundColor: colors.card,
   },
+  poster: { width: 84, height: 105, borderRadius: 12, backgroundColor: colors.background },
+  noPoster: { alignItems: 'center', justifyContent: 'center' },
+  body: { flex: 1, gap: 3, justifyContent: 'center' },
   statusRow: { flexDirection: 'row', alignItems: 'center', gap: 6 },
-  statusDot: { width: 8, height: 8, borderRadius: 4 },
-  status: { fontFamily: fontFamily.bodySemiBold, fontSize: 12, letterSpacing: 1.2, textTransform: 'uppercase' },
-  name: { fontFamily: fontFamily.display, fontSize: 24, lineHeight: 27, color: colors.text, fontStyle: 'italic', textTransform: 'uppercase' },
-  meta: { fontFamily: fontFamily.body, fontSize: 14, color: colors.textMuted },
-  chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 6, marginTop: 2 },
-  chip: { paddingHorizontal: 9, paddingVertical: 3, borderRadius: 8, borderWidth: 1 },
-  chipText: { fontFamily: fontFamily.bodySemiBold, fontSize: 12 },
-  footer: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: 6 },
-  pairs: { fontFamily: fontFamily.bodySemiBold, fontSize: 15, color: colors.text },
-  cta: { paddingHorizontal: 16, paddingVertical: 9, borderRadius: 999 },
-  ctaText: { fontFamily: fontFamily.bodySemiBold, fontSize: 14 },
+  statusDot: { width: 7, height: 7, borderRadius: 4 },
+  status: { flexShrink: 1, fontFamily: fontFamily.bodySemiBold, fontSize: 11, letterSpacing: 1, textTransform: 'uppercase' },
+  asps: { marginLeft: 'auto', fontFamily: fontFamily.bodySemiBold, fontSize: 11, letterSpacing: 1 },
+  name: { fontFamily: fontFamily.display, fontSize: 17, lineHeight: 20, color: colors.text, fontStyle: 'italic', textTransform: 'uppercase' },
+  meta: { fontFamily: fontFamily.body, fontSize: 12, color: colors.textMuted },
+  chips: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 5, marginTop: 3 },
+  chip: { paddingHorizontal: 6, paddingVertical: 1, borderRadius: 6, borderWidth: 1 },
+  chipText: { fontFamily: fontFamily.bodySemiBold, fontSize: 11 },
+  pairs: { fontFamily: fontFamily.bodySemiBold, fontSize: 12, color: colors.text, marginLeft: 2 },
   dots: { flexDirection: 'row', justifyContent: 'center', gap: 6 },
-  dot: { width: 8, height: 8, borderRadius: 4, backgroundColor: colors.borderSubtle },
-  pressed: { opacity: 0.9 },
+  dot: { width: 6, height: 6, borderRadius: 3, backgroundColor: colors.borderSubtle },
+  pressed: { opacity: 0.85 },
 }));
