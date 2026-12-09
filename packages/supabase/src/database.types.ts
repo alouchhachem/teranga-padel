@@ -2818,6 +2818,27 @@ export type Database = {
         Returns: Json
       }
       my_link_access: { Args: Record<PropertyKey, never>; Returns: Json }
+      my_match_history: {
+        Args: { p_limit?: number }
+        Returns: {
+          bracket: string
+          draw_name: string
+          finish: string
+          match_id: string
+          my_side: string
+          opponents: string
+          partner: string
+          phase: Database["public"]["Enums"]["draw_phase"]
+          played_on: string
+          pool_position: number
+          public_slug: string
+          score: Json
+          slot: number
+          sport: Database["public"]["Enums"]["sport"]
+          tournament_name: string
+          won: boolean
+        }[]
+      }
       my_player_matches: { Args: Record<PropertyKey, never>; Returns: Json }
       my_push_devices: { Args: Record<PropertyKey, never>; Returns: number }
       my_registrations: { Args: { p_draw_id?: string }; Returns: Json }

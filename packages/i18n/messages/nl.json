@@ -1330,7 +1330,16 @@
         "same": "Ongewijzigd",
         "newEntry": "Nieuw",
         "notLinkedTitle": "Je ASPS-fiche",
-        "notLinkedText": "Koppel je account aan je fiche in de ASPS-ranglijst om hier je officiële positie te zien."
+        "notLinkedText": "Koppel je account aan je fiche in de ASPS-ranglijst om hier je officiële positie te zien.",
+        "historyTitle": "Laatste wedstrijden",
+        "historyEmpty": "Nog geen wedstrijden gespeeld: je uitslagen verschijnen hier na je eerste wedstrijden.",
+        "win": "W",
+        "loss": "V",
+        "against": "tegen {names}",
+        "with": "met {name}",
+        "walkover": "Walk-over",
+        "historyAll": "Alle {count} wedstrijden bekijken",
+        "historyLess": "Minder tonen"
       }
     },
     "dashboard": {

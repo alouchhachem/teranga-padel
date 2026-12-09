@@ -456,3 +456,48 @@ export async function listMyPlayerMatches(supabase: TypedSupabaseClient): Promis
     };
   });
 }
+
+/** Match terminé du joueur connecté (historique du Profil), vu de son côté. */
+export type MatchHistoryItem = {
+  matchId: string;
+  playedOn: string | null;
+  tournamentName: string;
+  publicSlug: string | null;
+  sport: SportId;
+  drawName: string;
+  phase: DrawPhase;
+  bracket: "main" | "consolation";
+  slot: number;
+  poolPosition: number | null;
+  /** Côté du joueur dans le match (pour afficher le score de son point de vue) */
+  mySide: "a" | "b";
+  partner: string | null;
+  opponents: string;
+  score: MatchScore | null;
+  finish: MatchFinish | null;
+  won: boolean;
+};
+
+/** Derniers matchs terminés des paires où figure le nom de la fiche ASPS du joueur connecté. */
+export async function getMyMatchHistory(supabase: TypedSupabaseClient, limit = 20): Promise<MatchHistoryItem[]> {
+  const data = (await run(supabase.rpc("my_match_history", { p_limit: limit }))) as unknown;
+  const rows = Array.isArray(data) ? (data as Record<string, unknown>[]) : [];
+  return rows.map((r) => ({
+    matchId: String(r.match_id),
+    playedOn: typeof r.played_on === "string" ? r.played_on : null,
+    tournamentName: String(r.tournament_name ?? ""),
+    publicSlug: typeof r.public_slug === "string" ? r.public_slug : null,
+    sport: r.sport as SportId,
+    drawName: String(r.draw_name ?? ""),
+    phase: r.phase as DrawPhase,
+    bracket: r.bracket === "consolation" ? "consolation" : "main",
+    slot: Number(r.slot ?? 0),
+    poolPosition: r.pool_position == null ? null : Number(r.pool_position),
+    mySide: r.my_side === "b" ? "b" : "a",
+    partner: typeof r.partner === "string" ? r.partner : null,
+    opponents: String(r.opponents ?? ""),
+    score: parseMatchScore(r.score),
+    finish: (r.finish as MatchFinish | null) ?? null,
+    won: r.won === true,
+  }));
+}

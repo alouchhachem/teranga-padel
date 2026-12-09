@@ -1330,7 +1330,16 @@
         "same": "Unverändert",
         "newEntry": "Neu",
         "notLinkedTitle": "Ihr ASPS-Eintrag",
-        "notLinkedText": "Verknüpfen Sie Ihr Konto mit Ihrem Eintrag in der ASPS-Rangliste, um hier Ihren offiziellen Rang zu sehen."
+        "notLinkedText": "Verknüpfen Sie Ihr Konto mit Ihrem Eintrag in der ASPS-Rangliste, um hier Ihren offiziellen Rang zu sehen.",
+        "historyTitle": "Letzte Spiele",
+        "historyEmpty": "Noch keine Spiele: Ihre Ergebnisse erscheinen hier nach Ihren ersten Spielen.",
+        "win": "S",
+        "loss": "N",
+        "against": "gegen {names}",
+        "with": "mit {name}",
+        "walkover": "Kampflos",
+        "historyAll": "Alle {count} Spiele ansehen",
+        "historyLess": "Weniger anzeigen"
       }
     },
     "dashboard": {

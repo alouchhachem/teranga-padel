@@ -1330,7 +1330,16 @@
         "same": "Sin cambios",
         "newEntry": "Nuevo",
         "notLinkedTitle": "Tu ficha ASPS",
-        "notLinkedText": "Vincula tu cuenta a tu ficha de la clasificación ASPS para ver aquí tu clasificación oficial."
+        "notLinkedText": "Vincula tu cuenta a tu ficha de la clasificación ASPS para ver aquí tu clasificación oficial.",
+        "historyTitle": "Últimos partidos",
+        "historyEmpty": "Aún no has jugado partidos: tus resultados aparecerán aquí tras tus primeros partidos.",
+        "win": "V",
+        "loss": "D",
+        "against": "contra {names}",
+        "with": "con {name}",
+        "walkover": "Walkover",
+        "historyAll": "Ver los {count} partidos",
+        "historyLess": "Ver menos"
       }
     },
     "dashboard": {

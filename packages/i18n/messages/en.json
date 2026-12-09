@@ -1330,7 +1330,16 @@
         "same": "Unchanged",
         "newEntry": "New",
         "notLinkedTitle": "Your ASPS profile",
-        "notLinkedText": "Link your account to your ASPS ranking entry to show your official ranking here."
+        "notLinkedText": "Link your account to your ASPS ranking entry to show your official ranking here.",
+        "historyTitle": "Recent matches",
+        "historyEmpty": "No matches played yet: your results will appear here after your first matches.",
+        "win": "W",
+        "loss": "L",
+        "against": "vs {names}",
+        "with": "with {name}",
+        "walkover": "Walkover",
+        "historyAll": "See all {count} matches",
+        "historyLess": "Show less"
       }
     },
     "dashboard": {

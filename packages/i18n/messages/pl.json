@@ -1330,7 +1330,16 @@
         "same": "Bez zmian",
         "newEntry": "Nowy",
         "notLinkedTitle": "Twoja karta ASPS",
-        "notLinkedText": "Połącz konto ze swoją kartą w rankingu ASPS, aby zobaczyć tutaj swoje oficjalne miejsce."
+        "notLinkedText": "Połącz konto ze swoją kartą w rankingu ASPS, aby zobaczyć tutaj swoje oficjalne miejsce.",
+        "historyTitle": "Ostatnie mecze",
+        "historyEmpty": "Nie rozegrano jeszcze meczów: wyniki pojawią się tutaj po pierwszych meczach.",
+        "win": "W",
+        "loss": "P",
+        "against": "przeciw {names}",
+        "with": "z {name}",
+        "walkover": "Walkower",
+        "historyAll": "Zobacz wszystkie mecze ({count})",
+        "historyLess": "Pokaż mniej"
       }
     },
     "dashboard": {

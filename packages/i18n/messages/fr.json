@@ -1330,7 +1330,16 @@
         "same": "Stable",
         "newEntry": "Nouveau",
         "notLinkedTitle": "Votre fiche ASPS",
-        "notLinkedText": "Reliez votre compte à votre fiche du classement ASPS pour afficher ici votre classement officiel."
+        "notLinkedText": "Reliez votre compte à votre fiche du classement ASPS pour afficher ici votre classement officiel.",
+        "historyTitle": "Derniers matchs",
+        "historyEmpty": "Aucun match joué pour l'instant : vos résultats apparaîtront ici après vos premiers matchs.",
+        "win": "V",
+        "loss": "D",
+        "against": "contre {names}",
+        "with": "avec {name}",
+        "walkover": "Forfait",
+        "historyAll": "Voir les {count} matchs",
+        "historyLess": "Réduire"
       }
     },
     "dashboard": {
