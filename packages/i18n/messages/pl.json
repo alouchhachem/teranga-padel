@@ -1360,7 +1360,16 @@
       "empty": "No player found.",
       "rules": "Best 7 results over a rolling 12 months · ties share the same rank",
       "seeRanking": "See the ASPS ranking",
-      "rankLabel": "Rank"
+      "rankLabel": "Rank",
+      "suggestTitle": "Is this you?",
+      "suggestText": "Pick your name in the ranking.",
+      "suggestSearch": "Search my name",
+      "choose": "That's me",
+      "alreadyTaken": "Already linked",
+      "choice_pending": "Request sent: the ASPS will approve the link to this entry.",
+      "choice_taken": "This entry is already linked to another account.",
+      "suggestEmpty": "No close name. Try another spelling.",
+      "pendingClaim": "Request awaiting ASPS approval: {name}"
     },
     "calendar": {
       "title": "Moje nadchodzące mecze",
@@ -2233,7 +2242,8 @@
       "rankingValidated": "Nie znaleziono turnieju lub już został zatwierdzony.",
       "accountLinked": "Twoje konto jest już powiązane z wpisem w rankingu.",
       "playerLinked": "Ten wpis jest już powiązany z kontem.",
-      "claimResolved": "Nie znaleziono prośby lub została już rozpatrzona."
+      "claimResolved": "Nie znaleziono prośby lub została już rozpatrzona.",
+      "playerNotFound": "Nie znaleziono wpisu."
     },
     "score": {
       "chooseWalkover": "Wybierz drużynę, która oddaje mecz walkowerem.",

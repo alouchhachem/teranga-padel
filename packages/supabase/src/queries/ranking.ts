@@ -127,3 +127,28 @@ export async function getMyPendingClaim(supabase: TypedSupabaseClient): Promise<
   if (!data) return null;
   return { playerId: data.player_id, fullName: (data.ranked_players as { full_name: string } | null)?.full_name ?? "" };
 }
+
+export type PlayerSuggestion = { playerId: string; fullName: string; sex: RankingGender; rank: number | null; points: number | null; linked: boolean };
+
+/** Noms du classement proposés au compte connecté (proches de la recherche, ou de son nom de profil). */
+export async function suggestRankedPlayers(supabase: TypedSupabaseClient, query?: string): Promise<PlayerSuggestion[]> {
+  const { data, error } = await supabase.rpc("suggest_ranked_players", query?.trim() ? { p_query: query.trim() } : {});
+  if (error) throw toDataError(error);
+  return (data ?? []).map((r) => ({
+    playerId: r.player_id,
+    fullName: r.full_name,
+    sex: r.sex as RankingGender,
+    rank: r.rank,
+    points: r.points,
+    linked: r.linked,
+  }));
+}
+
+export type ChoiceResult = "linked" | "pending" | "taken" | "already_linked";
+
+/** Le joueur choisit sa fiche : reliée tout de suite si le nom est proche, sinon demande envoyée à l'ASPS. */
+export async function linkMyPlayerChoice(supabase: TypedSupabaseClient, playerId: string): Promise<ChoiceResult> {
+  const { data, error } = await supabase.rpc("link_my_player_choice", { p_player: playerId });
+  if (error) throw toDataError(error);
+  return data as ChoiceResult;
+}

@@ -1360,7 +1360,16 @@
       "empty": "Aucun joueur trouvé.",
       "rules": "7 meilleurs résultats sur 12 mois glissants · ex æquo au même rang",
       "seeRanking": "Voir le classement ASPS",
-      "rankLabel": "Rang"
+      "rankLabel": "Rang",
+      "suggestTitle": "Est-ce vous ?",
+      "suggestText": "Choisissez votre nom dans le classement.",
+      "suggestSearch": "Chercher mon nom",
+      "choose": "C'est moi",
+      "alreadyTaken": "Déjà relié",
+      "choice_pending": "Demande envoyée : l'ASPS validera le rattachement à cette fiche.",
+      "choice_taken": "Cette fiche est déjà reliée à un autre compte.",
+      "suggestEmpty": "Aucun nom proche. Essayez une autre orthographe.",
+      "pendingClaim": "Demande en attente de validation par l'ASPS : {name}"
     },
     "calendar": {
       "title": "Mes matchs à venir",
@@ -2233,7 +2242,8 @@
       "rankingValidated": "Tournoi introuvable ou déjà validé.",
       "accountLinked": "Votre compte est déjà relié à une fiche du classement.",
       "playerLinked": "Cette fiche est déjà reliée à un compte.",
-      "claimResolved": "Demande introuvable ou déjà traitée."
+      "claimResolved": "Demande introuvable ou déjà traitée.",
+      "playerNotFound": "Fiche introuvable."
     },
     "score": {
       "chooseWalkover": "Choisissez l'équipe déclarée forfait.",

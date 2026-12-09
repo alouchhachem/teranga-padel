@@ -1360,7 +1360,16 @@
       "empty": "No player found.",
       "rules": "Best 7 results over a rolling 12 months · ties share the same rank",
       "seeRanking": "See the ASPS ranking",
-      "rankLabel": "Rank"
+      "rankLabel": "Rank",
+      "suggestTitle": "Is this you?",
+      "suggestText": "Pick your name in the ranking.",
+      "suggestSearch": "Search my name",
+      "choose": "That's me",
+      "alreadyTaken": "Already linked",
+      "choice_pending": "Request sent: the ASPS will approve the link to this entry.",
+      "choice_taken": "This entry is already linked to another account.",
+      "suggestEmpty": "No close name. Try another spelling.",
+      "pendingClaim": "Request awaiting ASPS approval: {name}"
     },
     "calendar": {
       "title": "Mis próximos partidos",
@@ -2233,7 +2242,8 @@
       "rankingValidated": "Torneo no encontrado o ya validado.",
       "accountLinked": "Tu cuenta ya está vinculada a una ficha de la clasificación.",
       "playerLinked": "Esta ficha ya está vinculada a una cuenta.",
-      "claimResolved": "Solicitud no encontrada o ya tramitada."
+      "claimResolved": "Solicitud no encontrada o ya tramitada.",
+      "playerNotFound": "Ficha no encontrada."
     },
     "score": {
       "chooseWalkover": "Elige el equipo que no se presenta.",

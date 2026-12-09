@@ -6,7 +6,7 @@ REF='ielxrxhkfmffzwbuujsu'
 def q(sql):
     req=urllib.request.Request(f'https://api.supabase.com/v1/projects/{REF}/database/query',data=json.dumps({'query':sql}).encode(),headers={'Content-Type':'application/json','Authorization':'Bearer proxy-injected'},method='POST')
     try:
-        with urllib.request.urlopen(req,timeout=300) as r: return True,r.read().decode()[:300]
+        with urllib.request.urlopen(req,timeout=300) as r: return True,r.read().decode()
     except urllib.error.HTTPError as e: return False,e.read().decode()[:1500]
 ok,out=q("create schema if not exists supabase_migrations; create table if not exists supabase_migrations.schema_migrations (version text primary key, statements text[], name text); select coalesce(json_agg(version),'[]') v from supabase_migrations.schema_migrations")
 done=set(json.loads(out)[0]['v']) if ok else set()

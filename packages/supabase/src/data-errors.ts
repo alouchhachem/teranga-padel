@@ -64,6 +64,7 @@ const sport = (value: string) => (isSportId(value) ? `@core.sports.${value}.inli
  */
 const SQL_MESSAGES: { pattern: RegExp; key: string; params?: (match: RegExpExecArray) => Record<string, string | number> }[] = [
   // Classement ASPS
+  { pattern: /^Fiche introuvable\.$/, key: "playerNotFound" },
   { pattern: /^Place (\d+) hors du tournoi \((\d+) paires\)\.$/, key: "rankOutside", params: (m) => ({ place: Number(m[1]), pairs: Number(m[2]) }) },
   { pattern: /^Un tournoi dames ne compte que des joueuses\.$/, key: "womenOnly" },
   { pattern: /^Réservé à l'ASPS\.$/, key: "aspsOnly" },

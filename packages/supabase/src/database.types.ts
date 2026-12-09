@@ -2778,6 +2778,7 @@ export type Database = {
         Returns: number
       }
       link_my_player: { Args: { p_full_name?: string }; Returns: string }
+      link_my_player_choice: { Args: { p_player: string }; Returns: string }
       link_pin: {
         Args: { p_link_id: string; p_nonce: string }
         Returns: string
@@ -2806,6 +2807,8 @@ export type Database = {
       my_team_in_match: { Args: { p_match_id: string }; Returns: string }
       optout_payment_reminders: { Args: { p_token: string }; Returns: Json }
       player_name_key: { Args: { p_name: string }; Returns: string }
+      player_name_overlap: { Args: { a: string; b: string }; Returns: number }
+      player_name_tokens: { Args: { p_name: string }; Returns: string[] }
       pool_standings: {
         Args: { p_draw_id: string }
         Returns: {
@@ -3153,6 +3156,18 @@ export type Database = {
       submit_ranking_tournament: {
         Args: { p_tournament: string }
         Returns: undefined
+      }
+      suggest_ranked_players: {
+        Args: { p_query?: string }
+        Returns: {
+          full_name: string
+          linked: boolean
+          player_id: string
+          points: number
+          rank: number
+          score: number
+          sex: Database["public"]["Enums"]["ranking_gender"]
+        }[]
       }
       swap_pool_teams: {
         Args: { p_team_a: string; p_team_b: string }

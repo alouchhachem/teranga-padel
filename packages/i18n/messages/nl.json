@@ -1360,7 +1360,16 @@
       "empty": "No player found.",
       "rules": "Best 7 results over a rolling 12 months · ties share the same rank",
       "seeRanking": "See the ASPS ranking",
-      "rankLabel": "Rank"
+      "rankLabel": "Rank",
+      "suggestTitle": "Is this you?",
+      "suggestText": "Pick your name in the ranking.",
+      "suggestSearch": "Search my name",
+      "choose": "That's me",
+      "alreadyTaken": "Already linked",
+      "choice_pending": "Request sent: the ASPS will approve the link to this entry.",
+      "choice_taken": "This entry is already linked to another account.",
+      "suggestEmpty": "No close name. Try another spelling.",
+      "pendingClaim": "Request awaiting ASPS approval: {name}"
     },
     "calendar": {
       "title": "Mijn komende wedstrijden",
@@ -2233,7 +2242,8 @@
       "rankingValidated": "Toernooi niet gevonden of al gevalideerd.",
       "accountLinked": "Je account is al gekoppeld aan een ranglijstprofiel.",
       "playerLinked": "Dit profiel is al aan een account gekoppeld.",
-      "claimResolved": "Verzoek niet gevonden of al behandeld."
+      "claimResolved": "Verzoek niet gevonden of al behandeld.",
+      "playerNotFound": "Profiel niet gevonden."
     },
     "score": {
       "chooseWalkover": "Kies het team dat forfait geeft.",

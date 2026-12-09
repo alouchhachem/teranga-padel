@@ -1,7 +1,12 @@
 import {
   getCurrentRanking,
+  getDataErrorMessage,
+  getMyPendingClaim,
   getMyRankedPlayer,
   linkMyPlayer,
+  linkMyPlayerChoice,
+  suggestRankedPlayers,
+  type PlayerSuggestion,
   type LinkResult,
   type MyRankedPlayer,
   type RankingGender,
@@ -209,16 +214,90 @@ function PlayerCard({ player, loading, onLinked }: { player: MyRankedPlayer | nu
         <View style={styles.linkBox}>
           <Text style={styles.cardTitle}>{t('notLinkedTitle')}</Text>
           <Text style={styles.muted}>{result ? t(`link_${result}`) : t('notLinkedText')}</Text>
-          <Pressable
-            accessibilityRole="button"
-            disabled={linking}
-            onPress={link}
-            style={({ pressed }) => [styles.linkButton, { backgroundColor: colors.accent }, pressed && { opacity: 0.8 }]}>
-            <Text style={[styles.linkButtonText, { color: colors.onAccent }]}>{linking ? t('linking') : t('linkButton')}</Text>
-          </Pressable>
+          {!result && (
+            <Pressable
+              accessibilityRole="button"
+              disabled={linking}
+              onPress={link}
+              style={({ pressed }) => [styles.linkButton, { backgroundColor: colors.accent }, pressed && { opacity: 0.8 }]}>
+              <Text style={[styles.linkButtonText, { color: colors.onAccent }]}>{linking ? t('linking') : t('linkButton')}</Text>
+            </Pressable>
+          )}
+          {result && result !== 'linked' && result !== 'already_linked' && <Suggestions onLinked={onLinked} />}
         </View>
       )}
       {other && <Text style={styles.statSub}>{t('alsoIn', { rank: other.rank })}</Text>}
+    </View>
+  );
+}
+
+/** Noms du classement proposés quand le rattachement automatique n'a pas trouvé la fiche : le joueur choisit la sienne. */
+function Suggestions({ onLinked }: { onLinked: () => void }) {
+  const styles = useStyles();
+  const { colors } = useTheme();
+  const t = useTranslations('mobile.ranking');
+  const [query, setQuery] = useState('');
+  const [message, setMessage] = useState<string | null>(null);
+  const [busy, setBusy] = useState<string | null>(null);
+  const suggestions = useData(`suggest-${query.trim()}`, () => suggestRankedPlayers(supabase, query));
+  const pending = useData('pending-claim', () => getMyPendingClaim(supabase));
+
+  async function choose(s: PlayerSuggestion) {
+    setBusy(s.playerId);
+    try {
+      const outcome = await linkMyPlayerChoice(supabase, s.playerId);
+      if (outcome === 'linked' || outcome === 'already_linked') onLinked();
+      else {
+        setMessage(t(`choice_${outcome}`));
+        pending.reload();
+      }
+    } catch (e) {
+      setMessage(getDataErrorMessage(e));
+    } finally {
+      setBusy(null);
+    }
+  }
+
+  return (
+    <View style={styles.suggest}>
+      <Text style={styles.cardTitle}>{t('suggestTitle')}</Text>
+      <Text style={styles.muted}>{t('suggestText')}</Text>
+      {pending.data && <Text style={[styles.muted, { color: colors.accent }]}>{t('pendingClaim', { name: pending.data.fullName })}</Text>}
+      {message && <Text style={[styles.muted, { color: colors.accent }]}>{message}</Text>}
+      <TextInput
+        value={query}
+        onChangeText={setQuery}
+        placeholder={t('suggestSearch')}
+        placeholderTextColor={colors.placeholder}
+        style={styles.search}
+        autoCorrect={false}
+        accessibilityLabel={t('suggestSearch')}
+      />
+      {suggestions.data?.length === 0 && <Text style={styles.muted}>{t('suggestEmpty')}</Text>}
+      {(suggestions.data ?? []).map((s) => (
+        <View key={s.playerId} style={styles.suggestRow}>
+          <View style={styles.lineMain}>
+            <Text style={styles.lineName} numberOfLines={1}>
+              {s.fullName}
+            </Text>
+            <Text style={styles.lineSub}>
+              {`${s.sex === 'M' ? t('men') : t('women')}${s.rank ? ` · #${s.rank} · ${t('points', { points: s.points ?? 0 })}` : ''}`}
+            </Text>
+          </View>
+          {s.linked ? (
+            <Text style={styles.lineSub}>{t('alreadyTaken')}</Text>
+          ) : (
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel={`${t('choose')} : ${s.fullName}`}
+              disabled={busy !== null}
+              onPress={() => choose(s)}
+              style={({ pressed }) => [styles.chooseButton, { borderColor: colors.accent }, pressed && { opacity: 0.8 }]}>
+              <Text style={[styles.chooseText, { color: colors.accent }]}>{busy === s.playerId ? '…' : t('choose')}</Text>
+            </Pressable>
+          )}
+        </View>
+      ))}
     </View>
   );
 }
@@ -246,6 +325,10 @@ const useStyles = createThemedStyles((colors) => ({
   statRight: { alignItems: 'flex-end', gap: 4 },
   bigPoints: { fontFamily: fontFamily.display, fontSize: 26, color: colors.text },
   linkBox: { gap: 8 },
+  suggest: { gap: 8, marginTop: 8 },
+  suggestRow: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 8, borderTopWidth: 1, borderTopColor: colors.borderSubtle },
+  chooseButton: { minHeight: 40, paddingHorizontal: 12, borderRadius: 4, borderWidth: 1, alignItems: 'center', justifyContent: 'center' },
+  chooseText: { fontFamily: fontFamily.bodySemiBold, fontSize: 14 },
   linkButton: { minHeight: 44, borderRadius: 4, alignItems: 'center', justifyContent: 'center', marginTop: 4 },
   linkButtonText: { fontFamily: fontFamily.bodySemiBold, fontSize: 15 },
   segment: { flexDirection: 'row', backgroundColor: colors.card, borderRadius: 4, padding: 4, gap: 4 },
