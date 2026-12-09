@@ -1317,7 +1317,21 @@
       "appearanceHint": "Langue et thème de l'application",
       "demo": "Mode démo (développement) : aucune donnée réelle.",
       "notifications": "Notifications",
-      "notificationsHint": "Quand l'organisation appelle votre équipe ou envoie une annonce."
+      "notificationsHint": "Quand l'organisation appelle votre équipe ou envoie une annonce.",
+      "player": {
+        "official": "Classement officiel",
+        "rank": "Classement",
+        "of": "sur {total}",
+        "played": "Tournois joués",
+        "evolution": "Évolution",
+        "sinceLast": "depuis le dernier tournoi",
+        "up": "{count, plural, one {+# place} other {+# places}}",
+        "down": "{count, plural, one {−# place} other {−# places}}",
+        "same": "Stable",
+        "newEntry": "Nouveau",
+        "notLinkedTitle": "Votre fiche ASPS",
+        "notLinkedText": "Reliez votre compte à votre fiche du classement ASPS pour afficher ici votre classement officiel."
+      }
     },
     "dashboard": {
       "alerts": "Alertes",

@@ -1317,7 +1317,21 @@
       "appearanceHint": "Taal en thema van de app",
       "demo": "Demomodus (ontwikkeling): geen echte gegevens.",
       "notifications": "Meldingen",
-      "notificationsHint": "Wanneer de organisatie je team oproept of een mededeling stuurt."
+      "notificationsHint": "Wanneer de organisatie je team oproept of een mededeling stuurt.",
+      "player": {
+        "official": "Officiële ranglijst",
+        "rank": "Positie",
+        "of": "van {total}",
+        "played": "Toernooien",
+        "evolution": "Verschil",
+        "sinceLast": "sinds het laatste toernooi",
+        "up": "{count, plural, one {+# plaats} other {+# plaatsen}}",
+        "down": "{count, plural, one {−# plaats} other {−# plaatsen}}",
+        "same": "Ongewijzigd",
+        "newEntry": "Nieuw",
+        "notLinkedTitle": "Je ASPS-fiche",
+        "notLinkedText": "Koppel je account aan je fiche in de ASPS-ranglijst om hier je officiële positie te zien."
+      }
     },
     "dashboard": {
       "alerts": "Meldingen",

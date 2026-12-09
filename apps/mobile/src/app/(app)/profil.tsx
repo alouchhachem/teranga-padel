@@ -6,11 +6,12 @@ import { useLocale, useTranslations } from 'use-intl';
 
 import { useScreenTopPadding } from '@/components/auth-screen';
 import { Button } from '@/components/button';
+import { ProfilePlayerCard } from '@/components/profile-player-card';
 import { ChevronRightIcon, PaletteIcon, PenIcon, TeamIcon } from '@/components/icons';
-import { useAuth, useDisplayName } from '@/lib/auth';
+import { useAuth } from '@/lib/auth';
 import { createThemedStyles, fontFamily, useTheme } from '@/theme';
 
-/** Profil : nom affiché, e-mail, liens (Apparence, Notifications…), suppression du compte et déconnexion. */
+/** Profil : carte joueur (nom officiel, photo, classement ASPS), e-mail, liens (Apparence, Notifications…), suppression du compte et déconnexion. */
 export default function ProfileScreen() {
   const router = useRouter();
   const styles = useStyles();
@@ -24,10 +25,8 @@ export default function ProfileScreen() {
   const legal = useTranslations('legal');
   const locale = useLocale();
   const paddingTop = useScreenTopPadding();
-  const { session, signOut, demo } = useAuth();
-  const displayName = useDisplayName();
+  const { signOut, demo } = useAuth();
   const [signingOut, setSigningOut] = useState(false);
-  const initial = displayName.trim().charAt(0).toLocaleUpperCase(locale) || '?';
 
   async function handleSignOut() {
     setSigningOut(true);
@@ -41,15 +40,7 @@ export default function ProfileScreen() {
         {t('title')}
       </Text>
 
-      <View style={styles.identity}>
-        <View style={styles.avatar} aria-hidden>
-          <Text style={styles.avatarText}>{initial}</Text>
-        </View>
-        <View style={styles.identityText}>
-          <Text style={styles.name}>{displayName}</Text>
-          <Text style={styles.email}>{session?.user.email}</Text>
-        </View>
-      </View>
+      <ProfilePlayerCard />
 
       <Pressable
         accessibilityRole="link"
@@ -157,26 +148,6 @@ const useStyles = createThemedStyles((colors) => ({
     gap: 16,
   },
   title: { fontFamily: fontFamily.display, fontSize: 28, lineHeight: 34, color: colors.text },
-  identity: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 14,
-    padding: 18,
-    borderRadius: 18,
-    backgroundColor: colors.card,
-  },
-  avatar: {
-    width: 56,
-    height: 56,
-    borderRadius: 28,
-    backgroundColor: colors.accent,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  avatarText: { fontFamily: fontFamily.display, fontSize: 22, color: colors.onAccent },
-  identityText: { flex: 1, gap: 2 },
-  name: { fontFamily: fontFamily.display, fontSize: 20, lineHeight: 25, color: colors.text },
-  email: { fontFamily: fontFamily.body, fontSize: 14, color: colors.textMuted },
   sectionLabel: {
     marginTop: 8,
     fontFamily: fontFamily.bodySemiBold,

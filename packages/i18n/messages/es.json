@@ -1317,7 +1317,21 @@
       "appearanceHint": "Idioma y tema de la app",
       "demo": "Modo demo (desarrollo): ningún dato real.",
       "notifications": "Notificaciones",
-      "notificationsHint": "Cuando la organización avisa a tu equipo o envía un anuncio."
+      "notificationsHint": "Cuando la organización avisa a tu equipo o envía un anuncio.",
+      "player": {
+        "official": "Clasificación oficial",
+        "rank": "Puesto",
+        "of": "de {total}",
+        "played": "Torneos jugados",
+        "evolution": "Evolución",
+        "sinceLast": "desde el último torneo",
+        "up": "{count, plural, one {+# puesto} other {+# puestos}}",
+        "down": "{count, plural, one {−# puesto} other {−# puestos}}",
+        "same": "Sin cambios",
+        "newEntry": "Nuevo",
+        "notLinkedTitle": "Tu ficha ASPS",
+        "notLinkedText": "Vincula tu cuenta a tu ficha de la clasificación ASPS para ver aquí tu clasificación oficial."
+      }
     },
     "dashboard": {
       "alerts": "Avisos",

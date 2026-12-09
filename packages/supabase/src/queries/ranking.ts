@@ -60,7 +60,17 @@ export type MyRankedPlayer = {
   fullName: string;
   sex: RankingGender;
   /** Place dans chaque classement où le joueur figure (une joueuse peut aussi être classée chez les messieurs). */
-  rankings: { gender: RankingGender; rank: number; points: number; total: number; rankDelta: number | null; pointsDelta: number; isNew: boolean }[];
+  rankings: {
+    gender: RankingGender;
+    rank: number;
+    points: number;
+    total: number;
+    /** Tournois comptés au classement (12 mois glissants) */
+    tournamentsPlayed: number;
+    rankDelta: number | null;
+    pointsDelta: number;
+    isNew: boolean;
+  }[];
 };
 
 /** Fiche reliée au compte connecté, avec sa place au dernier classement publié ; null si pas encore reliée. */
@@ -74,7 +84,7 @@ export async function getMyRankedPlayer(supabase: TypedSupabaseClient, userId: s
   if (!player) return null;
   const { data: rows, error: rowsError } = await supabase
     .from("current_ranking")
-    .select("gender, rank, points, previous_rank, previous_points")
+    .select("gender, rank, points, tournaments_played, previous_rank, previous_points")
     .eq("player_id", player.id);
   if (rowsError) throw toDataError(rowsError);
   const rankings = await Promise.all(
@@ -90,6 +100,7 @@ export async function getMyRankedPlayer(supabase: TypedSupabaseClient, userId: s
         rank: r.rank ?? 0,
         points: r.points ?? 0,
         total: count ?? 0,
+        tournamentsPlayed: r.tournaments_played ?? 0,
         rankDelta: evolution.rankDelta,
         pointsDelta: evolution.pointsDelta,
         isNew: evolution.isNew,

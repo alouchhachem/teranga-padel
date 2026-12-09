@@ -1317,7 +1317,21 @@
       "appearanceHint": "Sprache und Design der App",
       "demo": "Demo-Modus (Entwicklung): keine echten Daten.",
       "notifications": "Benachrichtigungen",
-      "notificationsHint": "Wenn die Turnierleitung dein Team aufruft oder eine Mitteilung sendet."
+      "notificationsHint": "Wenn die Turnierleitung dein Team aufruft oder eine Mitteilung sendet.",
+      "player": {
+        "official": "Offizielle Rangliste",
+        "rank": "Rang",
+        "of": "von {total}",
+        "played": "Turniere",
+        "evolution": "Veränderung",
+        "sinceLast": "seit dem letzten Turnier",
+        "up": "{count, plural, one {+# Platz} other {+# Plätze}}",
+        "down": "{count, plural, one {−# Platz} other {−# Plätze}}",
+        "same": "Unverändert",
+        "newEntry": "Neu",
+        "notLinkedTitle": "Ihr ASPS-Eintrag",
+        "notLinkedText": "Verknüpfen Sie Ihr Konto mit Ihrem Eintrag in der ASPS-Rangliste, um hier Ihren offiziellen Rang zu sehen."
+      }
     },
     "dashboard": {
       "alerts": "Hinweise",

@@ -1317,7 +1317,21 @@
       "appearanceHint": "Język i motyw aplikacji",
       "demo": "Tryb demo (deweloperski): brak prawdziwych danych.",
       "notifications": "Powiadomienia",
-      "notificationsHint": "Gdy organizatorzy wzywają Twoją drużynę lub wysyłają komunikat."
+      "notificationsHint": "Gdy organizatorzy wzywają Twoją drużynę lub wysyłają komunikat.",
+      "player": {
+        "official": "Oficjalny ranking",
+        "rank": "Miejsce",
+        "of": "z {total}",
+        "played": "Rozegrane turnieje",
+        "evolution": "Zmiana",
+        "sinceLast": "od ostatniego turnieju",
+        "up": "{count, plural, one {+# miejsce} few {+# miejsca} many {+# miejsc} other {+# miejsca}}",
+        "down": "{count, plural, one {−# miejsce} few {−# miejsca} many {−# miejsc} other {−# miejsca}}",
+        "same": "Bez zmian",
+        "newEntry": "Nowy",
+        "notLinkedTitle": "Twoja karta ASPS",
+        "notLinkedText": "Połącz konto ze swoją kartą w rankingu ASPS, aby zobaczyć tutaj swoje oficjalne miejsce."
+      }
     },
     "dashboard": {
       "alerts": "Powiadomienia",

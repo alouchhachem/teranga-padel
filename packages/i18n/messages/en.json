@@ -1317,7 +1317,21 @@
       "appearanceHint": "App language and theme",
       "demo": "Demo mode (development): no real data.",
       "notifications": "Notifications",
-      "notificationsHint": "When the organisers call your team or send an announcement."
+      "notificationsHint": "When the organisers call your team or send an announcement.",
+      "player": {
+        "official": "Official ranking",
+        "rank": "Rank",
+        "of": "of {total}",
+        "played": "Tournaments",
+        "evolution": "Change",
+        "sinceLast": "since the last tournament",
+        "up": "{count, plural, one {+# place} other {+# places}}",
+        "down": "{count, plural, one {−# place} other {−# places}}",
+        "same": "Unchanged",
+        "newEntry": "New",
+        "notLinkedTitle": "Your ASPS profile",
+        "notLinkedText": "Link your account to your ASPS ranking entry to show your official ranking here."
+      }
     },
     "dashboard": {
       "alerts": "Alerts",
