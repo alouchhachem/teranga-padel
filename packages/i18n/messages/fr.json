@@ -1291,7 +1291,8 @@
       "profile": "Profil",
       "tournaments": "Tournois",
       "ranking": "Classement",
-      "calendar": "Calendrier"
+      "calendar": "Calendrier",
+      "signIn": "Se connecter"
     },
     "alerts": {
       "title": "Alertes",
@@ -1355,8 +1356,6 @@
       "link_taken": "Cette fiche est déjà reliée à un autre compte. Contactez l'ASPS.",
       "link_ambiguous": "Plusieurs joueurs portent ce nom : l'ASPS validera votre demande.",
       "link_not_found": "Aucun joueur classé à ce nom. Vérifiez le nom de votre profil.",
-      "visitorTitle": "Classement officiel ASPS",
-      "visitorText": "Créez votre compte pour voir votre carte joueur.",
       "empty": "Aucun joueur trouvé.",
       "rules": "7 meilleurs résultats sur 12 mois glissants · ex æquo au même rang",
       "seeRanking": "Voir le classement ASPS",
@@ -1375,7 +1374,11 @@
       "title": "Mes matchs à venir",
       "intro": "Vos prochains matchs dans les tournois où vous êtes engagé.",
       "empty": "Aucun match à venir. Inscrivez-vous à un tournoi depuis l'onglet Tournois.",
-      "unscheduled": "Horaire à venir"
+      "unscheduled": "Horaire à venir",
+      "visitorTitle": "Tournois à venir",
+      "visitorIntro": "Le calendrier des prochains tournois. Connectez-vous pour voir vos propres matchs.",
+      "visitorEmpty": "Aucun tournoi à venir pour l'instant.",
+      "visitorError": "Le calendrier n'a pas pu être chargé. Réessayez."
     }
   },
   "core": {

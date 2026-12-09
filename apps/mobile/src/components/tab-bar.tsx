@@ -1,31 +1,52 @@
 import type { BottomTabBarProps } from 'expo-router/js-tabs';
+import { useRouter } from 'expo-router';
 import type { ComponentType } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import { useTranslations } from 'use-intl';
 
-import { CalendarIcon, CupIcon, PodiumIcon, UserIcon } from '@/components/icons';
+import { CalendarIcon, CupIcon, LogInIcon, PodiumIcon, UserIcon } from '@/components/icons';
 import { createThemedStyles, fontFamily, useTheme } from '@/theme';
 
 type TabIcon = ComponentType<{ size?: number; color: string }>;
 
-type Tab = { name: string; label: 'tournaments' | 'calendar' | 'ranking' | 'profile'; icon: TabIcon };
+type Tab = { name: string; label: 'tournaments' | 'calendar' | 'ranking' | 'profile' | 'signIn'; icon: TabIcon; href?: '/connexion' };
 
-/** Onglets de l'espace connecté : Tournois et Calendrier à gauche, Classement au centre (bouton surélevé), Profil à droite. */
-const LEFT: Tab[] = [
-  { name: 'accueil', label: 'tournaments', icon: CupIcon },
-  { name: 'calendrier', label: 'calendar', icon: CalendarIcon },
-];
-const CENTER: Tab = { name: 'classement', label: 'ranking', icon: PodiumIcon };
-const RIGHT: Tab[] = [{ name: 'profil', label: 'profile', icon: UserIcon }];
+type Layout = { left: Tab[]; center: Tab; right: Tab[] };
+
+/** Joueur : Tournois et Calendrier à gauche, Classement au centre (bouton surélevé), Profil à droite. */
+const PLAYER: Layout = {
+  left: [
+    { name: 'accueil', label: 'tournaments', icon: CupIcon },
+    { name: 'calendrier', label: 'calendar', icon: CalendarIcon },
+  ],
+  center: { name: 'classement', label: 'ranking', icon: PodiumIcon },
+  right: [{ name: 'profil', label: 'profile', icon: UserIcon }],
+};
+
+/** Visiteur : même barre, sans Profil ; à droite, « Se connecter » ouvre la connexion. */
+const VISITOR: Layout = {
+  left: [
+    { name: 'tournois', label: 'tournaments', icon: CupIcon },
+    { name: 'calendrier', label: 'calendar', icon: CalendarIcon },
+  ],
+  center: { name: 'classement', label: 'ranking', icon: PodiumIcon },
+  right: [{ name: 'connexion', label: 'signIn', icon: LogInIcon, href: '/connexion' }],
+};
 
 /** Barre d'onglets du bas (thème Night Court). */
-export function TabBar({ state, emitter, navigateToTab, insets }: BottomTabBarProps) {
+export function TabBar({ state, emitter, navigateToTab, insets, visitor = false }: BottomTabBarProps & { visitor?: boolean }) {
   const styles = useStyles();
   const { colors } = useTheme();
   const t = useTranslations('mobile.tabs');
+  const router = useRouter();
   const focusedName = state.routes[state.index]?.name;
+  const { left: LEFT, center: CENTER, right: RIGHT } = visitor ? VISITOR : PLAYER;
 
   const press = (tab: Tab) => {
+    if (tab.href) {
+      router.push(tab.href);
+      return;
+    }
     const route = state.routes.find((r) => r.name === tab.name);
     if (!route) return;
     const event = emitter.emit({ type: 'tabPress', target: route.key, canPreventDefault: true });
@@ -39,8 +60,8 @@ export function TabBar({ state, emitter, navigateToTab, insets }: BottomTabBarPr
     return (
       <Pressable
         key={tab.name}
-        role="tab"
-        aria-selected={focused}
+        role={tab.href ? 'link' : 'tab'}
+        aria-selected={tab.href ? undefined : focused}
         accessibilityLabel={t(tab.label)}
         onPress={() => press(tab)}
         style={({ pressed }) => [styles.item, pressed && styles.pressed]}>

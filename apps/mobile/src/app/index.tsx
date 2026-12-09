@@ -91,8 +91,8 @@ export default function WelcomeScreen() {
         </View>
         <View style={styles.actions}>
           <Button label={t('signIn')} href="/connexion" />
-          <Button label={t('visit')} href="/decouvrir" variant="outline" />
-          <Button label={tr('seeRanking')} href="/classement-asps" variant="outline" />
+          <Button label={t('visit')} href="/visite/tournois" variant="outline" />
+          <Button label={tr('seeRanking')} href="/visite/classement" variant="outline" />
           <View style={styles.legal}>
             {LEGAL_DOCS.map((doc) => (
               <Pressable key={doc} accessibilityRole="link" hitSlop={6} onPress={() => router.push(LEGAL_PATHS[doc] as Href)}>

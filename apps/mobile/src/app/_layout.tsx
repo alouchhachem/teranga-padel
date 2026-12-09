@@ -66,6 +66,8 @@ function ThemedApp() {
           <Stack.Screen name="inscription" />
           <Stack.Screen name="mot-de-passe-oublie" />
           <Stack.Screen name="email-envoye" />
+          {/* Espace visiteur : même barre que le joueur, sans Profil ni carte au classement. */}
+          <Stack.Screen name="visite" />
         </Stack.Protected>
 
         {/* Espace connecté. Sans session → accueil. */}

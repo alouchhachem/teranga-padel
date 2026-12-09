@@ -57,14 +57,7 @@ export function RankingScreen({ signedIn }: { signedIn: boolean }) {
       <Text style={styles.title} accessibilityRole="header">
         {t('title')}
       </Text>
-      {signedIn ? (
-        <PlayerCard player={me.data} loading={me.loading} onLinked={me.reload} />
-      ) : (
-        <View style={styles.card}>
-          <Text style={styles.cardTitle}>{t('visitorTitle')}</Text>
-          <Text style={styles.muted}>{t('visitorText')}</Text>
-        </View>
-      )}
+      {signedIn && <PlayerCard player={me.data} loading={me.loading} onLinked={me.reload} />}
 
       <View style={styles.segment} role="tablist">
         {(['M', 'F'] as const).map((g) => {

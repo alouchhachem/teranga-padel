@@ -1291,7 +1291,8 @@
       "profile": "Profiel",
       "tournaments": "Toernooien",
       "ranking": "Ranglijst",
-      "calendar": "Kalender"
+      "calendar": "Kalender",
+      "signIn": "Inloggen"
     },
     "alerts": {
       "title": "Meldingen",
@@ -1355,8 +1356,6 @@
       "link_taken": "This entry is already linked to another account. Contact the ASPS.",
       "link_ambiguous": "Several players share this name: the ASPS will review your request.",
       "link_not_found": "No ranked player with this name. Check your profile name.",
-      "visitorTitle": "Official ASPS ranking",
-      "visitorText": "Create your account to see your player card.",
       "empty": "No player found.",
       "rules": "Best 7 results over a rolling 12 months · ties share the same rank",
       "seeRanking": "See the ASPS ranking",
@@ -1375,7 +1374,11 @@
       "title": "Mijn komende wedstrijden",
       "intro": "Je volgende wedstrijden in de toernooien waarvoor je bent ingeschreven.",
       "empty": "Geen komende wedstrijden. Schrijf je in via het tabblad Toernooien.",
-      "unscheduled": "Tijd volgt"
+      "unscheduled": "Tijd volgt",
+      "visitorTitle": "Komende toernooien",
+      "visitorIntro": "De kalender van de komende toernooien. Log in om je eigen wedstrijden te zien.",
+      "visitorEmpty": "Nog geen komende toernooien.",
+      "visitorError": "De kalender kon niet worden geladen. Probeer het opnieuw."
     }
   },
   "core": {

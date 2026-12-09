@@ -1,6 +1,6 @@
-import { RankingScreen } from '@/components/ranking';
+import { Redirect } from 'expo-router';
 
-/** Classement ASPS ouvert à tous, sans compte (lien depuis l'écran d'accueil des visiteurs). */
-export default function PublicRankingScreen() {
-  return <RankingScreen signedIn={false} />;
+/** Ancienne adresse du classement public : renvoie vers l'onglet Classement de l'espace visiteur. */
+export default function PublicRankingRedirect() {
+  return <Redirect href="/visite/classement" />;
 }

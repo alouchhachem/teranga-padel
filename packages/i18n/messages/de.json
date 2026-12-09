@@ -1291,7 +1291,8 @@
       "profile": "Profil",
       "tournaments": "Turniere",
       "ranking": "Rangliste",
-      "calendar": "Kalender"
+      "calendar": "Kalender",
+      "signIn": "Anmelden"
     },
     "alerts": {
       "title": "Hinweise",
@@ -1355,8 +1356,6 @@
       "link_taken": "This entry is already linked to another account. Contact the ASPS.",
       "link_ambiguous": "Several players share this name: the ASPS will review your request.",
       "link_not_found": "No ranked player with this name. Check your profile name.",
-      "visitorTitle": "Official ASPS ranking",
-      "visitorText": "Create your account to see your player card.",
       "empty": "No player found.",
       "rules": "Best 7 results over a rolling 12 months · ties share the same rank",
       "seeRanking": "See the ASPS ranking",
@@ -1375,7 +1374,11 @@
       "title": "Meine nächsten Spiele",
       "intro": "Ihre nächsten Spiele in den Turnieren, für die Sie gemeldet sind.",
       "empty": "Keine anstehenden Spiele. Melden Sie sich im Tab Turniere an.",
-      "unscheduled": "Uhrzeit folgt"
+      "unscheduled": "Uhrzeit folgt",
+      "visitorTitle": "Kommende Turniere",
+      "visitorIntro": "Der Kalender der nächsten Turniere. Melden Sie sich an, um Ihre eigenen Spiele zu sehen.",
+      "visitorEmpty": "Noch keine kommenden Turniere.",
+      "visitorError": "Der Kalender konnte nicht geladen werden. Versuchen Sie es erneut."
     }
   },
   "core": {
