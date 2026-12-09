@@ -1300,7 +1300,7 @@
     },
     "home": {
       "welcome": "Witaj, {name}!",
-      "welcomeNew": "Obserwuj turniej lub zorganizuj własny.",
+      "welcomeNew": "Obserwuj turniej, aby widzieć tutaj jego terminy, wyniki i relację na żywo.",
       "followed": "Obserwowane turnieje",
       "followedEmptyNew": "Nie obserwujesz jeszcze żadnego turnieju. Obserwuj jakiś, aby widzieć tu godziny, wyniki i mecze na żywo.",
       "followedEmpty": "Nie obserwujesz jeszcze żadnego turnieju. Otwórz turniej z wyszukiwarki i dotknij „Obserwuj”.",

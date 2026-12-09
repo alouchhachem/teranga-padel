@@ -1300,7 +1300,7 @@
     },
     "home": {
       "welcome": "Willkommen, {name}!",
-      "welcomeNew": "Folgen Sie einem Turnier oder organisieren Sie Ihr eigenes.",
+      "welcomeNew": "Folgen Sie einem Turnier, um hier Termine, Ergebnisse und Live-Spielstände zu sehen.",
       "followed": "Gefolgte Turniere",
       "followedEmptyNew": "Sie folgen noch keinem Turnier. Folgen Sie einem, um hier Termine, Ergebnisse und Live-Spiele zu sehen.",
       "followedEmpty": "Du folgst noch keinem Turnier. Öffne ein Turnier über die Suche und tippe auf „Folgen“.",

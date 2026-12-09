@@ -1300,7 +1300,7 @@
     },
     "home": {
       "welcome": "Welkom, {name}!",
-      "welcomeNew": "Volg een toernooi of organiseer je eigen toernooi.",
+      "welcomeNew": "Volg een toernooi om hier de data, uitslagen en live-standen te zien.",
       "followed": "Gevolgde toernooien",
       "followedEmptyNew": "Je volgt nog geen toernooi. Volg er een om hier tijden, uitslagen en live wedstrijden te zien.",
       "followedEmpty": "Je volgt nog geen toernooi. Open een toernooi via de zoekfunctie en tik op „Volgen”.",

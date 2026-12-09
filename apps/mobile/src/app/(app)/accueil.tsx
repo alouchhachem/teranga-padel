@@ -7,13 +7,10 @@ import { useScreenTopPadding } from '@/components/auth-screen';
 import {
   DashboardHeader,
   EmptyCard,
-  EmptyStrong,
   EmptyText,
   FollowedList,
   LiveTournamentCard,
-  OrganizedTiles,
   PillButton,
-  PlusBadge,
   SearchLink,
   SectionTitle,
 } from '@/components/dashboard';
@@ -25,7 +22,7 @@ import { takePendingPath } from '@/lib/public';
 import { useDashboardData } from '@/lib/tournaments';
 import { createThemedStyles, fontFamily } from '@/theme';
 
-/** Tableau de bord (maquettes Dash-CD-Nouveau et Dash-CD-Actif). */
+/** Onglet Tournois du joueur : « À l'affiche », recherche et tournois suivis (la création de tournoi est réservée aux clubs). */
 export default function DashboardScreen() {
   const router = useRouter();
   const styles = useStyles();
@@ -35,8 +32,8 @@ export default function DashboardScreen() {
   const firstName = displayName.split(/\s+/)[0] || displayName;
   const { session } = useAuth();
   const i18n = useCoreI18n();
-  const { live, organized, followed, followedCount, loading, error, reload } = useDashboardData(session?.user.id ?? null, i18n);
-  const isNew = !loading && !error && !live && organized.length === 0 && followed.length === 0;
+  const { live, followed, followedCount, loading, error, reload } = useDashboardData(session?.user.id ?? null, i18n);
+  const isNew = !loading && !error && !live && followed.length === 0;
   // Page publique d'un tournoi suivi ; « Tout voir » : la recherche (tournois suivis marqués).
   const openFollowed = (slug: string) => router.push({ pathname: '/t/[slug]', params: { slug } });
   const openSearch = () => router.push('/recherche');
@@ -47,7 +44,6 @@ export default function DashboardScreen() {
       if (pending) router.push(pending as Href);
     }, [router]),
   );
-  const openOrganized = (id: string) => router.push({ pathname: '/tournoi/[id]', params: { id } });
 
   return (
     <ScrollView style={styles.root} contentContainerStyle={[styles.content, { paddingTop }]}>
@@ -62,11 +58,9 @@ export default function DashboardScreen() {
 
       <FeaturedTournaments />
 
-      <PillButton label={t('createTournament')} onPress={() => router.push('/nouveau-tournoi')} />
-
       <SearchLink />
 
-      {(loading || error) && organized.length === 0 ? (
+      {(loading || error) && followed.length === 0 ? (
         <LoadState loading={loading} error={error} onRetry={reload} />
       ) : isNew ? (
         <>
@@ -75,22 +69,10 @@ export default function DashboardScreen() {
             <EmptyText>{t('followedEmptyNew')}</EmptyText>
             <PillButton label={t('findTournament')} onPress={() => router.push('/recherche')} />
           </EmptyCard>
-
-          <SectionTitle title={t('organized')} />
-          <EmptyCard row>
-            <PlusBadge />
-            <EmptyText>{t.rich('organizedEmpty', { strong: (chunks) => <EmptyStrong>{chunks}</EmptyStrong> })}</EmptyText>
-          </EmptyCard>
         </>
       ) : (
         <>
           {live && <LiveTournamentCard tournament={live} onOpen={() => openFollowed(live.slug)} />}
-          {organized.length > 0 && (
-            <>
-              <SectionTitle title={t('organized')} />
-              <OrganizedTiles tournaments={organized} onOpen={openOrganized} />
-            </>
-          )}
           {followed.length === 0 && (
             <>
               <SectionTitle title={t('followed')} />

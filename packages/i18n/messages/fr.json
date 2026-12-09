@@ -1300,7 +1300,7 @@
     },
     "home": {
       "welcome": "Bienvenue {name} !",
-      "welcomeNew": "Suivez un tournoi ou organisez le vôtre pour commencer.",
+      "welcomeNew": "Suivez un tournoi pour retrouver ici ses dates, ses résultats et le direct.",
       "followed": "Tournois suivis",
       "followedEmptyNew": "Vous ne suivez encore aucun tournoi. Suivez-en un pour voir ici ses dates, ses résultats et le direct.",
       "followedEmpty": "Vous ne suivez encore aucun tournoi. Ouvrez un tournoi depuis la recherche et touchez « Suivre ».",

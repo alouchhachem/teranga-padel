@@ -1300,7 +1300,7 @@
     },
     "home": {
       "welcome": "¡Te damos la bienvenida, {name}!",
-      "welcomeNew": "Sigue un torneo u organiza el tuyo para empezar.",
+      "welcomeNew": "Sigue un torneo para ver aquí sus fechas, resultados y el directo.",
       "followed": "Torneos que sigo",
       "followedEmptyNew": "Todavía no sigues ningún torneo. Sigue uno para ver aquí sus fechas, sus resultados y el directo.",
       "followedEmpty": "Todavía no sigues ningún torneo. Abre un torneo desde la búsqueda y toca «Seguir».",

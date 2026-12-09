@@ -1300,7 +1300,7 @@
     },
     "home": {
       "welcome": "Welcome {name}!",
-      "welcomeNew": "Follow a tournament or organise your own to get started.",
+      "welcomeNew": "Follow a tournament to see its dates, results and live scores here.",
       "followed": "Followed tournaments",
       "followedEmptyNew": "You're not following any tournament yet. Follow one to see its dates, results and live updates here.",
       "followedEmpty": "You are not following any tournament yet. Open a tournament from the search and tap “Follow”.",
