@@ -13,7 +13,7 @@
 --                  3. photos de la galerie ajoutées par le compte (tous les tournois), réactions du compte ;
 --                  4. suggestions anonymisées (auteur et capture retirés, plus de réponse par e-mail) ;
 --                  5. ligne auth.users : le reste suit les clés étrangères (voir ci-dessous).
---   Comptes anonymes (équipe d'organisation entrée par lien) : refusés. Ce n'est pas un compte TournaONE : la
+--   Comptes anonymes (équipe d'organisation entrée par lien) : refusés. Ce n'est pas un compte Teranga Padel : la
 --                  personne utilise « Quitter » et la session est nettoyée par `cleanup_anonymous_users`.
 --
 -- Clés étrangères vers auth.users vérifiées sur la base réelle (aucune vers profiles) :

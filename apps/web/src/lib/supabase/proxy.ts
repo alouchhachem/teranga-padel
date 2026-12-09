@@ -55,7 +55,7 @@ export async function refreshSession(request: NextRequest): Promise<SessionState
   } catch {
     // Service d'authentification injoignable : on traite la requête comme anonyme.
   }
-  if (process.env.NODE_ENV === "development" && process.env.TOURNAONE_DEMO_SESSION === "1") {
+  if (process.env.NODE_ENV === "development" && process.env.TERANGA_PADEL_DEMO_SESSION === "1") {
     signedIn = true;
   }
   return { signedIn, anonymous, cookies };

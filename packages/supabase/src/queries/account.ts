@@ -28,7 +28,7 @@ export type OwnedTournament = {
   photos: number;
   hasLogo: boolean;
   hasPoster: boolean;
-  /** Co-organisateurs avec un compte TournaONE (vide : le tournoi sera supprimé). */
+  /** Co-organisateurs avec un compte Teranga Padel (vide : le tournoi sera supprimé). */
   candidates: DeletionCandidate[];
 };
 

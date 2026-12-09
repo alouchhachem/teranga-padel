@@ -16,7 +16,7 @@ export function SiteFooter() {
     { title: t("features"), links: FEATURE_LINKS.map((key) => ({ href: "#", label: t(`links.${key}`) })) },
     { title: t("sports"), links: SPORT_IDS.map((id) => ({ href: "#", label: sportLabel(i18n, id) })) },
     {
-      title: "TournaONE",
+      title: "Teranga Padel",
       links: BRAND_LINKS.map((key) => ({
         href: key === "pricing" ? "/tarifs" : key === "contact" ? `mailto:${LEGAL_INFO.email}` : "#",
         label: t(`links.${key}`),
@@ -47,7 +47,7 @@ export function SiteFooter() {
         ))}
       </div>
       <div className="mx-auto flex max-w-6xl flex-col gap-2 border-t border-line px-4 py-6 text-sm text-muted sm:flex-row sm:justify-between sm:px-6">
-        <p>© {2026} TournaONE</p>
+        <p>© {2026} Teranga Padel</p>
         <div className="flex flex-wrap gap-x-6 gap-y-2">
           {LEGAL_DOCS.map((doc) => (
             <Link key={doc} href={LEGAL_PATHS[doc]} className="hover:text-foreground">

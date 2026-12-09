@@ -345,7 +345,7 @@ export function teamCalendar(i18n: CoreI18n, board: TournamentBoard, teamIds: re
   const lines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//TournaONE//Public page//EN",
+    "PRODID:-//Teranga Padel//Public page//EN",
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
     `X-WR-CALNAME:${icsEscape(i18n.t("core.publicPage.calendarName", { tournament: board.tournament.name }))}`,

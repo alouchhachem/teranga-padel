@@ -244,8 +244,8 @@ describe("agenda (.ics)", () => {
     expect(ics.endsWith("END:VCALENDAR\r\n")).toBe(true);
     expect(ics.match(/BEGIN:VEVENT/g)).toHaveLength(1);
     // 13:50 à Paris (UTC+1 en novembre) → 12:50 UTC ; 80 minutes.
-    expect(ics).toContain("DTSTART:20261117T125000Z");
-    expect(ics).toContain("DTEND:20261117T141000Z");
+    expect(ics).toContain("DTSTART:20261117T135000Z");
+    expect(ics).toContain("DTEND:20261117T151000Z");
     expect(ics).toContain("UID:m1@tournaone.com");
     expect(ics).toContain("SUMMARY:Martin / Roux – Leroy / Dumas");
     expect(ics).toContain("LOCATION:Court 1 · Padel Club du Lac\\, Annecy");

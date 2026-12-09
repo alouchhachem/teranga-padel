@@ -121,7 +121,7 @@ export type LinkPerson = {
   userIds: string[];
   devices: number;
   device: JoinDevice | null;
-  /** Entrée avec son compte TournaONE */
+  /** Entrée avec son compte Teranga Padel */
   withAccount: boolean;
 };
 
@@ -136,7 +136,7 @@ const nameKey = (name: string) =>
 /**
  * Regroupe les personnes entrées par lien : chaque appareil ouvre sa propre session, une personne qui entre
  * sur deux appareils avec le même prénom et le même rôle apparaît une fois (« 2 appareils »). Un compte
- * TournaONE reste à part. Retirer une personne retire tous ses appareils. Ordre : première arrivée.
+ * Teranga Padel reste à part. Retirer une personne retire tous ses appareils. Ordre : première arrivée.
  */
 export function groupLinkMembers(members: LinkMember[]): LinkPerson[] {
   const people = new Map<string, LinkPerson>();

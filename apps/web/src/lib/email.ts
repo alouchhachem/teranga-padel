@@ -6,7 +6,7 @@ import type { EmailContent } from "@tournois/core";
  *
  * DÉSACTIVÉ tant qu'aucune configuration n'existe : sans `RESEND_API_KEY`, rien n'est envoyé, un message
  * est écrit dans le journal du serveur et l'utilisateur ne voit aucune erreur. Variables (serveur seulement,
- * jamais NEXT_PUBLIC_) : RESEND_API_KEY, EMAIL_FROM (« TournaONE <bonjour@tournaone.com> », domaine vérifié
+ * jamais NEXT_PUBLIC_) : RESEND_API_KEY, EMAIL_FROM (« Teranga Padel <bonjour@tournaone.com> », domaine vérifié
  * chez Resend). Voir le README, « Suggestions et problèmes ».
  */
 

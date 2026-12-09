@@ -23,7 +23,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("meta");
   return {
     metadataBase: new URL(SITE_URL),
-    title: { default: "TournaONE", template: "%s · TournaONE" },
+    title: { default: "Teranga Padel", template: "%s · Teranga Padel" },
     description: t("description"),
   };
 }

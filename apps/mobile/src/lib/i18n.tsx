@@ -36,7 +36,7 @@ type LocaleContextValue = {
 const LocaleContext = createContext<LocaleContextValue | null>(null);
 
 /** Fuseau des dates de clôture et horaires des tournois (comme le site). */
-const TIME_ZONE = 'Europe/Paris';
+const TIME_ZONE = 'Africa/Dakar';
 
 export function LocaleProvider({ children }: { children: ReactNode }) {
   const deviceLocales = useLocales();

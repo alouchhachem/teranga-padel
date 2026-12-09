@@ -164,7 +164,7 @@ create table private.retention_runs (
 
 -- Aujourd'hui à l'heure de Paris (dates des e-mails et des tournois).
 create function private.paris_today() returns date
-language sql stable set search_path = '' as $$ select (now() at time zone 'Europe/Paris')::date $$;
+language sql stable set search_path = '' as $$ select (now() at time zone 'Africa/Dakar')::date $$;
 revoke execute on function private.paris_today() from public, anon, authenticated;
 
 create function private.purge_inactive_accounts(p_limit integer default 100) returns jsonb
@@ -261,7 +261,7 @@ begin
         first_attempt_at = coalesce(n.first_attempt_at, now()),
         error = null,
         delete_on = coalesce(n.delete_on, greatest(
-          ((n.last_activity_at + interval '3 years') at time zone 'Europe/Paris')::date,
+          ((n.last_activity_at + interval '3 years') at time zone 'Africa/Dakar')::date,
           private.paris_today() + 30))
     from picked p
     where n.user_id = p.user_id
@@ -273,7 +273,7 @@ begin
     'locale', coalesce(pr.locale, 'fr'),
     'display_name', coalesce(pr.display_name, ''),
     'delete_on', k.delete_on,
-    'last_activity', (k.last_activity_at at time zone 'Europe/Paris')::date,
+    'last_activity', (k.last_activity_at at time zone 'Africa/Dakar')::date,
     'tournaments', (select count(*) from public.tournaments t where t.owner_id = k.user_id)
   ) order by k.delete_on), '[]'::jsonb) into v_rows
   from taken k
@@ -443,7 +443,7 @@ begin
     and not exists (select 1 from public.app_admins a where a.user_id = u.id)
     and not exists (
       select 1 from public.tournament_members m join public.tournaments t on t.id = m.tournament_id
-      where m.user_id = u.id and (now() at time zone 'Europe/Paris')::date <= t.ends_on + 1 + greatest(coalesce(p_grace_days, 30), 0)
+      where m.user_id = u.id and (now() at time zone 'Africa/Dakar')::date <= t.ends_on + 1 + greatest(coalesce(p_grace_days, 30), 0)
     );
   get diagnostics v_count = row_count;
   return v_count;

@@ -57,7 +57,7 @@ async function Content({ params }: { params: Promise<{ token: string }> }) {
         <span aria-hidden className="text-4xl">🔗</span>
         <p className="text-[15px]">{t("unknown")}</p>
         <Link href="/" className="font-semibold text-accent hover:underline">
-          TournaONE
+          Teranga Padel
         </Link>
       </div>
     );

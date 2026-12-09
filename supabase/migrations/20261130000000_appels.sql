@@ -532,7 +532,7 @@ begin
 
   select c.name into v_court from public.courts c where c.id = m.court_id;
   select d.name into v_draw from public.draws d where d.id = m.draw_id;
-  v_time := case when m.starts_at is null then null else to_char(m.starts_at at time zone 'Europe/Paris', 'HH24:MI') end;
+  v_time := case when m.starts_at is null then null else to_char(m.starts_at at time zone 'Africa/Dakar', 'HH24:MI') end;
   v_teams := private.team_label(m.team_a) || ' – ' || private.team_label(m.team_b);
   v_minutes := greatest(1, ceil(extract(epoch from (m.starts_at - now())) / 60)::integer);
   v_params := jsonb_build_object('court', coalesce(v_court, ''), 'draw', v_draw, 'time', coalesce(v_time, ''), 'teams', v_teams, 'minutes', v_minutes);
@@ -763,7 +763,7 @@ declare
   v_uid uuid := (select auth.uid());
 begin
   if v_uid is null or public.is_anonymous_user() then
-    raise exception 'Créez un compte TournaONE pour utiliser cette fonction.' using errcode = '42501';
+    raise exception 'Créez un compte Teranga Padel pour utiliser cette fonction.' using errcode = '42501';
   end if;
   if p_token is null or p_token !~ '^Expo(nent)?PushToken\[[A-Za-z0-9_:.-]{8,200}\]$' or p_platform not in ('ios', 'android') then
     raise exception 'Valeur invalide.' using errcode = '22023';

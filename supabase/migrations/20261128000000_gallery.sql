@@ -74,7 +74,7 @@ $$;
 create function public.gallery_open(p_ends_on date, p jsonb) returns boolean
 language sql stable set search_path = '' as $$
   select coalesce((p ->> 'enabled')::boolean, false)
-    and (now() at time zone 'Europe/Paris')::date <= public.gallery_until(p_ends_on, p);
+    and (now() at time zone 'Africa/Dakar')::date <= public.gallery_until(p_ends_on, p);
 $$;
 grant execute on function public.gallery_open(date, jsonb) to anon, authenticated;
 
@@ -300,7 +300,7 @@ begin
       raise exception 'Seule l''équipe d''organisation ajoute des photos à ce tournoi.' using errcode = '42501';
     end if;
     if public.is_anonymous_user() then
-      raise exception 'Créez un compte TournaONE pour utiliser cette fonction.' using errcode = '42501';
+      raise exception 'Créez un compte Teranga Padel pour utiliser cette fonction.' using errcode = '42501';
     end if;
   end if;
   if p_width is null or p_height is null or p_bytes is null
@@ -414,7 +414,7 @@ begin
     raise exception 'Photo introuvable.' using errcode = 'P0002';
   end if;
   if public.is_anonymous_user() and not public.is_tournament_member(v_photo.tournament_id) then
-    raise exception 'Créez un compte TournaONE pour utiliser cette fonction.' using errcode = '42501';
+    raise exception 'Créez un compte Teranga Padel pour utiliser cette fonction.' using errcode = '42501';
   end if;
   if (select count(*) from public.tournament_photo_reports r where r.user_id = v_uid and r.created_at > now() - interval '1 hour') >= 30 then
     raise exception 'Vous avez signalé beaucoup de photos : réessayez plus tard.' using errcode = 'P0001';
@@ -465,7 +465,7 @@ begin
     'tournament_id', t.id,
     'settings', v_settings,
     'until', public.gallery_until(t.ends_on, t.gallery),
-    'today', (now() at time zone 'Europe/Paris')::date,
+    'today', (now() at time zone 'Africa/Dakar')::date,
     'can_add', v_can_add,
     'can_moderate', v_manager,
     'can_report', v_uid is not null and (v_team or not public.is_anonymous_user()),
@@ -483,7 +483,7 @@ begin
         'width', p.width, 'height', p.height, 'bytes', p.bytes,
         'status', p.status,
         'created_at', p.created_at,
-        'day', (p.created_at at time zone 'Europe/Paris')::date,
+        'day', (p.created_at at time zone 'Africa/Dakar')::date,
         'mine', v_uid is not null and p.author_id = v_uid,
         'by_team', p.by_team,
         'reported_by_me', v_uid is not null and exists (
@@ -547,7 +547,7 @@ begin
   join auth.users u on u.id = p.author_id and not coalesce(u.is_anonymous, false)
   where p.status <> 'uploading'
     and public.gallery_open(t.ends_on, t.gallery)
-    and (now() at time zone 'Europe/Paris')::date >= public.gallery_until(t.ends_on, t.gallery) - 1
+    and (now() at time zone 'Africa/Dakar')::date >= public.gallery_until(t.ends_on, t.gallery) - 1
   on conflict do nothing;
   return v_count;
 end;

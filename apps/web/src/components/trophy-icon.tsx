@@ -1,7 +1,7 @@
 import { logoMark } from "@tournois/core";
 
 /**
- * Logo TournaONE (T-trophée dans l'anneau). Suit le thème actif : anneau et étoile à l'accent,
+ * Logo Teranga Padel (T-trophée dans l'anneau). Suit le thème actif : anneau et étoile à l'accent,
  * T à la couleur du texte. `accent` / `ink` forcent d'autres couleurs.
  */
 export function TrophyIcon({

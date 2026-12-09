@@ -55,7 +55,7 @@ export function PublicTournament({
   initial: PublicTournamentData;
   /** Onglet ouvert par l'adresse (`?onglet=pronostics` : retour après la connexion) */
   initialTab?: PublicTab | null;
-  /** Jour du tournoi (Europe/Paris) au moment de la requête */
+  /** Jour du tournoi (Africa/Dakar) au moment de la requête */
   today: string;
   /** Adresse à partager (sans langue : chacun l'ouvre dans la sienne) */
   shareUrl: string;

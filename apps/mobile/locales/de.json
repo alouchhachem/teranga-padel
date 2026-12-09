@@ -1,7 +1,7 @@
 {
   "ios": {
-    "NSCameraUsageDescription": "TournaONE nutzt die Kamera für das Foto deines geteilten Bildes. Das Foto bleibt auf deinem Telefon.",
-    "NSPhotoLibraryUsageDescription": "TournaONE greift auf deine Fotos zu, damit du den Hintergrund deines geteilten Bildes auswählen kannst. Das Foto bleibt auf deinem Telefon.",
-    "NSPhotoLibraryAddUsageDescription": "TournaONE speichert die erstellten Bilder in deinen Fotos."
+    "NSCameraUsageDescription": "Teranga Padel nutzt die Kamera für das Foto deines geteilten Bildes. Das Foto bleibt auf deinem Telefon.",
+    "NSPhotoLibraryUsageDescription": "Teranga Padel greift auf deine Fotos zu, damit du den Hintergrund deines geteilten Bildes auswählen kannst. Das Foto bleibt auf deinem Telefon.",
+    "NSPhotoLibraryAddUsageDescription": "Teranga Padel speichert die erstellten Bilder in deinen Fotos."
   }
 }

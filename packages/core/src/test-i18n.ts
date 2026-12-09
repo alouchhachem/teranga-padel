@@ -18,7 +18,7 @@ export function testI18n(locale: Locale = "fr"): CoreI18n {
   const translator = createTranslator({
     locale,
     messages: MESSAGES[locale] as Record<string, unknown>,
-    timeZone: "Europe/Paris",
+    timeZone: "Africa/Dakar",
     onError: (error) => {
       throw error;
     },

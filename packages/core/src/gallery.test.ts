@@ -111,7 +111,7 @@ describe("ZIP", () => {
     expect(zipFileName("open-du-lac")).toBe("open-du-lac-photos.zip");
     expect(zipFileName("open-du-lac", { day: "2026-11-21" })).toBe("open-du-lac-photos-2026-11-21.zip");
     expect(zipFileName("open-du-lac", { part: 2, parts: 3 })).toBe("open-du-lac-photos-2-3.zip");
-    expect(photoFileName({ id: P, createdAt: "2026-11-21T13:05:00Z" })).toBe("2026-11-21_14-05_11111111.jpg");
+    expect(photoFileName({ id: P, createdAt: "2026-11-21T13:05:00Z" })).toBe("2026-11-21_13-05_11111111.jpg");
   });
 });
 

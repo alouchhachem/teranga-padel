@@ -1,9 +1,11 @@
 import type { CoreI18n } from "./i18n";
 
 /**
- * Identité visuelle TournaONE — partagée par le web et le mobile.
+ * Identité visuelle Teranga Padel — partagée par le web et le mobile.
  */
-export const BRAND_NAME = { start: "Tourna", end: "ONE" } as const;
+/** Nom provisoire : à changer ici seulement (le reste du code et des textes s'appuie sur cette constante ou sur BRAND_FULL_NAME). */
+export const BRAND_NAME = { start: "Teranga", end: " Padel" } as const;
+export const BRAND_FULL_NAME = `${BRAND_NAME.start}${BRAND_NAME.end}`;
 
 /** Rôles de couleur communs à tous les thèmes. */
 export type ThemeColors = {
@@ -210,7 +212,7 @@ export const fonts = {
 } as const;
 
 /**
- * Logo TournaONE : un « T » en forme de trophée, posé dans un anneau (le « O ») et surmonté d'une étoile.
+ * Logo Teranga Padel : un « T » en forme de trophée, posé dans un anneau (le « O ») et surmonté d'une étoile.
  * Deux couleurs, qui suivent le thème : `accent` (anneau et étoile) et `ink` (le T, couleur du texte).
  * Grille 400×400, `viewBox` recadrée sur le dessin. Formes pleines (fill), sans contour.
  */

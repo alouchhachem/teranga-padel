@@ -1,4 +1,4 @@
-// Fichier généré par `supabase gen types typescript` (projet TournaONE, schéma public) : `pnpm db:types` en local.
+// Fichier généré par `supabase gen types typescript` (projet Teranga Padel, schéma public) : `pnpm db:types` en local.
 export type Json =
   | string
   | number

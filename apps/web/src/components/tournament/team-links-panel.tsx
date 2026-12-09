@@ -14,8 +14,8 @@ const pill =
 
 /** Heure d'arrivée « 18 nov. 09:12 » (heure du tournoi). */
 function joinedLabel(locale: string, iso: string): string {
-  const time = new Intl.DateTimeFormat(locale, { timeZone: "Europe/Paris", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(new Date(iso));
-  const day = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris" }).format(new Date(iso));
+  const time = new Intl.DateTimeFormat(locale, { timeZone: "Africa/Dakar", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(new Date(iso));
+  const day = new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Dakar" }).format(new Date(iso));
   return `${formatDateShort(locale, day, false)} ${time}`;
 }
 

@@ -68,13 +68,13 @@ describe("e-mails", () => {
   it("notification à l'administrateur dans les 6 langues, HTML échappé", () => {
     for (const locale of ALL_LOCALES) {
       const mail = feedbackAdminEmail(testI18n(locale), admin);
-      expect(mail.subject).toContain("TournaONE");
+      expect(mail.subject).toContain("Teranga Padel");
       expect(mail.text).toContain("lea@example.com");
       expect(mail.text).toContain(admin.inboxUrl);
       expect(mail.html).not.toContain("<b>sans");
       expect(mail.html).toContain("&lt;b&gt;sans réseau&lt;/b&gt;");
     }
-    expect(feedbackAdminEmail(i18nFr, admin).subject).toBe("[TournaONE] 🐞 Problème : Le score ne s'enregistre pas <b>sans réseau</b>");
+    expect(feedbackAdminEmail(i18nFr, admin).subject).toBe("[Teranga Padel] 🐞 Problème : Le score ne s'enregistre pas <b>sans réseau</b>");
   });
 
   it("réponse à l'auteur, dans sa langue", () => {

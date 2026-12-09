@@ -2,7 +2,7 @@
  * Planning des matchs (lot 3) : heures locales du tournoi, conflits, placement automatique et retard.
  *
  * Logique pure, partagée par le web et le mobile. Les heures se manipulent en « minutes depuis minuit »
- * d'un jour ISO (`2026-11-14`, 17:15 → 1035), à l'heure du tournoi (Europe/Paris). La base stocke
+ * d'un jour ISO (`2026-11-14`, 17:15 → 1035), à l'heure du tournoi (Africa/Dakar). La base stocke
  * `starts_at` (timestamptz) : `isoFromLocal` / `localFromIso` font la conversion.
  */
 import { addDays, daysBetween, parseIsoDate } from "./dates";

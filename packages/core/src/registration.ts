@@ -106,7 +106,7 @@ export function safeNextPath(value: unknown): string | null {
 }
 
 /** Fuseau des tournois : les dates de clôture se saisissent et s'affichent à l'heure de Paris. */
-export const TOURNAMENT_TIME_ZONE = "Europe/Paris";
+export const TOURNAMENT_TIME_ZONE = "Africa/Dakar";
 
 function zonedParts(date: Date): Record<string, number> {
   const parts = new Intl.DateTimeFormat("en-GB", {

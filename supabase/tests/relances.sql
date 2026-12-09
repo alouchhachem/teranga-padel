@@ -11,7 +11,7 @@
 --   psql -v ON_ERROR_STOP=1 -f supabase/tests/stub_supabase.sql -f supabase/migrations/… -f supabase/tests/relances.sql
 -- Chaque échec lève une erreur ; « RELANCES : tous les tests passent » à la fin.
 \set ON_ERROR_STOP 1
-set timezone to 'Europe/Paris';
+set timezone to 'Africa/Dakar';
 
 -- pg_net simulé : les requêtes sont enregistrées, les réponses écrites à la main par le test.
 create schema net;
@@ -361,37 +361,37 @@ delete from public.payment_reminders where team_label = 'Ancienne';
 -- Lions et Smash relancés il y a 2 jours ; Baobab désinscrite.
 update public.payment_reminders set created_at = created_at - interval '2 days' where team_id = tests.team('tests.d', 3);
 -- Avant 10:00 : rien. J-7 avec l'étape choisie : Lions et Smash (une fois).
-select tests.expect_equal(public.run_payment_reminders(((current_date + 3)::timestamp + time '09:59') at time zone 'Europe/Paris')::text, '0', 'avant 10:00 : rien');
+select tests.expect_equal(public.run_payment_reminders(((current_date + 3)::timestamp + time '09:59') at time zone 'Africa/Dakar')::text, '0', 'avant 10:00 : rien');
 set session_replication_role = replica; update public.tournaments set starts_on = current_date + 7, ends_on = current_date + 8 where id = current_setting('tests.t')::uuid; set session_replication_role = origin;
-select tests.expect_equal(public.run_payment_reminders((current_date::timestamp + time '09:59') at time zone 'Europe/Paris')::text, '0', 'J-7 avant 10:00 : rien');
-select tests.expect_equal(public.run_payment_reminders(greatest(now(), (current_date::timestamp + time '10:00') at time zone 'Europe/Paris'))::text, '2', 'J-7 à 10:00 : deux relances');
+select tests.expect_equal(public.run_payment_reminders((current_date::timestamp + time '09:59') at time zone 'Africa/Dakar')::text, '0', 'J-7 avant 10:00 : rien');
+select tests.expect_equal(public.run_payment_reminders(greatest(now(), (current_date::timestamp + time '10:00') at time zone 'Africa/Dakar'))::text, '2', 'J-7 à 10:00 : deux relances');
 select tests.expect_equal((select string_agg(team_label || ':' || kind || ':' || coalesce(created_by_name, 'auto') || ':' || coalesce(message, 'défaut'), ' | ' order by team_label)
   from public.payment_reminders where kind <> 'manual' and tournament_id = current_setting('tests.t')::uuid),
   'Les Lions du Lac:week_before:auto:défaut | Smash Dakar:week_before:auto:défaut', 'relances J-7 : texte par défaut, sans auteur');
-select tests.expect_equal(public.run_payment_reminders(greatest(now(), (current_date::timestamp + time '10:00') at time zone 'Europe/Paris'))::text, '0', 'J-7 : une seule fois');
+select tests.expect_equal(public.run_payment_reminders(greatest(now(), (current_date::timestamp + time '10:00') at time zone 'Africa/Dakar'))::text, '0', 'J-7 : une seule fois');
 -- Étape non choisie (jour même) : rien.
 update public.payment_reminders set created_at = created_at - interval '3 days' where kind = 'week_before';
 set session_replication_role = replica; update public.tournaments set starts_on = current_date, ends_on = current_date + 1 where id = current_setting('tests.t')::uuid; set session_replication_role = origin;
-select tests.expect_equal(public.run_payment_reminders(greatest(now(), (current_date::timestamp + time '10:00') at time zone 'Europe/Paris'))::text, '0', 'jour même non choisi : rien');
+select tests.expect_equal(public.run_payment_reminders(greatest(now(), (current_date::timestamp + time '10:00') at time zone 'Africa/Dakar'))::text, '0', 'jour même non choisi : rien');
 -- 3 jours après la validation (Ndiaye / Sow a un contact maintenant).
 set session_replication_role = replica; update public.tournaments set starts_on = current_date + 20, ends_on = current_date + 21, payment_auto_reminders = '{after_confirmation,day_of}' where id = current_setting('tests.t')::uuid; set session_replication_role = origin;
 insert into public.team_contacts (team_id, draw_id, email, locale) values (tests.team('tests.d', 7), current_setting('tests.d')::uuid, 'delivered+ndiaye@resend.dev', 'pl');
 alter table public.teams disable trigger teams_set_confirmed_at;
 update public.teams set confirmed_at = now() - interval '3 days' where id = tests.team('tests.d', 7);
 alter table public.teams enable trigger teams_set_confirmed_at;
-select tests.expect_equal(public.run_payment_reminders(greatest(now(), (current_date::timestamp + time '10:00') at time zone 'Europe/Paris'))::text, '1', '3 jours après la validation');
+select tests.expect_equal(public.run_payment_reminders(greatest(now(), (current_date::timestamp + time '10:00') at time zone 'Africa/Dakar'))::text, '1', '3 jours après la validation');
 select tests.expect_equal((select team_label || ':' || kind from public.payment_reminders where kind = 'after_confirmation'), 'Ndiaye / Sow:after_confirmation', 'étape après validation');
 -- Tournoi en brouillon : rien.
 update public.payment_reminders set created_at = created_at - interval '3 days' where tournament_id = current_setting('tests.t')::uuid;
 set session_replication_role = replica; update public.tournaments set status = 'draft', starts_on = current_date, ends_on = current_date + 1 where id = current_setting('tests.t')::uuid; set session_replication_role = origin;
-select tests.expect_equal(public.run_payment_reminders(greatest(now(), (current_date::timestamp + time '10:00') at time zone 'Europe/Paris'))::text, '0', 'brouillon : pas de relance automatique');
+select tests.expect_equal(public.run_payment_reminders(greatest(now(), (current_date::timestamp + time '10:00') at time zone 'Africa/Dakar'))::text, '0', 'brouillon : pas de relance automatique');
 update public.tournaments set status = 'published' where id = current_setting('tests.t')::uuid;
-select tests.expect_equal(public.run_payment_reminders(greatest(now(), (current_date::timestamp + time '10:00') at time zone 'Europe/Paris'))::text, '3', 'matin du tournoi');
+select tests.expect_equal(public.run_payment_reminders(greatest(now(), (current_date::timestamp + time '10:00') at time zone 'Africa/Dakar'))::text, '3', 'matin du tournoi');
 -- Relances désactivées : rien.
 update public.payment_reminders set created_at = created_at - interval '3 days' where tournament_id = current_setting('tests.t')::uuid;
 delete from public.payment_reminders where kind = 'day_of';
 update public.tournaments set payment_auto_reminders = '{}' where id = current_setting('tests.t')::uuid;
-select tests.expect_equal(public.run_payment_reminders(greatest(now(), (current_date::timestamp + time '10:00') at time zone 'Europe/Paris'))::text, '0', 'désactivées : rien');
+select tests.expect_equal(public.run_payment_reminders(greatest(now(), (current_date::timestamp + time '10:00') at time zone 'Africa/Dakar'))::text, '0', 'désactivées : rien');
 
 -- ============ Duplication : réglages, date limite décalée (ou oubliée), jamais l'historique ============
 update public.tournaments set payment_auto_reminders = '{week_before}', payment_deadline = current_date - 3, starts_on = current_date + 10, ends_on = current_date + 11 where id = current_setting('tests.t')::uuid;

@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "TournaONE",
+    "name": "Teranga Padel",
     "slug": "tournois",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -51,16 +51,16 @@
       [
         "expo-image-picker",
         {
-          "photosPermission": "TournaONE accède à vos photos pour choisir le fond de votre visuel à partager. La photo reste sur votre téléphone.",
-          "cameraPermission": "TournaONE utilise l'appareil photo pour prendre la photo de votre visuel à partager. La photo reste sur votre téléphone.",
+          "photosPermission": "Teranga Padel accède à vos photos pour choisir le fond de votre visuel à partager. La photo reste sur votre téléphone.",
+          "cameraPermission": "Teranga Padel utilise l'appareil photo pour prendre la photo de votre visuel à partager. La photo reste sur votre téléphone.",
           "microphonePermission": false
         }
       ],
       [
         "expo-media-library",
         {
-          "photosPermission": "TournaONE accède à vos photos pour choisir le fond de votre visuel à partager. La photo reste sur votre téléphone.",
-          "savePhotosPermission": "TournaONE enregistre dans vos photos les visuels que vous créez.",
+          "photosPermission": "Teranga Padel accède à vos photos pour choisir le fond de votre visuel à partager. La photo reste sur votre téléphone.",
+          "savePhotosPermission": "Teranga Padel enregistre dans vos photos les visuels que vous créez.",
           "isAccessMediaLocationEnabled": false,
           "granularPermissions": [
             "photo"

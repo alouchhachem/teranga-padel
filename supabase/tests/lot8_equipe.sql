@@ -9,7 +9,7 @@
 -- Dates du test = jours de Paris : l'accès par lien se compte en jours de Paris (`link_access_open`). Sans cela,
 -- `current_date` (fuseau de la session, souvent UTC) peut être la veille ou le lendemain du jour de Paris selon
 -- l'heure, et les tests « le lendemain de la fin » échouent autour de minuit.
-set timezone to 'Europe/Paris';
+set timezone to 'Africa/Dakar';
 
 create schema tests;
 grant usage on schema tests to anon, authenticated;

@@ -17,7 +17,7 @@ const SKIP_FILE = /(\.test\.ts|test-i18n\.ts|database\.types\.ts|global\.d\.ts)$
 
 /** Textes autorisés : marque, symboles, données de démonstration, noms techniques. */
 const ALLOWED = [
-  /^TournaONE$/, /^[×→←↗↻—–·•+\-−…:%/|()\s\d]+$/, /^(LYO|NAN|A|B|C|D)$/, /^🟨 🟥$/,
+  /^Teranga Padel$/, /^[×→←↗↻—–·•+\-−…:%/|()\s\d]+$/, /^(LYO|NAN|A|B|C|D)$/, /^🟨 🟥$/,
   /^(Lyon|Nantes|Lille|Rennes)$/,
 ];
 /** Fichiers où des phrases françaises sont des données (messages SQL reconnus, modèles de test…). */

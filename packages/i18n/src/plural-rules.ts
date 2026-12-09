@@ -1,5 +1,5 @@
 /**
- * Intl.PluralRules minimal pour les 6 langues de TournaONE (règles CLDR, cardinales et ordinales).
+ * Intl.PluralRules minimal pour les 6 langues de Teranga Padel (règles CLDR, cardinales et ordinales).
  *
  * Hermes (le moteur JavaScript d'Expo Go et des apps React Native) fournit Intl.NumberFormat,
  * DateTimeFormat et Collator, mais pas Intl.PluralRules : sans lui, les messages ICU

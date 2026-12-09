@@ -46,7 +46,7 @@ grant execute on function public.is_anonymous_user() to anon, authenticated;
 -- Un lien d'équipe (et l'accès qu'il a donné) vaut jusqu'au lendemain de la fin du tournoi, heure de Paris.
 create function public.link_access_open(p_ends_on date) returns boolean
 language sql stable set search_path = '' as $$
-  select (now() at time zone 'Europe/Paris')::date <= p_ends_on + 1;
+  select (now() at time zone 'Africa/Dakar')::date <= p_ends_on + 1;
 $$;
 grant execute on function public.link_access_open(date) to anon, authenticated;
 
@@ -548,7 +548,7 @@ create function public.block_anonymous_write() returns trigger
 language plpgsql set search_path = '' as $$
 begin
   if public.is_anonymous_user() then
-    raise exception 'Créez un compte TournaONE pour utiliser cette fonction.' using errcode = '42501';
+    raise exception 'Créez un compte Teranga Padel pour utiliser cette fonction.' using errcode = '42501';
   end if;
   return new;
 end;
@@ -590,7 +590,7 @@ begin
     and u.created_at < now() - interval '1 day'
     and not exists (
       select 1 from public.tournament_members m join public.tournaments t on t.id = m.tournament_id
-      where m.user_id = u.id and (now() at time zone 'Europe/Paris')::date <= t.ends_on + 1 + greatest(coalesce(p_grace_days, 7), 0)
+      where m.user_id = u.id and (now() at time zone 'Africa/Dakar')::date <= t.ends_on + 1 + greatest(coalesce(p_grace_days, 7), 0)
     );
   get diagnostics v_count = row_count;
   return v_count;

@@ -66,7 +66,7 @@ function fromAdminRow(r: Row & { user_id: string | null; author_name: string | n
   return { ...fromRow(r), userId: r.user_id, authorName: r.author_name ?? "", authorEmail: r.author_email ?? "", authorLocale: r.author_locale ?? "fr" };
 }
 
-/** L'utilisateur connecté est administrateur de TournaONE (boîte de réception). */
+/** L'utilisateur connecté est administrateur de Teranga Padel (boîte de réception). */
 export async function isAppAdmin(supabase: TypedSupabaseClient): Promise<boolean> {
   const { data, error } = await supabase.rpc("is_app_admin");
   if (error) return false;

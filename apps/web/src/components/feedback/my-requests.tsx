@@ -11,7 +11,7 @@ export const STATUS_CLASS: Record<FeedbackStatus, string> = {
   rejected: "bg-foreground/8 text-muted",
 };
 
-/** « Mes demandes » : statut et réponse de l'équipe TournaONE. */
+/** « Mes demandes » : statut et réponse de l'équipe Teranga Padel. */
 export function MyRequests({ items }: { items: FeedbackItem[] }) {
   const t = useTranslations("feedback");
   const format = useFormatter();

@@ -8,7 +8,7 @@
 --   psql -v ON_ERROR_STOP=1 -f supabase/tests/stub_supabase.sql -f supabase/migrations/… -f supabase/tests/suppression_compte.sql
 -- Chaque échec lève une erreur ; « SUPPRESSION DU COMPTE : tous les tests passent » à la fin.
 \set ON_ERROR_STOP 1
-set timezone to 'Europe/Paris';
+set timezone to 'Africa/Dakar';
 
 create schema tests;
 grant usage on schema tests to anon, authenticated, service_role;

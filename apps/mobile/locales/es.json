@@ -1,7 +1,7 @@
 {
   "ios": {
-    "NSCameraUsageDescription": "TournaONE usa la cámara para hacer la foto de la imagen que compartes. La foto se queda en tu teléfono.",
-    "NSPhotoLibraryUsageDescription": "TournaONE accede a tus fotos para elegir el fondo de la imagen que compartes. La foto se queda en tu teléfono.",
-    "NSPhotoLibraryAddUsageDescription": "TournaONE guarda en tus fotos las imágenes que creas."
+    "NSCameraUsageDescription": "Teranga Padel usa la cámara para hacer la foto de la imagen que compartes. La foto se queda en tu teléfono.",
+    "NSPhotoLibraryUsageDescription": "Teranga Padel accede a tus fotos para elegir el fondo de la imagen que compartes. La foto se queda en tu teléfono.",
+    "NSPhotoLibraryAddUsageDescription": "Teranga Padel guarda en tus fotos las imágenes que creas."
   }
 }

@@ -15,7 +15,7 @@ export async function generateMetadata() {
 
 /**
  * Boîte de réception des « Suggestions et problèmes » (maquette Retours-Admin). Réservée aux
- * administrateurs de TournaONE (table `app_admins`, modifiable seulement en SQL) : 404 pour tous les autres.
+ * administrateurs de Teranga Padel (table `app_admins`, modifiable seulement en SQL) : 404 pour tous les autres.
  */
 export default function AdminFeedbackPage() {
   return (

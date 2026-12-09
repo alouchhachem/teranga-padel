@@ -19,7 +19,7 @@ export function DashboardHeader({ displayName }: { displayName: string }) {
   const initial = displayName.trim().charAt(0).toLocaleUpperCase(useLocale()) || '?';
   return (
     <View style={styles.header}>
-      <View style={styles.logo} accessibilityRole="header" accessibilityLabel="TournaONE">
+      <View style={styles.logo} accessibilityRole="header" accessibilityLabel="Teranga Padel">
         <TrophyIcon size={30} />
         <Text style={styles.logoText}>
           {BRAND_NAME.start}

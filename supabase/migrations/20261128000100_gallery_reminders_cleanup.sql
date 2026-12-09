@@ -34,7 +34,7 @@ begin
   join auth.users u on u.id = p.author_id and not coalesce(u.is_anonymous, false)
   where p.status <> 'uploading'
     and public.gallery_open(t.ends_on, t.gallery)
-    and (now() at time zone 'Europe/Paris')::date >= public.gallery_until(t.ends_on, t.gallery) - 1
+    and (now() at time zone 'Africa/Dakar')::date >= public.gallery_until(t.ends_on, t.gallery) - 1
   on conflict do nothing;
   return v_count;
 end;

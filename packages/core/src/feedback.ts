@@ -154,7 +154,7 @@ export function emailLayout(
   const button = link
     ? `<p style="margin:20px 0"><a href="${escapeHtml(link.href)}" style="display:inline-block;padding:12px 20px;border-radius:24px;background:#0F6B3A;color:#F4F1E8;text-decoration:none;font-weight:600">${escapeHtml(link.label)}</a></p>`
     : "";
-  return `<!doctype html><html><body style="margin:0;padding:24px;background:#FFFFFF;color:#0B2423;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.5"><div style="max-width:560px;margin:0 auto"><p style="font-weight:700;font-size:18px;margin:0 0 16px">TournaONE</p>${body}${button}${footerHtml}</div></body></html>`;
+  return `<!doctype html><html><body style="margin:0;padding:24px;background:#FFFFFF;color:#0B2423;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.5"><div style="max-width:560px;margin:0 auto"><p style="font-weight:700;font-size:18px;margin:0 0 16px">Teranga Padel</p>${body}${button}${footerHtml}</div></body></html>`;
 }
 
 /**
@@ -179,7 +179,7 @@ export function feedbackAdminEmail(
   };
 }
 
-/** E-mail à l'auteur : réponse de l'équipe TournaONE, avec son message et le statut. Dans la langue de l'auteur. */
+/** E-mail à l'auteur : réponse de l'équipe Teranga Padel, avec son message et le statut. Dans la langue de l'auteur. */
 export function feedbackReplyEmail(
   i18n: CoreI18n,
   data: { name: string; message: string; reply: string; status: FeedbackStatus; requestsUrl: string },

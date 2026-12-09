@@ -33,7 +33,7 @@ describe("suppression du compte", () => {
 
   it("e-mail de confirmation dans chaque langue", () => {
     const mail = accountDeletedEmail(i18nFr, { name: "Jules", email: "jules@exemple.fr", url: "https://tournaone.com/" });
-    expect(mail.subject).toBe("Votre compte TournaONE a été supprimé");
+    expect(mail.subject).toBe("Votre compte Teranga Padel a été supprimé");
     expect(mail.text).toContain("Bonjour Jules,");
     expect(mail.text).toContain("jules@exemple.fr");
     expect(mail.html).toContain("https://tournaone.com/");
@@ -55,7 +55,7 @@ describe("compte inactif", () => {
 
   it("e-mail d'avertissement : date de suppression, dernière connexion, tournois", () => {
     const mail = inactiveAccountEmail(i18nFr, data);
-    expect(mail.subject).toBe("Votre compte TournaONE sera supprimé le 25 décembre 2029");
+    expect(mail.subject).toBe("Votre compte Teranga Padel sera supprimé le 25 décembre 2029");
     expect(mail.text).toContain("Bonjour Jules,");
     expect(mail.text).toContain("(jules@exemple.fr) depuis le 21 novembre 2026");
     expect(mail.text).toContain("Les 2 tournois dont vous êtes l'organisateur");

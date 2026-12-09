@@ -77,7 +77,7 @@ function TopBar({ onShare }: { onShare?: () => void }) {
         style={({ pressed }) => [styles.round, pressed && styles.pressed]}>
         <ChevronLeftIcon color={colors.text} />
       </Pressable>
-      <View style={styles.logo} accessibilityLabel="TournaONE">
+      <View style={styles.logo} accessibilityLabel="Teranga Padel">
         <TrophyIcon size={20} />
         <Text style={styles.logoText}>
           {BRAND_NAME.start}

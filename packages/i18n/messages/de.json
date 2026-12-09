@@ -20,7 +20,7 @@
     "backHome": "Zurück zur Startseite",
     "comingSoon": "Demnächst verfügbar.",
     "soon": "bald",
-    "logoLabel": "TournaONE, Startseite",
+    "logoLabel": "Teranga Padel, Startseite",
     "decrease": "{label}: weniger",
     "increase": "{label}: mehr",
     "notFound": {
@@ -34,7 +34,7 @@
   },
   "meta": {
     "description": "Eine App für alle Ihre Turniere.",
-    "homeTitle": "TournaONE · Multisport-Turniere organisieren"
+    "homeTitle": "Teranga Padel · Multisport-Turniere organisieren"
   },
   "vitrine": {
     "header": {
@@ -47,10 +47,10 @@
     },
     "hero": {
       "title": "Organisieren Sie Ihre Turniere, <accent>vom Anpfiff bis zum Finale.</accent>",
-      "text": "Anmeldungen, Gruppen, Spielpläne und Live-Ergebnisse: TournaONE vereint alles im Web und in der mobilen App, für alle Sportarten.",
+      "text": "Anmeldungen, Gruppen, Spielpläne und Live-Ergebnisse: Teranga Padel vereint alles im Web und in der mobilen App, für alle Sportarten.",
       "create": "Turnier erstellen",
       "browse": "Turniere ansehen",
-      "upcoming": "Demnächst auf TournaONE"
+      "upcoming": "Demnächst auf Teranga Padel"
     },
     "samples": {
       "winterCup": "U11-Wintercup",
@@ -79,7 +79,7 @@
     },
     "features": {
       "title": "Alles für ein gelungenes Turnier",
-      "text": "Schluss mit Tabellenkalkulationen. Wählen Sie Ihr Format, lassen Sie TournaONE den Spielplan erstellen und konzentrieren Sie sich aufs Spielfeld.",
+      "text": "Schluss mit Tabellenkalkulationen. Wählen Sie Ihr Format, lassen Sie Teranga Padel den Spielplan erstellen und konzentrieren Sie sich aufs Spielfeld.",
       "teams": {
         "title": "Teams & Spieler",
         "text": "Alle Teams, Lizenzen und Kontakte an einem Ort."
@@ -127,7 +127,7 @@
       "text": "Die App für iOS und Android nutzt dasselbe Konto wie die Website: Zeiten, Ergebnisse und Benachrichtigungen zu Ihren Spielen, wo auch immer Sie sind.",
       "appStore": "Bald im App Store",
       "googlePlay": "Bald bei Google Play",
-      "screenshotAlt": "Startbildschirm der TournaONE-App"
+      "screenshotAlt": "Startbildschirm der Teranga Padel-App"
     },
     "cta": {
       "title": "Bereit für Ihr nächstes Turnier?",
@@ -189,8 +189,8 @@
     "docs": {
       "notice": {
         "title": "Impressum",
-        "description": "Anbieter, Hosting, geistiges Eigentum und Meldung von Inhalten der Website und App TournaONE.",
-        "intro": "Angaben zum Anbieter und zum Hoster der Website tournaone.com und der App TournaONE (der „Dienst“) gemäß dem senegalesischen Gesetz Nr. 2008-08 vom 25. Januar 2008 über elektronische Transaktionen.",
+        "description": "Anbieter, Hosting, geistiges Eigentum und Meldung von Inhalten der Website und App Teranga Padel.",
+        "intro": "Angaben zum Anbieter und zum Hoster der Website tournaone.com und der App Teranga Padel (der „Dienst“) gemäß dem senegalesischen Gesetz Nr. 2008-08 vom 25. Januar 2008 über elektronische Transaktionen.",
         "sections": {
           "publisher": {
             "title": "Anbieter",
@@ -214,7 +214,7 @@
           },
           "property": {
             "title": "Geistiges Eigentum",
-            "p1": "Die Marke TournaONE, ihr Logo, die Texte, die Benutzeroberfläche, die grafischen Elemente und der Code der Website und der App sind durch das Recht des geistigen Eigentums geschützt (insbesondere das revidierte Abkommen von Bangui der OAPI und internationale Abkommen). Jede Vervielfältigung, Wiedergabe oder Weiterverwendung ohne schriftliche Genehmigung des Anbieters ist untersagt, soweit das Gesetz nichts anderes zulässt.",
+            "p1": "Die Marke Teranga Padel, ihr Logo, die Texte, die Benutzeroberfläche, die grafischen Elemente und der Code der Website und der App sind durch das Recht des geistigen Eigentums geschützt (insbesondere das revidierte Abkommen von Bangui der OAPI und internationale Abkommen). Jede Vervielfältigung, Wiedergabe oder Weiterverwendung ohne schriftliche Genehmigung des Anbieters ist untersagt, soweit das Gesetz nichts anderes zulässt.",
             "p2": "Von Nutzern veröffentlichte Inhalte (Namen von Turnieren und Teams, Logos, Plakate, Fotos, Ankündigungen) bleiben Eigentum ihrer Urheber; ihre Nutzung im Dienst regeln die <terms>Nutzungsbedingungen</terms>.",
             "p3": "Die Schriftarten Saira und Space Grotesk werden unter der SIL Open Font License verwendet."
           },
@@ -235,12 +235,12 @@
       },
       "terms": {
         "title": "Nutzungsbedingungen",
-        "description": "Regeln für die Nutzung der Website und App TournaONE: Konten, Rollen, veröffentlichte Inhalte, Galerie, Tipps, Benachrichtigungen und Haftung.",
-        "intro": "Diese Nutzungsbedingungen (die „Bedingungen“) regeln die Nutzung der Website tournaone.com und der App TournaONE (der „Dienst“), betrieben von {publisherName} (siehe <notice>Impressum</notice>). Mit der Nutzung des Dienstes akzeptieren Sie diese Bedingungen. Kostenpflichtige Angebote unterliegen zusätzlich den <sales>Verkaufsbedingungen</sales>, Ihre Daten der <privacy>Datenschutzerklärung</privacy>.",
+        "description": "Regeln für die Nutzung der Website und App Teranga Padel: Konten, Rollen, veröffentlichte Inhalte, Galerie, Tipps, Benachrichtigungen und Haftung.",
+        "intro": "Diese Nutzungsbedingungen (die „Bedingungen“) regeln die Nutzung der Website tournaone.com und der App Teranga Padel (der „Dienst“), betrieben von {publisherName} (siehe <notice>Impressum</notice>). Mit der Nutzung des Dienstes akzeptieren Sie diese Bedingungen. Kostenpflichtige Angebote unterliegen zusätzlich den <sales>Verkaufsbedingungen</sales>, Ihre Daten der <privacy>Datenschutzerklärung</privacy>.",
         "sections": {
           "purpose": {
             "title": "Gegenstand des Dienstes",
-            "p1": "Mit TournaONE lassen sich Sportturniere organisieren (Anmeldungen, Gruppen, Finalrunde, Spielplan, Live-Ergebnisse, öffentliche Seite, TV-Bildschirm, Fotogalerie, Tipps, Aufruf der Teams und Ankündigungen) und als Spieler oder Zuschauer verfolgen, auf der Website und in der App, mit einem einzigen Konto."
+            "p1": "Mit Teranga Padel lassen sich Sportturniere organisieren (Anmeldungen, Gruppen, Finalrunde, Spielplan, Live-Ergebnisse, öffentliche Seite, TV-Bildschirm, Fotogalerie, Tipps, Aufruf der Teams und Ankündigungen) und als Spieler oder Zuschauer verfolgen, auf der Website und in der App, mit einem einzigen Konto."
           },
           "account": {
             "title": "Zugang und Konto",
@@ -259,7 +259,7 @@
           },
           "organizer": {
             "title": "Verantwortung des Veranstalters",
-            "p1": "Der Veranstalter ist allein für sein Turnier verantwortlich: Reglement, Kategorien, Anmeldungen und etwaige Startgelder, Sicherheit, Versicherungen und Genehmigungen, sportlicher Ablauf, Ergebnisse und Kommunikation mit den Teilnehmern. TournaONE stellt ein Werkzeug bereit; der Anbieter veranstaltet keine Events und nimmt nicht daran teil.",
+            "p1": "Der Veranstalter ist allein für sein Turnier verantwortlich: Reglement, Kategorien, Anmeldungen und etwaige Startgelder, Sicherheit, Versicherungen und Genehmigungen, sportlicher Ablauf, Ergebnisse und Kommunikation mit den Teilnehmern. Teranga Padel stellt ein Werkzeug bereit; der Anbieter veranstaltet keine Events und nimmt nicht daran teil.",
             "p2": "Der Veranstalter versichert, dass er berechtigt ist, die Angaben der Teilnehmer (Namen der Spieler, Teams, Kontakttelefone, Fotos) einzugeben und zu veröffentlichen, und dass er sie über die Veröffentlichung informiert hat, insbesondere wenn Minderjährige teilnehmen. Er entscheidet, ob das Turnier öffentlich oder privat ist und ob die Teams jedes Wettbewerbs öffentlich sind.",
             "p3": "Die angebotenen Formate, Punktesysteme und Wertungskriterien beruhen auf offiziellen, teils vereinfachten Regeln: Der Veranstalter prüft, ob sie seinem Reglement entsprechen."
           },
@@ -337,8 +337,8 @@
       },
       "sales": {
         "title": "Allgemeine Verkaufsbedingungen",
-        "description": "Kostenpflichtige Angebote von TournaONE: Preise, Bestellung, Zahlung, Laufzeit, Widerruf, Erstattung und Beschwerden.",
-        "intro": "Diese allgemeinen Verkaufsbedingungen (die „AVB“) gelten für kostenpflichtige Angebote von TournaONE, die ein Veranstalter (Privatperson, Verein, Verband, Unternehmen oder öffentliche Stelle) auf der Website oder in der App bestellt. Sie ergänzen die <terms>Nutzungsbedingungen</terms>. Jede Bestellung setzt ihre Annahme voraus.",
+        "description": "Kostenpflichtige Angebote von Teranga Padel: Preise, Bestellung, Zahlung, Laufzeit, Widerruf, Erstattung und Beschwerden.",
+        "intro": "Diese allgemeinen Verkaufsbedingungen (die „AVB“) gelten für kostenpflichtige Angebote von Teranga Padel, die ein Veranstalter (Privatperson, Verein, Verband, Unternehmen oder öffentliche Stelle) auf der Website oder in der App bestellt. Sie ergänzen die <terms>Nutzungsbedingungen</terms>. Jede Bestellung setzt ihre Annahme voraus.",
         "sections": {
           "seller": {
             "title": "Verkäufer",
@@ -381,7 +381,7 @@
           "withdrawal": {
             "title": "Widerrufsrecht",
             "p1": "Wenn Sie Verbraucher sind (Sie handeln nicht zu gewerblichen oder beruflichen Zwecken) und in der Europäischen Union wohnen, können Sie binnen 14 Tagen ab der Bestellung ohne Angabe von Gründen widerrufen, indem Sie eine eindeutige Erklärung an <mail>{email}</mail> senden. Sie erhalten die Erstattung dann binnen 14 Tagen über dasselbe Zahlungsmittel.",
-            "p2": "<b>Sofortige Ausführung:</b> TournaONE-Angebote sind digitale Dienstleistungen, die mit der Zahlung freigeschaltet werden. Bei der Zahlung werden Sie über ein Kontrollkästchen gebeten, der sofortigen Ausführung ausdrücklich zuzustimmen und zu bestätigen, dass Sie Ihr Widerrufsrecht verlieren, sobald die Dienstleistung vollständig erbracht ist. In diesem Fall kann das Widerrufsrecht nicht mehr ausgeübt werden, wenn die Dienstleistung vollständig erbracht wurde (zum Beispiel wenn das vom Angebot erfasste Turnier beendet ist); ein vorher innerhalb der 14-Tage-Frist erklärter Widerruf führt zur Erstattung abzüglich eines Betrags, der der bereits erbrachten Leistung entspricht. Wenn Sie das Kästchen nicht ankreuzen, werden die Funktionen nach Ablauf der 14-Tage-Frist freigeschaltet.",
+            "p2": "<b>Sofortige Ausführung:</b> Teranga Padel-Angebote sind digitale Dienstleistungen, die mit der Zahlung freigeschaltet werden. Bei der Zahlung werden Sie über ein Kontrollkästchen gebeten, der sofortigen Ausführung ausdrücklich zuzustimmen und zu bestätigen, dass Sie Ihr Widerrufsrecht verlieren, sobald die Dienstleistung vollständig erbracht ist. In diesem Fall kann das Widerrufsrecht nicht mehr ausgeübt werden, wenn die Dienstleistung vollständig erbracht wurde (zum Beispiel wenn das vom Angebot erfasste Turnier beendet ist); ein vorher innerhalb der 14-Tage-Frist erklärter Widerruf führt zur Erstattung abzüglich eines Betrags, der der bereits erbrachten Leistung entspricht. Wenn Sie das Kästchen nicht ankreuzen, werden die Funktionen nach Ablauf der 14-Tage-Frist freigeschaltet.",
             "p3": "Verbraucher mit Wohnsitz außerhalb der Europäischen Union haben ein Widerrufsrecht, soweit das Recht ihres Landes eines vorsieht, zu den dort festgelegten Bedingungen. Bestellungen zu gewerblichen oder beruflichen Zwecken begründen kein Widerrufsrecht, sofern gesetzlich nichts anderes bestimmt ist."
           },
           "refunds": {
@@ -406,13 +406,13 @@
       },
       "privacy": {
         "title": "Datenschutzerklärung",
-        "description": "Von TournaONE verarbeitete personenbezogene Daten, Zwecke, Speicherdauer, Dienstleister, Übermittlungen, Cookies und Rechte.",
-        "intro": "Diese Erklärung beschreibt, welche personenbezogenen Daten TournaONE verarbeitet, warum, wie lange, mit welchen Dienstleistern und wie Sie Ihre Rechte ausüben. Sie gilt für die Website tournaone.com und die App TournaONE. Sie wurde gemäß dem senegalesischen Gesetz Nr. 2008-12 vom 25. Januar 2008 zum Schutz personenbezogener Daten und, für Personen in der Europäischen Union, der Verordnung (EU) 2016/679 (DSGVO) erstellt.",
+        "description": "Von Teranga Padel verarbeitete personenbezogene Daten, Zwecke, Speicherdauer, Dienstleister, Übermittlungen, Cookies und Rechte.",
+        "intro": "Diese Erklärung beschreibt, welche personenbezogenen Daten Teranga Padel verarbeitet, warum, wie lange, mit welchen Dienstleistern und wie Sie Ihre Rechte ausüben. Sie gilt für die Website tournaone.com und die App Teranga Padel. Sie wurde gemäß dem senegalesischen Gesetz Nr. 2008-12 vom 25. Januar 2008 zum Schutz personenbezogener Daten und, für Personen in der Europäischen Union, der Verordnung (EU) 2016/679 (DSGVO) erstellt.",
         "sections": {
           "controller": {
             "title": "Verantwortlicher",
             "p1": "Verantwortlicher ist {publisherName}, {address}, erreichbar unter <mail>{email}</mail> (siehe <notice>Impressum</notice>).",
-            "p2": "Für Angaben zu Teilnehmern, die er eingibt oder erhebt (Namen der Spieler, Teams, Kontakttelefone, Ankündigungen, Fotos seiner Galerie), entscheidet der Veranstalter eines Turniers über deren Verwendung und ist dafür verantwortlich; TournaONE hostet und verarbeitet sie in seinem Auftrag. Richten Sie Anfragen zu einem Turnier zuerst an dessen Veranstalter: Wir helfen Ihnen bei Bedarf."
+            "p2": "Für Angaben zu Teilnehmern, die er eingibt oder erhebt (Namen der Spieler, Teams, Kontakttelefone, Ankündigungen, Fotos seiner Galerie), entscheidet der Veranstalter eines Turniers über deren Verwendung und ist dafür verantwortlich; Teranga Padel hostet und verarbeitet sie in seinem Auftrag. Richten Sie Anfragen zu einem Turnier zuerst an dessen Veranstalter: Wir helfen Ihnen bei Bedarf."
           },
           "data": {
             "title": "Verarbeitete Daten",
@@ -429,7 +429,7 @@
             "l10": "<b>Teilbare Bilder:</b> Das Foto, das Sie für ein Bild auswählen, bleibt auf Ihrem Gerät; es wird nie hochgeladen.",
             "l11": "<b>Vorschläge und Probleme:</b> Art, Nachricht, optionaler Screenshot, Wunsch nach Antwort per E-Mail, automatisch hinzugefügter Kontext (Bildschirm, betroffenes Turnier, Plattform, App-Version, Sprache, Gerät oder Browser), Status und Antwort.",
             "l12": "<b>Benachrichtigungen und E-Mails:</b> Benachrichtigungs-Token der Telefone (von Apple oder Google bereitgestellt), Datum der letzten Aktivität, gesendete Aufrufe und Ankündigungen und Status jeder Zustellung; E-Mail-Adresse für Ersatz-E-Mails, Galerie-Erinnerungen, die Warteliste und Bestätigungen.",
-            "l14": "<b>Anmeldung mit Google (wenn Sie sie wählen):</b> Google übermittelt uns die Kennung Ihres Google-Kontos, Ihren Namen, Ihre E-Mail-Adresse (und ob sie bestätigt ist) und die Adresse Ihres Profilbilds. Der Authentifizierungsdienst speichert diese Angaben mit Ihrem Konto; der Name dient nur dazu, Ihren Anzeigenamen vorauszufüllen, wenn er leer ist (Sie können ihn ändern); das Bild wird von TournaONE weder angezeigt noch verwendet. Wir erhalten niemals Ihr Google-Passwort oder Zugriff auf andere Daten Ihres Google-Kontos (Kontakte, Kalender, Dateien …).",
+            "l14": "<b>Anmeldung mit Google (wenn Sie sie wählen):</b> Google übermittelt uns die Kennung Ihres Google-Kontos, Ihren Namen, Ihre E-Mail-Adresse (und ob sie bestätigt ist) und die Adresse Ihres Profilbilds. Der Authentifizierungsdienst speichert diese Angaben mit Ihrem Konto; der Name dient nur dazu, Ihren Anzeigenamen vorauszufüllen, wenn er leer ist (Sie können ihn ändern); das Bild wird von Teranga Padel weder angezeigt noch verwendet. Wir erhalten niemals Ihr Google-Passwort oder Zugriff auf andere Daten Ihres Google-Kontos (Kontakte, Kalender, Dateien …).",
             "l15": "<b>Zahlungsverfolgung und Erinnerungen (Veranstalter):</b> Startgebühren, vom Veranstalter erfasste Zahlungen (Betrag, Zahlungsart, Datum, Notiz, Verfasser) und Befreiungen; gesendete Zahlungserinnerungen (Datum, fällige, bezahlte und offene Beträge, Nachricht, Kanal — Benachrichtigung und/oder E-Mail —, Status jeder Zustellung, Verfasser oder automatische Erinnerung) sowie Abbestellungen der Erinnerungen. Keine Online-Zahlung: Es werden keine Bank- oder Mobile-Money-Daten verarbeitet. <b>Zahlungsbelege:</b> jeder Zahlung zugeordnete Belegnummer und per E-Mail gesendete Belege (Datum, Nummer, Versand oder erneuter Versand, Verfasser, Zustellstatus); die Adresse des Empfängers wird nicht mit dem Beleg gespeichert.",
             "l13": "<b>Technische Protokolle:</b> IP-Adresse, Datum und Uhrzeit, Browser oder Gerät, aufgerufene Adressen und Fehler, von unseren Hostern zur Sicherheit und für den Betrieb des Dienstes erfasst.",
             "p2": "Wir verarbeiten keine sensiblen Daten und keinen Standort Ihres Geräts: Der Ort eines Turniers ist eine vom Veranstalter eingegebene Adresse. Sobald kostenpflichtige Angebote verfügbar sind, verarbeiten wir zusätzlich Bestell- und Rechnungsdaten (Angebot, Betrag, Datum, Name oder Organisation, Rechnungsanschrift); Kartendaten werden ausschließlich vom Zahlungsdienstleister verarbeitet."
@@ -490,7 +490,7 @@
             "l4": "<b>Expo</b> (650 Industries, Inc., USA), <b>Apple</b> (Apple Push Notification service) und <b>Google</b> (Firebase Cloud Messaging): Zustellung der Benachrichtigungen (Token des Telefons, Titel und Text der Benachrichtigung).",
             "l5": "<b>Zahlungsdienstleister</b> (sobald kostenpflichtige Angebote verfügbar sind): Abwicklung der Zahlungen.",
             "p2": "Links „Route“ öffnen Google Maps, und Teilen-Schaltflächen öffnen die von Ihnen gewählten Apps; diese Dienste wenden ihre eigenen Richtlinien an. Schriftarten und QR-Codes stellt der Dienst selbst bereit, ohne Aufruf eines Drittdienstes. Daten geben wir an Behörden nur weiter, wenn das Gesetz es verlangt.",
-            "l6": "<b>Google</b> (Google LLC, USA; Google Ireland Limited für Personen in der Europäischen Union): Identitätsanbieter für „Weiter mit Google“, nur wenn Sie es nutzen. Google verarbeitet diese Anmeldung als Verantwortlicher seiner eigenen Verarbeitung nach seiner eigenen Datenschutzerklärung; Sie können den Zugriff von TournaONE in den Einstellungen Ihres Google-Kontos entfernen (Ihr TournaONE-Konto wird dadurch nicht gelöscht)."
+            "l6": "<b>Google</b> (Google LLC, USA; Google Ireland Limited für Personen in der Europäischen Union): Identitätsanbieter für „Weiter mit Google“, nur wenn Sie es nutzen. Google verarbeitet diese Anmeldung als Verantwortlicher seiner eigenen Verarbeitung nach seiner eigenen Datenschutzerklärung; Sie können den Zugriff von Teranga Padel in den Einstellungen Ihres Google-Kontos entfernen (Ihr Teranga Padel-Konto wird dadurch nicht gelöscht)."
           },
           "transfers": {
             "title": "Datenübermittlungen",
@@ -607,7 +607,7 @@
     },
     "newPassword": {
       "title": "Neues Passwort",
-      "subtitle": "Legen Sie das Passwort für Ihr TournaONE-Konto fest.",
+      "subtitle": "Legen Sie das Passwort für Ihr Teranga Padel-Konto fest.",
       "submit": "Speichern"
     },
     "emailSent": {
@@ -956,7 +956,7 @@
       "manualEntry": "Ich trage die Teams ein",
       "manualEntryHint": "Einzeln eingeben",
       "registrationLink": "Anmeldelink",
-      "registrationLinkHint": "Die Teams melden sich mit ihrem TournaONE-Konto an, Sie geben sie frei",
+      "registrationLinkHint": "Die Teams melden sich mit ihrem Teranga Padel-Konto an, Sie geben sie frei",
       "deleteConfirm": "Diese Kategorie{teams, plural, =0 {} one { und ihr einziges Team} other { und ihre # Teams}} löschen? Dies kann nicht rückgängig gemacht werden.",
       "delete": "Kategorie löschen",
       "deleteFailed": "Löschen nicht möglich.",
@@ -1054,14 +1054,14 @@
   "registration": {
     "share": {
       "button": "Link teilen",
-      "message": "Melden Sie sich mit Ihrem TournaONE-Konto für die Kategorie an: {url}",
+      "message": "Melden Sie sich mit Ihrem Teranga Padel-Konto für die Kategorie an: {url}",
       "failed": "Teilen ist auf diesem Gerät nicht möglich.",
       "openHintApp": "Anfragen werden angenommen {until}. Die Frist wird auf der Website festgelegt."
     },
     "link": {
       "title": "Anmeldelink",
       "state": "{state, select, open {Offen} full {Voll} other {Geschlossen}}",
-      "accountRequired": "Anmeldung ohne Konto (Kontakt-E-Mail erforderlich) oder mit einem TournaONE-Konto möglich.",
+      "accountRequired": "Anmeldung ohne Konto (Kontakt-E-Mail erforderlich) oder mit einem Teranga Padel-Konto möglich.",
       "address": "Adresse des Anmeldeformulars",
       "copy": "Kopieren",
       "copied": "Kopiert ✓",
@@ -1088,7 +1088,7 @@
       "noSeed": "ohne Rang",
       "seedValue": "Rang {seed}",
       "requestedBy": "Angefragt von {name}",
-      "requestedByUnknown": "Angefragt von einem TournaONE-Konto",
+      "requestedByUnknown": "Angefragt von einem Teranga Padel-Konto",
       "rejectedBadge": "Abgelehnt",
       "accept": "Annehmen",
       "acceptTeam": "{team} annehmen",
@@ -2125,7 +2125,7 @@
       "teamOrganizerOnly": "Nur der Veranstalter verwaltet das Organisationsteam.",
       "pinCoOrganizerOnly": "Der 4-stellige Code gilt nur für den Co-Organisator-Link.",
       "joinNeedsSession": "Öffnen Sie eine Sitzung, um dem Team beizutreten.",
-      "accountRequired": "Erstellen Sie ein TournaONE-Konto, um diese Funktion zu nutzen.",
+      "accountRequired": "Erstellen Sie ein Teranga Padel-Konto, um diese Funktion zu nutzen.",
       "invalidValue": "Ungültiger Wert.",
       "mediaOtherTournament": "Dieses Bild gehört zu einem anderen Turnier.",
       "mediaMissing": "Bild nicht gefunden: bitte erneut hochladen.",
@@ -2618,7 +2618,7 @@
     "libraryDenied": "Der Zugriff auf deine Fotos ist verweigert. Erlaube ihn in den Einstellungen des Telefons, um ein Foto auszuwählen.",
     "saveDenied": "Der Zugriff auf deine Fotos ist verweigert. Erlaube ihn in den Einstellungen des Telefons, um das Bild zu speichern.",
     "shareUnavailable": "Teilen ist auf diesem Gerät nicht verfügbar: Speichere das Bild.",
-    "webPreviewOnly": "Im Browser lädst du das Bild auf der TournaONE-Website herunter.",
+    "webPreviewOnly": "Im Browser lädst du das Bild auf der Teranga Padel-Website herunter.",
     "unavailable": "Dieses Bild ist nicht verfügbar: Das Spiel ist nicht beendet, das Finale nicht gespielt oder du hast keinen Zugriff.",
     "shareText": "{tournament} · {draw}",
     "visual": {
@@ -2659,14 +2659,14 @@
     }
   },
   "publicPage": {
-    "metaDescription": "{sport} · {venue}, {city} · {dates}. Spielplan, Ergebnisse und Tabellen live auf TournaONE.",
+    "metaDescription": "{sport} · {venue}, {city} · {dates}. Spielplan, Ergebnisse und Tabellen live auf Teranga Padel.",
     "discover": "Turniere entdecken",
     "liveBadge": "{count, plural, one {# SPIEL LIVE} other {# SPIELE LIVE}}",
     "drawCount": "{count, plural, one {# Kategorie} other {# Kategorien}}",
     "teamCount": "{count, plural, one {# Team} other {# Teams}}",
     "follow": "DIESEM TURNIER FOLGEN",
     "following": "GEFOLGT ✓",
-    "followHint": "Kostenlos · zum Folgen ist ein TournaONE-Konto nötig.",
+    "followHint": "Kostenlos · zum Folgen ist ein Teranga Padel-Konto nötig.",
     "followingHint": "Es erscheint unter „Gefolgte Turniere“ in deiner App.",
     "unfollow": "Nicht mehr folgen",
     "followFailed": "Das Folgen konnte nicht gespeichert werden. Bitte erneut versuchen.",
@@ -2759,7 +2759,7 @@
     "appTitle": "In der App verfolgen",
     "appText": "Deine Spielzeiten, Ergebnisse und Live-Spielstände auf dem Handy.",
     "appSoon": "Bald im App Store und bei Google Play",
-    "poweredBy": "Bereitgestellt von TournaONE",
+    "poweredBy": "Bereitgestellt von Teranga Padel",
     "createOwn": "Mein Turnier erstellen",
     "manage": "Turnier verwalten",
     "settings": "Seiteneinstellungen",
@@ -2890,7 +2890,7 @@
   },
   "discover": {
     "title": "Turniere entdecken",
-    "intro": "Die öffentlichen Turniere auf TournaONE: Spielplan, Ergebnisse und Tabellen live. Folge ihnen, um sie in deiner App wiederzufinden.",
+    "intro": "Die öffentlichen Turniere auf Teranga Padel: Spielplan, Ergebnisse und Tabellen live. Folge ihnen, um sie in deiner App wiederzufinden.",
     "current": "Laufend und demnächst",
     "past": "Beendet",
     "empty": "Kein Turnier entspricht deiner Suche.",
@@ -2976,11 +2976,11 @@
     "entry": "Vorschläge und Probleme",
     "entryHint": "Eine Idee, ein Fehler, eine Frage? Schreib uns",
     "kicker": "Profil",
-    "title": "Hilf uns, TournaONE zu verbessern",
+    "title": "Hilf uns, Teranga Padel zu verbessern",
     "back": "Zurück",
     "kinds": {
       "label": "{kind, select, idea {Vorschlag} bug {Problem} question {Frage} other {Nachricht}}",
-      "hint": "{kind, select, idea {Eine Idee, um TournaONE zu verbessern} bug {Etwas funktioniert nicht} question {Ich brauche Hilfe} other {}}"
+      "hint": "{kind, select, idea {Eine Idee, um Teranga Padel zu verbessern} bug {Etwas funktioniert nicht} question {Ich brauche Hilfe} other {}}"
     },
     "status": "{status, select, new {Neu} in_progress {In Arbeit} planned {Geplant} done {Erledigt} rejected {Abgelehnt} other {}}",
     "platform": "{platform, select, web {Website} ios {iOS-App} android {Android-App} other {}}",
@@ -3013,13 +3013,13 @@
     "mine": {
       "title": "Meine Anfragen",
       "empty": "Du hast noch nichts gesendet.",
-      "reply": "Antwort des TournaONE-Teams",
+      "reply": "Antwort des Teranga Padel-Teams",
       "sentOn": "Gesendet am {date}",
       "screenshot": "Screenshot angehängt",
       "write": "Nachricht schreiben"
     },
     "admin": {
-      "kicker": "TournaONE-Verwaltung · nur für dich sichtbar",
+      "kicker": "Teranga Padel-Verwaltung · nur für dich sichtbar",
       "title": "Vorschläge und Probleme",
       "all": "Alle · {count}",
       "kindsLabel": "Nach Art filtern",
@@ -3048,7 +3048,7 @@
   },
   "emails": {
     "feedback": {
-      "adminSubject": "[TournaONE] {kind}: {title}",
+      "adminSubject": "[Teranga Padel] {kind}: {title}",
       "adminIntro": "Neue Nachricht ({kind}) von {author} ({email}).",
       "adminWantsReply": "Die Person möchte eine Antwort per E-Mail.",
       "adminNoReply": "Die Person möchte keine Antwort per E-Mail.",
@@ -3056,11 +3056,11 @@
       "openInbox": "Posteingang öffnen",
       "replySubject": "Antwort auf deine Nachricht: {title}",
       "hello": "Hallo {name},",
-      "replyIntro": "Das TournaONE-Team hat auf deine Nachricht geantwortet:",
+      "replyIntro": "Das Teranga Padel-Team hat auf deine Nachricht geantwortet:",
       "status": "Status: {status}",
       "yourMessage": "Deine Nachricht:",
       "openRequests": "Meine Anfragen ansehen",
-      "signature": "Dein TournaONE-Team"
+      "signature": "Dein Teranga Padel-Team"
     },
     "waitlist": {
       "subject": "Ein Platz ist frei geworden: {tournament} · {draw}",
@@ -3069,17 +3069,17 @@
       "pending": "Gute Nachricht: In der Kategorie {draw} von {tournament} ist ein Platz frei geworden. Er ist für „{team}“ reserviert: Der Veranstalter bestätigt die Anmeldung.",
       "withdraw": "Sie können nicht mehr teilnehmen? Ziehen Sie Ihre Anmeldung unter „Meine Anfragen“ zurück, damit das nächste Team den Platz bekommt.",
       "open": "Meine Anmeldung ansehen",
-      "signature": "Ihr TournaONE-Team"
+      "signature": "Ihr Teranga Padel-Team"
     },
     "calls": {
       "subject": "{title} · {tournament}",
       "openMatch": "Spiel ansehen",
       "openTournament": "Turnier ansehen",
-      "whyNoApp": "Du erhältst diese E-Mail, weil du ein Team für dieses Turnier angemeldet hast und die TournaONE-App nicht auf deinem Telefon ist (oder keine Benachrichtigungen hat).",
-      "whyPushOff": "Du erhältst diese E-Mail, weil du die Benachrichtigungen der TournaONE-App ausgeschaltet hast.",
+      "whyNoApp": "Du erhältst diese E-Mail, weil du ein Team für dieses Turnier angemeldet hast und die Teranga Padel-App nicht auf deinem Telefon ist (oder keine Benachrichtigungen hat).",
+      "whyPushOff": "Du erhältst diese E-Mail, weil du die Benachrichtigungen der Teranga Padel-App ausgeschaltet hast.",
       "whyPushFailed": "Du erhältst diese E-Mail, weil die Benachrichtigung dein Telefon nicht erreichen konnte.",
       "stop": "Um sie nicht mehr zu erhalten: Mein Bereich → Benachrichtigungen.",
-      "signature": "Das TournaONE-Team"
+      "signature": "Das Teranga Padel-Team"
     },
     "gallery": {
       "subject": "Deine Fotos von {tournament} werden in 2 Tagen gelöscht",
@@ -3088,16 +3088,16 @@
       "intro": "Die Fotogalerie von {tournament} wird nach dem {date} endgültig gelöscht, einschließlich {count, plural, one {des Fotos, das du hinzugefügt hast} other {der # Fotos, die du hinzugefügt hast}}.",
       "download": "Denk daran, die Fotos herunterzuladen, die du behalten möchtest: „Alle herunterladen“ erstellt eine ZIP-Datei.",
       "open": "Galerie öffnen",
-      "signature": "Dein TournaONE-Team"
+      "signature": "Dein Teranga Padel-Team"
     },
     "accountDeleted": {
-      "subject": "Ihr TournaONE-Konto wurde gelöscht",
+      "subject": "Ihr Teranga Padel-Konto wurde gelöscht",
       "hello": "Hallo {name},",
-      "text": "Ihr TournaONE-Konto ({email}) wurde auf Ihren Wunsch zusammen mit Ihren personenbezogenen Daten gelöscht.",
+      "text": "Ihr Teranga Padel-Konto ({email}) wurde auf Ihren Wunsch zusammen mit Ihren personenbezogenen Daten gelöscht.",
       "files": "Dateien, die nicht sofort gelöscht werden konnten, werden spätestens in der kommenden Nacht gelöscht.",
       "notYou": "Sie haben diese Löschung nicht veranlasst? Antworten Sie auf diese E-Mail.",
-      "open": "Zu TournaONE",
-      "signature": "Ihr TournaONE-Team"
+      "open": "Zu Teranga Padel",
+      "signature": "Ihr Teranga Padel-Team"
     },
     "sponsors": {
       "supportedBy": "Mit Unterstützung von {names}."
@@ -3114,7 +3114,7 @@
       "createAccount": "Mein Konto erstellen",
       "notYou": "Nicht Sie? Ignorieren Sie diese E-Mail oder ziehen Sie die Anfrage zurück.",
       "cancel": "Anfrage zurückziehen",
-      "signature": "Ihr TournaONE-Team"
+      "signature": "Ihr Teranga Padel-Team"
     },
     "registrationDecision": {
       "subjectAccepted": "Anmeldung angenommen: {tournament} · {draw}",
@@ -3139,18 +3139,18 @@
       "howToPayLine": "So bezahlst du: {instructions}",
       "alreadyPaid": "Schon bezahlt? Ignoriere diese Nachricht: Der Veranstalter trägt Zahlungen bei Eingang ein.",
       "openTournament": "Zum Turnier",
-      "footer": "Gesendet vom Veranstalter des Turniers „{tournament}“ über TournaONE",
+      "footer": "Gesendet vom Veranstalter des Turniers „{tournament}“ über Teranga Padel",
       "unsubscribe": "Keine Erinnerungen mehr erhalten"
     },
     "inactiveAccount": {
-      "subject": "Ihr TournaONE-Konto wird am {date} gelöscht",
+      "subject": "Ihr Teranga Padel-Konto wird am {date} gelöscht",
       "hello": "Hallo {name},",
       "helloAnonymous": "Hallo,",
-      "intro": "Sie haben sich seit dem {since} nicht mehr bei Ihrem TournaONE-Konto ({email}) angemeldet. Konten, die 3 Jahre lang inaktiv sind, werden gelöscht: Ohne Anmeldung wird Ihr Konto am {date} zusammen mit Ihren personenbezogenen Daten gelöscht.",
+      "intro": "Sie haben sich seit dem {since} nicht mehr bei Ihrem Teranga Padel-Konto ({email}) angemeldet. Konten, die 3 Jahre lang inaktiv sind, werden gelöscht: Ohne Anmeldung wird Ihr Konto am {date} zusammen mit Ihren personenbezogenen Daten gelöscht.",
       "keep": "Um es zu behalten, melden Sie sich einfach vor diesem Datum auf der Website oder in der App an. Mehr ist nicht zu tun.",
       "tournaments": "{count, plural, one {Das Turnier, das Sie organisieren, wird an seinen ersten Co-Organisator mit Konto übertragen oder gelöscht, wenn es keinen gibt.} other {Die # Turniere, die Sie organisieren, werden an ihren ersten Co-Organisator mit Konto übertragen oder gelöscht, wenn es keinen gibt.}}",
       "open": "Anmelden",
-      "signature": "Ihr TournaONE-Team"
+      "signature": "Ihr Teranga Padel-Team"
     },
     "paymentReceipt": {
       "subject": "Zahlungsbeleg {number} · {tournament}",
@@ -3174,7 +3174,7 @@
       "tournamentLineNoPlace": "Turnier {dates}.",
       "notInvoice": "Dieser Beleg bestätigt eine vom Veranstalter erfasste Zahlung; er ist keine Rechnung. Ein Fehler? Wende dich an den Veranstalter des Turniers.",
       "openTournament": "Zum Turnier",
-      "footer": "Gesendet vom Veranstalter des Turniers „{tournament}“ über TournaONE"
+      "footer": "Gesendet vom Veranstalter des Turniers „{tournament}“ über Teranga Padel"
     }
   },
   "waitlist": {
@@ -3441,7 +3441,7 @@
       "start": "Los geht's",
       "starting": "Einen Moment…",
       "keep": "Der Zugang bleibt auf diesem Gerät bis zum Turnierende aktiv.",
-      "signIn": "Ich habe ein TournaONE-Konto: anmelden",
+      "signIn": "Ich habe ein Teranga Padel-Konto: anmelden",
       "asAccount": "Angemeldet als {name}: Die Rolle wird mit Ihrem Konto verknüpft.",
       "already": "Sie gehören bereits zum Team: {role}.",
       "open": "Turnier öffnen",
@@ -3471,7 +3471,7 @@
       "open": "Öffnen",
       "ended": "Beendet",
       "none": "Kein Zugang auf diesem Gerät. Öffnen Sie den Link des Veranstalters.",
-      "accountHint": "Mit einem TournaONE-Konto können Sie außerdem Turnieren folgen, Tipps abgeben und Ihr Team anmelden.",
+      "accountHint": "Mit einem Teranga Padel-Konto können Sie außerdem Turnieren folgen, Tipps abgeben und Ihr Team anmelden.",
       "createAccount": "Konto erstellen",
       "signIn": "Anmelden",
       "leave": "Dieses Gerät abmelden",
@@ -3559,9 +3559,9 @@
       "emailLabel": "Ersatz-E-Mail",
       "emailHint": "Wenn keine Benachrichtigung möglich ist (keine App, Benachrichtigungen aus)",
       "devices": "{count, plural, =0 {Noch kein Telefon erhält Benachrichtigungen.} one {# Telefon erhält Benachrichtigungen.} other {# Telefone erhalten Benachrichtigungen.}}",
-      "web": "Benachrichtigungen kommen in der TournaONE-App auf deinem Telefon an. Hier wählst du, was du erhältst.",
+      "web": "Benachrichtigungen kommen in der Teranga Padel-App auf deinem Telefon an. Hier wählst du, was du erhältst.",
       "unavailable": "Benachrichtigungen sind in dieser App-Version noch nicht verfügbar: Du erhältst stattdessen eine E-Mail.",
-      "denied": "Benachrichtigungen sind in den Telefoneinstellungen blockiert: Erlaube sie für TournaONE.",
+      "denied": "Benachrichtigungen sind in den Telefoneinstellungen blockiert: Erlaube sie für Teranga Padel.",
       "openSettings": "Einstellungen öffnen",
       "simulator": "Benachrichtigungen brauchen ein echtes Telefon.",
       "saved": "Einstellungen gespeichert"
@@ -3597,7 +3597,7 @@
     "empty": "Noch keine Fotos.",
     "emptyFilter": "Keine Fotos in diesem Filter.",
     "signInTitle": "Füge deine Fotos hinzu",
-    "signInText": "Melde dich an oder erstelle ein TournaONE-Konto, um Fotos hinzuzufügen oder zu melden.",
+    "signInText": "Melde dich an oder erstelle ein Teranga Padel-Konto, um Fotos hinzuzufügen oder zu melden.",
     "teamOnly": "Nur das Organisationsteam fügt diesem Turnier Fotos hinzu.",
     "left": "Du kannst noch {count, plural, one {# Foto} other {# Fotos}} hinzufügen (25 pro Stunde, 300 pro Turnier).",
     "full": "Im Moment keine weiteren Fotos möglich: Die Galerie ist voll oder du hast 25 Fotos in einer Stunde erreicht.",
@@ -3652,7 +3652,7 @@
     "who": "Wer Fotos hinzufügen kann",
     "whoTeam": "Organisationsteam",
     "whoAccounts": "Alle Konten",
-    "whoHint": "„Alle Konten“: jede Person, die mit einem TournaONE-Konto angemeldet ist. Zugänge ohne Konto fügen keine Fotos hinzu, außer dem per Link beigetretenen Organisationsteam.",
+    "whoHint": "„Alle Konten“: jede Person, die mit einem Teranga Padel-Konto angemeldet ist. Zugänge ohne Konto fügen keine Fotos hinzu, außer dem per Link beigetretenen Organisationsteam.",
     "moderation": "Fotos vor der Veröffentlichung freigeben",
     "moderationHint": "Fotos der Teilnehmenden warten auf deine Freigabe",
     "retention": "Aufbewahrung nach Turnierende",
@@ -3704,24 +3704,24 @@
       "filesDelay": "Dateien (Fotos, Logos, Plakate, Screenshots) werden sofort gelöscht; eine Datei, die nicht gelöscht werden konnte, wird spätestens in der folgenden Nacht gelöscht.",
       "tournamentsTitle": "Ihre Turniere",
       "tournamentsNone": "Sie sind Inhaber keines Turniers.",
-      "tournamentsIntro": "Übertragen Sie jedes Turnier an einen Co-Organisator mit TournaONE-Konto, oder lassen Sie es mit allen Dateien (Logo, Plakat, Fotos) löschen.",
+      "tournamentsIntro": "Übertragen Sie jedes Turnier an einen Co-Organisator mit Teranga Padel-Konto, oder lassen Sie es mit allen Dateien (Logo, Plakat, Fotos) löschen.",
       "tournamentStats": "{teams, plural, =0 {keine Teams} one {# Team} other {# Teams}} · {photos, plural, =0 {keine Fotos} one {# Foto} other {# Fotos}}",
       "choiceLabel": "Was soll mit „{name}“ geschehen?",
       "choiceDelete": "Löschen",
       "choiceTransfer": "An {name} übertragen",
       "willDelete": "Wird mit seinen Tableaus, Teams, Spielen und Dateien (Logo, Plakat, Fotos) gelöscht.",
       "willTransfer": "{name} wird Inhaber und Organisator des Turniers.",
-      "noCandidate": "Kein Co-Organisator hat ein TournaONE-Konto: Dieses Turnier wird mit seinen Tableaus, Teams, Spielen und Dateien (Logo, Plakat, Fotos) gelöscht.",
+      "noCandidate": "Kein Co-Organisator hat ein Teranga Padel-Konto: Dieses Turnier wird mit seinen Tableaus, Teams, Spielen und Dateien (Logo, Plakat, Fotos) gelöscht.",
       "confirmWord": "LÖSCHEN",
       "confirmLabel": "Geben Sie zur Bestätigung {word} ein",
       "confirmMismatch": "Geben Sie {word} ein, um zu bestätigen.",
       "submit": "Mein Konto endgültig löschen",
-      "anonymous": "Sie sind über einen Team-Link ohne TournaONE-Konto beigetreten: Es gibt kein Konto zu löschen. Verwenden Sie „Verlassen“ im Turnier, um diesen Zugang zu schließen.",
+      "anonymous": "Sie sind über einen Team-Link ohne Teranga Padel-Konto beigetreten: Es gibt kein Konto zu löschen. Verwenden Sie „Verlassen“ im Turnier, um diesen Zugang zu schließen.",
       "failed": "Ihr Konto wurde nicht gelöscht: Bitte versuchen Sie es erneut."
     },
     "deleted": {
       "title": "Konto gelöscht",
-      "text": "Ihr TournaONE-Konto und Ihre personenbezogenen Daten wurden gelöscht. Danke, dass Sie TournaONE genutzt haben."
+      "text": "Ihr Teranga Padel-Konto und Ihre personenbezogenen Daten wurden gelöscht. Danke, dass Sie Teranga Padel genutzt haben."
     }
   },
   "payments": {

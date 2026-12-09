@@ -31,7 +31,7 @@ export type SceneNode =
   | { type: "text"; x: number; y: number; w: number; lines: string[]; font: ShareFont; size: number; lineHeight: number; color: string; align: TextAlign; letterSpacing: number }
   /** Une ligne en plusieurs styles (« Tourna » + « ONE », « contre » + nom en gras). */
   | { type: "runs"; x: number; y: number; w: number; runs: TextRun[]; size: number; lineHeight: number; align: TextAlign }
-  /** Logo TournaONE (`logoMark`), carré de côté `size` */
+  /** Logo Teranga Padel (`logoMark`), carré de côté `size` */
   | { type: "logo"; x: number; y: number; size: number; accent: string; ink: string }
   /** Photo de l'utilisateur, recadrée pour couvrir le rectangle */
   | { type: "photo"; x: number; y: number; w: number; h: number }
@@ -181,7 +181,7 @@ function pill(text: string, x: number, y: number, o: { font: ShareFont; size: nu
   };
 }
 
-/** Logo + « TournaONE » : renvoie les nœuds et la largeur. */
+/** Logo + « Teranga Padel » : renvoie les nœuds et la largeur. */
 function brand(x: number, y: number, logo: number, size: number, colors: ShareColors, gap: number): { nodes: SceneNode[]; w: number } {
   const runs: TextRun[] = [
     { text: BRAND_NAME.start, font: "display", color: colors.text },

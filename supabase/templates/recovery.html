@@ -20,7 +20,7 @@
                 <p style="margin:0 0 24px;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:24px">Tourna<span style="color:#0F6B3A">ONE</span></p>
                 {{ if eq (print .Data.locale) "en" }}
                 <h1 style="margin:0 0 12px;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:26px;line-height:1.1">New password</h1>
-                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">You asked to change the password of your TournaONE account ({{ .Email }}). Click the button below to choose a new one.</p>
+                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">You asked to change the password of your Teranga Padel account ({{ .Email }}). Click the button below to choose a new one.</p>
                 <p style="margin:0 0 24px">
                   <a href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&amp;type=recovery"
                      style="display:inline-block;padding:16px 28px;border-radius:28px;background:#0F6B3A;color:#F4F1E8;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:15px;letter-spacing:1px;text-decoration:none">CHOOSE A PASSWORD</a>
@@ -28,7 +28,7 @@
                 <p style="margin:0;font-size:14px;line-height:1.5;color:#3E504D">This link is valid for one hour. If you did not ask for anything, ignore this email: your current password remains valid.</p>
                 {{ else if eq (print .Data.locale) "es" }}
                 <h1 style="margin:0 0 12px;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:26px;line-height:1.1">Nueva contraseña</h1>
-                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">Has pedido cambiar la contraseña de tu cuenta de TournaONE ({{ .Email }}). Haz clic en el botón de abajo para elegir una nueva.</p>
+                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">Has pedido cambiar la contraseña de tu cuenta de Teranga Padel ({{ .Email }}). Haz clic en el botón de abajo para elegir una nueva.</p>
                 <p style="margin:0 0 24px">
                   <a href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&amp;type=recovery"
                      style="display:inline-block;padding:16px 28px;border-radius:28px;background:#0F6B3A;color:#F4F1E8;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:15px;letter-spacing:1px;text-decoration:none">ELEGIR CONTRASEÑA</a>
@@ -36,7 +36,7 @@
                 <p style="margin:0;font-size:14px;line-height:1.5;color:#3E504D">Este enlace es válido durante una hora. Si no lo has pedido, ignora este correo: tu contraseña actual sigue siendo válida.</p>
                 {{ else if eq (print .Data.locale) "de" }}
                 <h1 style="margin:0 0 12px;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:26px;line-height:1.1">Neues Passwort</h1>
-                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">Sie haben angefordert, das Passwort Ihres TournaONE-Kontos ({{ .Email }}) zu ändern. Klicken Sie auf die Schaltfläche unten, um ein neues festzulegen.</p>
+                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">Sie haben angefordert, das Passwort Ihres Teranga Padel-Kontos ({{ .Email }}) zu ändern. Klicken Sie auf die Schaltfläche unten, um ein neues festzulegen.</p>
                 <p style="margin:0 0 24px">
                   <a href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&amp;type=recovery"
                      style="display:inline-block;padding:16px 28px;border-radius:28px;background:#0F6B3A;color:#F4F1E8;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:15px;letter-spacing:1px;text-decoration:none">PASSWORT FESTLEGEN</a>
@@ -44,7 +44,7 @@
                 <p style="margin:0;font-size:14px;line-height:1.5;color:#3E504D">Dieser Link ist eine Stunde gültig. Wenn Sie nichts angefordert haben, ignorieren Sie diese E-Mail: Ihr aktuelles Passwort bleibt gültig.</p>
                 {{ else if eq (print .Data.locale) "pl" }}
                 <h1 style="margin:0 0 12px;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:26px;line-height:1.1">Nowe hasło</h1>
-                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">Otrzymaliśmy prośbę o zmianę hasła do konta TournaONE ({{ .Email }}). Kliknij przycisk poniżej, aby ustawić nowe.</p>
+                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">Otrzymaliśmy prośbę o zmianę hasła do konta Teranga Padel ({{ .Email }}). Kliknij przycisk poniżej, aby ustawić nowe.</p>
                 <p style="margin:0 0 24px">
                   <a href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&amp;type=recovery"
                      style="display:inline-block;padding:16px 28px;border-radius:28px;background:#0F6B3A;color:#F4F1E8;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:15px;letter-spacing:1px;text-decoration:none">USTAW HASŁO</a>
@@ -52,7 +52,7 @@
                 <p style="margin:0;font-size:14px;line-height:1.5;color:#3E504D">Link jest ważny przez godzinę. Jeśli to nie Ty, zignoruj tę wiadomość: obecne hasło pozostaje ważne.</p>
                 {{ else if eq (print .Data.locale) "nl" }}
                 <h1 style="margin:0 0 12px;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:26px;line-height:1.1">Nieuw wachtwoord</h1>
-                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">Je hebt gevraagd om het wachtwoord van je TournaONE-account ({{ .Email }}) te wijzigen. Klik op de knop hieronder om een nieuw wachtwoord te kiezen.</p>
+                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">Je hebt gevraagd om het wachtwoord van je Teranga Padel-account ({{ .Email }}) te wijzigen. Klik op de knop hieronder om een nieuw wachtwoord te kiezen.</p>
                 <p style="margin:0 0 24px">
                   <a href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&amp;type=recovery"
                      style="display:inline-block;padding:16px 28px;border-radius:28px;background:#0F6B3A;color:#F4F1E8;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:15px;letter-spacing:1px;text-decoration:none">WACHTWOORD KIEZEN</a>
@@ -60,7 +60,7 @@
                 <p style="margin:0;font-size:14px;line-height:1.5;color:#3E504D">Deze link is een uur geldig. Heb je niets aangevraagd? Negeer deze e-mail dan: je huidige wachtwoord blijft geldig.</p>
                 {{ else }}
                 <h1 style="margin:0 0 12px;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:26px;line-height:1.1">Nouveau mot de passe</h1>
-                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">Vous avez demandé à changer le mot de passe de votre compte TournaONE ({{ .Email }}). Cliquez sur le bouton ci-dessous pour en choisir un nouveau.</p>
+                <p style="margin:0 0 24px;font-size:16px;line-height:1.5;color:#3E504D">Vous avez demandé à changer le mot de passe de votre compte Teranga Padel ({{ .Email }}). Cliquez sur le bouton ci-dessous pour en choisir un nouveau.</p>
                 <p style="margin:0 0 24px">
                   <a href="{{ .RedirectTo }}?token_hash={{ .TokenHash }}&amp;type=recovery"
                      style="display:inline-block;padding:16px 28px;border-radius:28px;background:#0F6B3A;color:#F4F1E8;font-family:Saira,Arial,sans-serif;font-weight:900;font-size:15px;letter-spacing:1px;text-decoration:none">CHOISIR UN MOT DE PASSE</a>

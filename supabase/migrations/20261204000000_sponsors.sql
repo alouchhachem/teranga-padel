@@ -518,7 +518,7 @@ begin
 
   v_court := case when m.court_id is null then null else public.court_display_name(m.court_id) end;
   select d.name into v_draw from public.draws d where d.id = m.draw_id;
-  v_time := case when m.starts_at is null then null else to_char(m.starts_at at time zone 'Europe/Paris', 'HH24:MI') end;
+  v_time := case when m.starts_at is null then null else to_char(m.starts_at at time zone 'Africa/Dakar', 'HH24:MI') end;
   v_teams := private.team_label(m.team_a) || ' – ' || private.team_label(m.team_b);
   v_minutes := greatest(1, ceil(extract(epoch from (m.starts_at - now())) / 60)::integer);
   v_params := jsonb_build_object('court', coalesce(v_court, ''), 'draw', v_draw, 'time', coalesce(v_time, ''), 'teams', v_teams, 'minutes', v_minutes);

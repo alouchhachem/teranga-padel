@@ -317,7 +317,7 @@ function MatchRow({
 /** Minutes locales d'un instant ISO (« depuis 14:05 »). */
 function sinceMinutes(iso: string): number {
   const d = new Date(iso);
-  const parts = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(d);
+  const parts = new Intl.DateTimeFormat("en-GB", { timeZone: "Africa/Dakar", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(d);
   return Number(parts.find((p) => p.type === "hour")?.value ?? 0) * 60 + Number(parts.find((p) => p.type === "minute")?.value ?? 0);
 }
 

@@ -507,8 +507,8 @@ $$;
 create function public.run_payment_reminders(p_now timestamptz default now()) returns integer
 language plpgsql security definer set search_path = '' as $$
 declare
-  v_now timestamp := p_now at time zone 'Europe/Paris';
-  v_today date := (p_now at time zone 'Europe/Paris')::date;
+  v_now timestamp := p_now at time zone 'Africa/Dakar';
+  v_today date := (p_now at time zone 'Africa/Dakar')::date;
   t public.tournaments;
   x record;
   v_used integer;
@@ -530,7 +530,7 @@ begin
       from public.teams te
       join public.draws d on d.id = te.draw_id and d.tournament_id = t.id and d.entry_fee is not null
       cross join lateral (values
-        ('after_confirmation', (te.confirmed_at at time zone 'Europe/Paris')::date + 3),
+        ('after_confirmation', (te.confirmed_at at time zone 'Africa/Dakar')::date + 3),
         ('week_before', t.starts_on - 7),
         ('two_days_before', t.starts_on - 2),
         ('day_of', t.starts_on)) st (kind, day)

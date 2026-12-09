@@ -8,7 +8,7 @@
 --   psql -v ON_ERROR_STOP=1 -f supabase/tests/stub_supabase.sql -f supabase/migrations/… -f supabase/tests/sponsors.sql
 -- Chaque échec lève une erreur ; « SPONSORS : tous les tests passent » à la fin.
 \set ON_ERROR_STOP 1
-set timezone to 'Europe/Paris';
+set timezone to 'Africa/Dakar';
 
 -- pg_net simulé (appels).
 create schema net;

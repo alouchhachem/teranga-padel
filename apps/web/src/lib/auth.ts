@@ -14,12 +14,12 @@ export type CurrentUser = {
 };
 
 /**
- * Mode démo, réservé au développement (`next dev`) : `TOURNAONE_DEMO_SESSION=1` simule un
+ * Mode démo, réservé au développement (`next dev`) : `TERANGA_PADEL_DEMO_SESSION=1` simule un
  * utilisateur connecté pour afficher l'espace connecté sans backend Supabase.
  * Jamais actif en production (NODE_ENV vaut alors « production »).
  */
 export const DEMO_SESSION_ENABLED =
-  process.env.NODE_ENV === "development" && process.env.TOURNAONE_DEMO_SESSION === "1";
+  process.env.NODE_ENV === "development" && process.env.TERANGA_PADEL_DEMO_SESSION === "1";
 
 const DEMO_USER: CurrentUser = {
   id: "00000000-0000-4000-8000-000000000000",

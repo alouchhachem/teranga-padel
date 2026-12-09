@@ -1,5 +1,5 @@
 /**
- * Langues de TournaONE, partagées par le site (next-intl) et l'application (use-intl).
+ * Langues de Teranga Padel, partagées par le site (next-intl) et l'application (use-intl).
  * Les textes vivent dans `messages/<langue>.json` (format ICU, mêmes clés dans les 6 fichiers).
  */
 import type fr from "../messages/fr.json";

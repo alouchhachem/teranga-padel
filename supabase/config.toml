@@ -233,7 +233,7 @@ enabled = true
 # addresses. If disabled, only the new email is required to confirm.
 double_confirm_changes = true
 # If enabled, users need to confirm their email address before signing in.
-# TournaONE : le compte n'est utilisable qu'après le clic sur le lien reçu par e-mail.
+# Teranga Padel : le compte n'est utilisable qu'après le clic sur le lien reçu par e-mail.
 enable_confirmations = true
 # If enabled, users will need to reauthenticate or have logged in recently to change their password.
 secure_password_change = false
@@ -261,11 +261,11 @@ otp_expiry = 3600
 # (la route /auth/confirm du site ou le lien profond de l'app) avec le token hash :
 # l'app appelle verifyOtp({ token_hash, type }). Voir supabase/templates/.
 [auth.email.template.confirmation]
-subject = "{{ if eq (print .Data.locale) \"en\" }}Confirm your email address · TournaONE{{ else if eq (print .Data.locale) \"es\" }}Confirma tu dirección de correo · TournaONE{{ else if eq (print .Data.locale) \"de\" }}Bestätigen Sie Ihre E-Mail-Adresse · TournaONE{{ else if eq (print .Data.locale) \"pl\" }}Potwierdź adres e-mail · TournaONE{{ else if eq (print .Data.locale) \"nl\" }}Bevestig je e-mailadres · TournaONE{{ else }}Confirmez votre adresse e-mail · TournaONE{{ end }}"
+subject = "{{ if eq (print .Data.locale) \"en\" }}Confirm your email address · Teranga Padel{{ else if eq (print .Data.locale) \"es\" }}Confirma tu dirección de correo · Teranga Padel{{ else if eq (print .Data.locale) \"de\" }}Bestätigen Sie Ihre E-Mail-Adresse · Teranga Padel{{ else if eq (print .Data.locale) \"pl\" }}Potwierdź adres e-mail · Teranga Padel{{ else if eq (print .Data.locale) \"nl\" }}Bevestig je e-mailadres · Teranga Padel{{ else }}Confirmez votre adresse e-mail · Teranga Padel{{ end }}"
 content_path = "./supabase/templates/confirmation.html"
 
 [auth.email.template.recovery]
-subject = "{{ if eq (print .Data.locale) \"en\" }}Choose a new password · TournaONE{{ else if eq (print .Data.locale) \"es\" }}Elige una nueva contraseña · TournaONE{{ else if eq (print .Data.locale) \"de\" }}Legen Sie ein neues Passwort fest · TournaONE{{ else if eq (print .Data.locale) \"pl\" }}Ustaw nowe hasło · TournaONE{{ else if eq (print .Data.locale) \"nl\" }}Kies een nieuw wachtwoord · TournaONE{{ else }}Choisissez un nouveau mot de passe · TournaONE{{ end }}"
+subject = "{{ if eq (print .Data.locale) \"en\" }}Choose a new password · Teranga Padel{{ else if eq (print .Data.locale) \"es\" }}Elige una nueva contraseña · Teranga Padel{{ else if eq (print .Data.locale) \"de\" }}Legen Sie ein neues Passwort fest · Teranga Padel{{ else if eq (print .Data.locale) \"pl\" }}Ustaw nowe hasło · Teranga Padel{{ else if eq (print .Data.locale) \"nl\" }}Kies een nieuw wachtwoord · Teranga Padel{{ else }}Choisissez un nouveau mot de passe · Teranga Padel{{ end }}"
 content_path = "./supabase/templates/recovery.html"
 
 # Uncomment to customize email template

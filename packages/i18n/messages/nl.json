@@ -20,7 +20,7 @@
     "backHome": "Terug naar de startpagina",
     "comingSoon": "Binnenkort beschikbaar.",
     "soon": "binnenkort",
-    "logoLabel": "TournaONE, startpagina",
+    "logoLabel": "Teranga Padel, startpagina",
     "decrease": "{label}: minder",
     "increase": "{label}: meer",
     "notFound": {
@@ -34,7 +34,7 @@
   },
   "meta": {
     "description": "Eén app voor al je toernooien.",
-    "homeTitle": "TournaONE · Organiseer toernooien in elke sport"
+    "homeTitle": "Teranga Padel · Organiseer toernooien in elke sport"
   },
   "vitrine": {
     "header": {
@@ -47,10 +47,10 @@
     },
     "hero": {
       "title": "Organiseer je toernooien, <accent>van het eerste fluitsignaal tot de finale.</accent>",
-      "text": "Inschrijvingen, poules, schema's en live uitslagen: TournaONE brengt alles samen op het web en in de mobiele app, voor elke sport.",
+      "text": "Inschrijvingen, poules, schema's en live uitslagen: Teranga Padel brengt alles samen op het web en in de mobiele app, voor elke sport.",
       "create": "Toernooi aanmaken",
       "browse": "Toernooien bekijken",
-      "upcoming": "Binnenkort op TournaONE"
+      "upcoming": "Binnenkort op Teranga Padel"
     },
     "samples": {
       "winterCup": "Wintercup O11",
@@ -79,7 +79,7 @@
     },
     "features": {
       "title": "Alles voor een geslaagd toernooi",
-      "text": "Weg met de spreadsheets. Kies je formaat, laat TournaONE het schema maken en focus op het veld.",
+      "text": "Weg met de spreadsheets. Kies je formaat, laat Teranga Padel het schema maken en focus op het veld.",
       "teams": {
         "title": "Teams en spelers",
         "text": "Al je teams, licenties en contacten op één plek."
@@ -127,7 +127,7 @@
       "text": "De app voor iOS en Android gebruikt hetzelfde account als de site: tijden, uitslagen en meldingen over je wedstrijden, waar je ook bent.",
       "appStore": "Binnenkort in de App Store",
       "googlePlay": "Binnenkort op Google Play",
-      "screenshotAlt": "Startscherm van de TournaONE-app"
+      "screenshotAlt": "Startscherm van de Teranga Padel-app"
     },
     "cta": {
       "title": "Klaar voor je volgende toernooi?",
@@ -189,8 +189,8 @@
     "docs": {
       "notice": {
         "title": "Juridische informatie",
-        "description": "Uitgever, hosting, intellectueel eigendom en melden van inhoud van de website en app TournaONE.",
-        "intro": "Informatie over de uitgever en de hostingprovider van de website tournaone.com en de app TournaONE (de „Dienst”), verstrekt overeenkomstig de Senegalese wet nr. 2008-08 van 25 januari 2008 betreffende elektronische transacties.",
+        "description": "Uitgever, hosting, intellectueel eigendom en melden van inhoud van de website en app Teranga Padel.",
+        "intro": "Informatie over de uitgever en de hostingprovider van de website tournaone.com en de app Teranga Padel (de „Dienst”), verstrekt overeenkomstig de Senegalese wet nr. 2008-08 van 25 januari 2008 betreffende elektronische transacties.",
         "sections": {
           "publisher": {
             "title": "Uitgever",
@@ -214,7 +214,7 @@
           },
           "property": {
             "title": "Intellectueel eigendom",
-            "p1": "Het merk TournaONE, het logo, de teksten, de interface, de grafische elementen en de code van de website en de app zijn beschermd door het intellectueel-eigendomsrecht (met name de herziene Overeenkomst van Bangui van de OAPI en internationale verdragen). Elke verveelvoudiging, weergave of hergebruik zonder schriftelijke toestemming van de uitgever is verboden, behalve waar de wet het toestaat.",
+            "p1": "Het merk Teranga Padel, het logo, de teksten, de interface, de grafische elementen en de code van de website en de app zijn beschermd door het intellectueel-eigendomsrecht (met name de herziene Overeenkomst van Bangui van de OAPI en internationale verdragen). Elke verveelvoudiging, weergave of hergebruik zonder schriftelijke toestemming van de uitgever is verboden, behalve waar de wet het toestaat.",
             "p2": "Inhoud die gebruikers publiceren (namen van toernooien en teams, logo's, affiches, foto's, mededelingen) blijft eigendom van de makers; het gebruik ervan in de Dienst wordt geregeld door de <terms>gebruiksvoorwaarden</terms>.",
             "p3": "De lettertypen Saira en Space Grotesk worden gebruikt onder de SIL Open Font License."
           },
@@ -235,12 +235,12 @@
       },
       "terms": {
         "title": "Gebruiksvoorwaarden",
-        "description": "Regels voor het gebruik van de website en app TournaONE: accounts, rollen, gepubliceerde inhoud, galerij, voorspellingen, meldingen en aansprakelijkheid.",
-        "intro": "Deze gebruiksvoorwaarden (de „Voorwaarden”) regelen het gebruik van de website tournaone.com en de app TournaONE (de „Dienst”), uitgegeven door {publisherName} (zie <notice>juridische informatie</notice>). Door de Dienst te gebruiken, aanvaardt u deze Voorwaarden. Betaalde abonnementen vallen daarnaast onder de <sales>verkoopvoorwaarden</sales>, en uw gegevens onder het <privacy>privacybeleid</privacy>.",
+        "description": "Regels voor het gebruik van de website en app Teranga Padel: accounts, rollen, gepubliceerde inhoud, galerij, voorspellingen, meldingen en aansprakelijkheid.",
+        "intro": "Deze gebruiksvoorwaarden (de „Voorwaarden”) regelen het gebruik van de website tournaone.com en de app Teranga Padel (de „Dienst”), uitgegeven door {publisherName} (zie <notice>juridische informatie</notice>). Door de Dienst te gebruiken, aanvaardt u deze Voorwaarden. Betaalde abonnementen vallen daarnaast onder de <sales>verkoopvoorwaarden</sales>, en uw gegevens onder het <privacy>privacybeleid</privacy>.",
         "sections": {
           "purpose": {
             "title": "Doel van de Dienst",
-            "p1": "Met TournaONE organiseert u sporttoernooien (inschrijvingen, poules, knock-outfase, planning, live scores, openbare pagina, tv-scherm, fotogalerij, voorspellingen, oproepen van teams en mededelingen) en volgt u ze als speler of toeschouwer, op de website en in de app, met één account."
+            "p1": "Met Teranga Padel organiseert u sporttoernooien (inschrijvingen, poules, knock-outfase, planning, live scores, openbare pagina, tv-scherm, fotogalerij, voorspellingen, oproepen van teams en mededelingen) en volgt u ze als speler of toeschouwer, op de website en in de app, met één account."
           },
           "account": {
             "title": "Toegang en account",
@@ -259,7 +259,7 @@
           },
           "organizer": {
             "title": "Verantwoordelijkheid van de organisator",
-            "p1": "De organisator is als enige verantwoordelijk voor zijn toernooi: reglement, categorieën, inschrijvingen en eventueel inschrijfgeld, veiligheid, verzekeringen en vergunningen, sportief verloop, uitslagen en communicatie met de deelnemers. TournaONE levert een hulpmiddel; de uitgever organiseert geen evenementen en neemt er niet aan deel.",
+            "p1": "De organisator is als enige verantwoordelijk voor zijn toernooi: reglement, categorieën, inschrijvingen en eventueel inschrijfgeld, veiligheid, verzekeringen en vergunningen, sportief verloop, uitslagen en communicatie met de deelnemers. Teranga Padel levert een hulpmiddel; de uitgever organiseert geen evenementen en neemt er niet aan deel.",
             "p2": "De organisator garandeert dat hij het recht heeft om de gegevens van deelnemers (namen van spelers, teams, contacttelefoons, foto's) in te voeren en te publiceren en dat hij hen over de publicatie heeft geïnformeerd, vooral wanneer minderjarigen deelnemen. Hij kiest of het toernooi openbaar of privé is en of de teams van elk speelschema openbaar zijn.",
             "p3": "De aangeboden formats, puntensystemen en rangschikkingscriteria zijn gebaseerd op officiële, soms vereenvoudigde regels: de organisator controleert of ze overeenkomen met zijn reglement."
           },
@@ -337,8 +337,8 @@
       },
       "sales": {
         "title": "Algemene verkoopvoorwaarden",
-        "description": "Betaalde abonnementen van TournaONE: prijzen, bestelling, betaling, looptijd, herroeping, terugbetaling en klachten.",
-        "intro": "Deze algemene verkoopvoorwaarden (de „AVV”) zijn van toepassing op betaalde abonnementen van TournaONE die een organisator (particulier, club, vereniging, onderneming of overheidsinstantie) op de website of in de app bestelt. Ze vullen de <terms>gebruiksvoorwaarden</terms> aan. Elke bestelling houdt aanvaarding ervan in.",
+        "description": "Betaalde abonnementen van Teranga Padel: prijzen, bestelling, betaling, looptijd, herroeping, terugbetaling en klachten.",
+        "intro": "Deze algemene verkoopvoorwaarden (de „AVV”) zijn van toepassing op betaalde abonnementen van Teranga Padel die een organisator (particulier, club, vereniging, onderneming of overheidsinstantie) op de website of in de app bestelt. Ze vullen de <terms>gebruiksvoorwaarden</terms> aan. Elke bestelling houdt aanvaarding ervan in.",
         "sections": {
           "seller": {
             "title": "Verkoper",
@@ -381,7 +381,7 @@
           "withdrawal": {
             "title": "Herroepingsrecht",
             "p1": "Als u een consument bent (u handelt niet voor beroeps- of bedrijfsdoeleinden) die in de Europese Unie woont, kunt u binnen 14 dagen na de bestelling zonder opgave van redenen herroepen, door een duidelijke verklaring te sturen naar <mail>{email}</mail>. U wordt dan binnen 14 dagen terugbetaald via hetzelfde betaalmiddel.",
-            "p2": "<b>Onmiddellijke uitvoering:</b> TournaONE-abonnementen zijn digitale diensten die bij de betaling worden geactiveerd. Bij de betaling vraagt een selectievakje u uitdrukkelijk in te stemmen met de onmiddellijke uitvoering en te erkennen dat u uw herroepingsrecht verliest zodra de dienst volledig is uitgevoerd. In dat geval kan het herroepingsrecht niet meer worden uitgeoefend wanneer de dienst volledig is verleend (bijvoorbeeld wanneer het toernooi waarop het abonnement betrekking heeft, is afgelopen); een eerdere herroeping binnen de termijn van 14 dagen leidt tot terugbetaling na aftrek van een bedrag dat evenredig is aan de reeds verleende dienst. Vinkt u het vakje niet aan, dan worden de functies na afloop van de termijn van 14 dagen geactiveerd.",
+            "p2": "<b>Onmiddellijke uitvoering:</b> Teranga Padel-abonnementen zijn digitale diensten die bij de betaling worden geactiveerd. Bij de betaling vraagt een selectievakje u uitdrukkelijk in te stemmen met de onmiddellijke uitvoering en te erkennen dat u uw herroepingsrecht verliest zodra de dienst volledig is uitgevoerd. In dat geval kan het herroepingsrecht niet meer worden uitgeoefend wanneer de dienst volledig is verleend (bijvoorbeeld wanneer het toernooi waarop het abonnement betrekking heeft, is afgelopen); een eerdere herroeping binnen de termijn van 14 dagen leidt tot terugbetaling na aftrek van een bedrag dat evenredig is aan de reeds verleende dienst. Vinkt u het vakje niet aan, dan worden de functies na afloop van de termijn van 14 dagen geactiveerd.",
             "p3": "Consumenten die buiten de Europese Unie wonen, hebben een herroepingsrecht als het recht van hun land daarin voorziet, onder de voorwaarden die het bepaalt. Bestellingen voor beroeps- of bedrijfsdoeleinden geven geen recht op herroeping, tenzij de wet anders bepaalt."
           },
           "refunds": {
@@ -406,13 +406,13 @@
       },
       "privacy": {
         "title": "Privacybeleid",
-        "description": "Persoonsgegevens die TournaONE verwerkt, doeleinden, bewaartermijnen, dienstverleners, doorgiften, cookies en rechten.",
-        "intro": "Dit beleid legt uit welke persoonsgegevens TournaONE verwerkt, waarom, hoe lang, met welke dienstverleners en hoe u uw rechten uitoefent. Het geldt voor de website tournaone.com en de app TournaONE. Het is opgesteld overeenkomstig de Senegalese wet nr. 2008-12 van 25 januari 2008 betreffende de bescherming van persoonsgegevens en, voor personen die zich in de Europese Unie bevinden, de Verordening (EU) 2016/679 (AVG).",
+        "description": "Persoonsgegevens die Teranga Padel verwerkt, doeleinden, bewaartermijnen, dienstverleners, doorgiften, cookies en rechten.",
+        "intro": "Dit beleid legt uit welke persoonsgegevens Teranga Padel verwerkt, waarom, hoe lang, met welke dienstverleners en hoe u uw rechten uitoefent. Het geldt voor de website tournaone.com en de app Teranga Padel. Het is opgesteld overeenkomstig de Senegalese wet nr. 2008-12 van 25 januari 2008 betreffende de bescherming van persoonsgegevens en, voor personen die zich in de Europese Unie bevinden, de Verordening (EU) 2016/679 (AVG).",
         "sections": {
           "controller": {
             "title": "Verwerkingsverantwoordelijke",
             "p1": "De verwerkingsverantwoordelijke is {publisherName}, {address}, bereikbaar via <mail>{email}</mail> (zie <notice>juridische informatie</notice>).",
-            "p2": "Voor gegevens van deelnemers die hij invoert of verzamelt (namen van spelers, teams, contacttelefoons, mededelingen, foto's in zijn galerij) beslist de organisator van een toernooi over het gebruik ervan en is hij daarvoor verantwoordelijk; TournaONE host en verwerkt ze in zijn opdracht. Richt verzoeken over een toernooi eerst tot de organisator: wij helpen u zo nodig."
+            "p2": "Voor gegevens van deelnemers die hij invoert of verzamelt (namen van spelers, teams, contacttelefoons, mededelingen, foto's in zijn galerij) beslist de organisator van een toernooi over het gebruik ervan en is hij daarvoor verantwoordelijk; Teranga Padel host en verwerkt ze in zijn opdracht. Richt verzoeken over een toernooi eerst tot de organisator: wij helpen u zo nodig."
           },
           "data": {
             "title": "Verwerkte gegevens",
@@ -429,7 +429,7 @@
             "l10": "<b>Deelbare afbeeldingen:</b> de foto die u voor een afbeelding kiest, blijft op uw apparaat; ze wordt nooit geüpload.",
             "l11": "<b>Suggesties en problemen:</b> soort, bericht, optionele schermafbeelding, keuze voor een antwoord per e-mail, automatisch toegevoegde context (scherm, betrokken toernooi, platform, appversie, taal, apparaat of browser), status en antwoord.",
             "l12": "<b>Meldingen en e-mails:</b> meldingstokens van telefoons (geleverd door Apple of Google), datum van laatste activiteit, verzonden oproepen en mededelingen en de status van elke verzending; e-mailadres voor reserve-e-mails, galerijherinneringen, de wachtlijst en bevestigingen.",
-            "l14": "<b>Inloggen met Google (als je daarvoor kiest):</b> Google stuurt ons de ID van je Google-account, je naam, je e-mailadres (en of het geverifieerd is) en het adres van je profielfoto. De authenticatiedienst slaat deze gegevens op bij je account; de naam dient alleen om je weergavenaam in te vullen als die leeg is (je kunt hem wijzigen); de foto wordt door TournaONE niet getoond of gebruikt. We ontvangen nooit je Google-wachtwoord of toegang tot andere gegevens van je Google-account (contacten, agenda, bestanden…).",
+            "l14": "<b>Inloggen met Google (als je daarvoor kiest):</b> Google stuurt ons de ID van je Google-account, je naam, je e-mailadres (en of het geverifieerd is) en het adres van je profielfoto. De authenticatiedienst slaat deze gegevens op bij je account; de naam dient alleen om je weergavenaam in te vullen als die leeg is (je kunt hem wijzigen); de foto wordt door Teranga Padel niet getoond of gebruikt. We ontvangen nooit je Google-wachtwoord of toegang tot andere gegevens van je Google-account (contacten, agenda, bestanden…).",
             "l15": "<b>Betalingsopvolging en herinneringen (organisatie):</b> inschrijfgelden, door de organisatie geregistreerde betalingen (bedrag, betaalwijze, datum, notitie, auteur) en vrijstellingen; verstuurde betalingsherinneringen (datum, verschuldigde, betaalde en openstaande bedragen, bericht, kanaal — melding en/of e-mail —, status van elke verzending, auteur of automatische herinnering) en verzoeken om geen herinneringen meer te ontvangen. Geen online betaling: er worden geen bank- of mobile-moneygegevens verwerkt. <b>Betalingsbewijzen:</b> nummer van het betalingsbewijs bij elke betaling en per e-mail verstuurde bewijzen (datum, nummer, verzending of herhaling, auteur, status van de verzending); het adres van de ontvanger wordt niet bij het bewijs bewaard.",
             "l13": "<b>Technische logboeken:</b> IP-adres, datum en tijd, browser of apparaat, opgevraagde adressen en fouten, vastgelegd door onze hostingproviders voor de beveiliging en de goede werking van de Dienst.",
             "p2": "Wij verwerken geen gevoelige gegevens en geen locatie van uw apparaat: de locatie van een toernooi is een adres dat de organisator invoert. Zodra betaalde abonnementen beschikbaar zijn, verwerken wij ook bestel- en factuurgegevens (abonnement, bedrag, datum, naam of organisatie, factuuradres); kaartgegevens worden uitsluitend door de betaaldienstverlener verwerkt."
@@ -490,7 +490,7 @@
             "l4": "<b>Expo</b> (650 Industries, Inc., Verenigde Staten), <b>Apple</b> (Apple Push Notification service) en <b>Google</b> (Firebase Cloud Messaging): bezorging van meldingen (token van de telefoon, titel en tekst van de melding).",
             "l5": "<b>Betaaldienstverlener</b> (zodra betaalde abonnementen beschikbaar zijn): verwerking van betalingen.",
             "p2": "Links „Route” openen Google Maps en deelknoppen openen de apps die u kiest; die diensten passen hun eigen beleid toe. Lettertypen en QR-codes worden door de Dienst zelf geleverd, zonder een externe dienst aan te roepen. Wij verstrekken alleen gegevens aan autoriteiten als de wet dat vereist.",
-            "l6": "<b>Google</b> (Google LLC, Verenigde Staten; Google Ireland Limited voor personen in de Europese Unie): identiteitsprovider voor ‘Doorgaan met Google’, alleen als je die gebruikt. Google verwerkt deze aanmelding als verwerkingsverantwoordelijke voor zijn eigen verwerking, volgens zijn eigen privacybeleid; je kunt de toegang van TournaONE intrekken in de instellingen van je Google-account (je TournaONE-account wordt daardoor niet verwijderd)."
+            "l6": "<b>Google</b> (Google LLC, Verenigde Staten; Google Ireland Limited voor personen in de Europese Unie): identiteitsprovider voor ‘Doorgaan met Google’, alleen als je die gebruikt. Google verwerkt deze aanmelding als verwerkingsverantwoordelijke voor zijn eigen verwerking, volgens zijn eigen privacybeleid; je kunt de toegang van Teranga Padel intrekken in de instellingen van je Google-account (je Teranga Padel-account wordt daardoor niet verwijderd)."
           },
           "transfers": {
             "title": "Doorgifte van gegevens",
@@ -607,7 +607,7 @@
     },
     "newPassword": {
       "title": "Nieuw wachtwoord",
-      "subtitle": "Kies het wachtwoord voor je TournaONE-account.",
+      "subtitle": "Kies het wachtwoord voor je Teranga Padel-account.",
       "submit": "Opslaan"
     },
     "emailSent": {
@@ -956,7 +956,7 @@
       "manualEntry": "Ik voer de teams zelf in",
       "manualEntryHint": "Een voor een invoeren",
       "registrationLink": "Inschrijvingslink",
-      "registrationLinkHint": "Teams schrijven zich in met hun TournaONE-account, jij keurt ze goed",
+      "registrationLinkHint": "Teams schrijven zich in met hun Teranga Padel-account, jij keurt ze goed",
       "deleteConfirm": "Deze categorie{teams, plural, =0 {} one { en haar enige team} other { en haar # teams}} verwijderen? Dit kan niet ongedaan worden gemaakt.",
       "delete": "Categorie verwijderen",
       "deleteFailed": "Verwijderen is niet gelukt.",
@@ -1054,14 +1054,14 @@
   "registration": {
     "share": {
       "button": "Link delen",
-      "message": "Schrijf je in voor de categorie met je TournaONE-account: {url}",
+      "message": "Schrijf je in voor de categorie met je Teranga Padel-account: {url}",
       "failed": "Delen is niet mogelijk op dit apparaat.",
       "openHintApp": "Aanvragen worden geaccepteerd {until}. De sluitingsdatum stel je in op de website."
     },
     "link": {
       "title": "Inschrijvingslink",
       "state": "{state, select, open {Open} full {Vol} other {Gesloten}}",
-      "accountRequired": "Inschrijven kan zonder account (contact-e-mail verplicht) of met een TournaONE-account.",
+      "accountRequired": "Inschrijven kan zonder account (contact-e-mail verplicht) of met een Teranga Padel-account.",
       "address": "Adres van het inschrijfformulier",
       "copy": "Kopiëren",
       "copied": "Gekopieerd ✓",
@@ -1088,7 +1088,7 @@
       "noSeed": "geen ranking",
       "seedValue": "ranking {seed}",
       "requestedBy": "Aangevraagd door {name}",
-      "requestedByUnknown": "Aangevraagd door een TournaONE-account",
+      "requestedByUnknown": "Aangevraagd door een Teranga Padel-account",
       "rejectedBadge": "Geweigerd",
       "accept": "Accepteren",
       "acceptTeam": "{team} accepteren",
@@ -2125,7 +2125,7 @@
       "teamOrganizerOnly": "Alleen de organisator beheert het organisatieteam.",
       "pinCoOrganizerOnly": "De code van 4 cijfers is alleen voor de medeorganisatorlink.",
       "joinNeedsSession": "Open een sessie om lid te worden van het team.",
-      "accountRequired": "Maak een TournaONE-account aan om deze functie te gebruiken.",
+      "accountRequired": "Maak een Teranga Padel-account aan om deze functie te gebruiken.",
       "invalidValue": "Ongeldige waarde.",
       "mediaOtherTournament": "Deze afbeelding hoort bij een ander toernooi.",
       "mediaMissing": "Afbeelding niet gevonden: upload ze opnieuw.",
@@ -2618,7 +2618,7 @@
     "libraryDenied": "Toegang tot je foto's is geweigerd. Sta die toe in de instellingen van je telefoon om een foto te kiezen.",
     "saveDenied": "Toegang tot je foto's is geweigerd. Sta die toe in de instellingen van je telefoon om de afbeelding op te slaan.",
     "shareUnavailable": "Delen is niet beschikbaar op dit apparaat: sla de afbeelding op.",
-    "webPreviewOnly": "Download de afbeelding in de browser via de website van TournaONE.",
+    "webPreviewOnly": "Download de afbeelding in de browser via de website van Teranga Padel.",
     "unavailable": "Deze afbeelding is niet beschikbaar: de wedstrijd is niet afgelopen, de finale is niet gespeeld of je hebt geen toegang.",
     "shareText": "{tournament} · {draw}",
     "visual": {
@@ -2659,14 +2659,14 @@
     }
   },
   "publicPage": {
-    "metaDescription": "{sport} · {venue}, {city} · {dates}. Programma, uitslagen en standen live op TournaONE.",
+    "metaDescription": "{sport} · {venue}, {city} · {dates}. Programma, uitslagen en standen live op Teranga Padel.",
     "discover": "Toernooien ontdekken",
     "liveBadge": "{count, plural, one {# WEDSTRIJD LIVE} other {# WEDSTRIJDEN LIVE}}",
     "drawCount": "{count, plural, one {# categorie} other {# categorieën}}",
     "teamCount": "{count, plural, one {# team} other {# teams}}",
     "follow": "DIT TOERNOOI VOLGEN",
     "following": "GEVOLGD ✓",
-    "followHint": "Gratis · om te volgen is een TournaONE-account nodig.",
+    "followHint": "Gratis · om te volgen is een Teranga Padel-account nodig.",
     "followingHint": "Het verschijnt bij „Gevolgde toernooien” in je app.",
     "unfollow": "Niet meer volgen",
     "followFailed": "Het volgen kon niet worden opgeslagen. Probeer het opnieuw.",
@@ -2759,7 +2759,7 @@
     "appTitle": "Volg het in de app",
     "appText": "Je wedstrijdtijden, uitslagen en live-scores op je telefoon.",
     "appSoon": "Binnenkort in de App Store en Google Play",
-    "poweredBy": "Mogelijk gemaakt door TournaONE",
+    "poweredBy": "Mogelijk gemaakt door Teranga Padel",
     "createOwn": "Mijn toernooi maken",
     "manage": "Toernooi beheren",
     "settings": "Pagina-instellingen",
@@ -2890,7 +2890,7 @@
   },
   "discover": {
     "title": "Toernooien ontdekken",
-    "intro": "De openbare toernooien op TournaONE: programma, uitslagen en standen live. Volg ze om ze terug te vinden in je app.",
+    "intro": "De openbare toernooien op Teranga Padel: programma, uitslagen en standen live. Volg ze om ze terug te vinden in je app.",
     "current": "Lopend en binnenkort",
     "past": "Afgelopen",
     "empty": "Geen toernooi komt overeen met je zoekopdracht.",
@@ -2976,11 +2976,11 @@
     "entry": "Suggesties en problemen",
     "entryHint": "Een idee, een bug, een vraag? Schrijf ons",
     "kicker": "Profiel",
-    "title": "Help ons TournaONE te verbeteren",
+    "title": "Help ons Teranga Padel te verbeteren",
     "back": "Terug",
     "kinds": {
       "label": "{kind, select, idea {Suggestie} bug {Probleem} question {Vraag} other {Bericht}}",
-      "hint": "{kind, select, idea {Een idee om TournaONE te verbeteren} bug {Iets werkt niet} question {Hulp nodig} other {}}"
+      "hint": "{kind, select, idea {Een idee om Teranga Padel te verbeteren} bug {Iets werkt niet} question {Hulp nodig} other {}}"
     },
     "status": "{status, select, new {Nieuw} in_progress {In behandeling} planned {Gepland} done {Gedaan} rejected {Afgewezen} other {}}",
     "platform": "{platform, select, web {website} ios {iOS-app} android {Android-app} other {}}",
@@ -3013,13 +3013,13 @@
     "mine": {
       "title": "Mijn aanvragen",
       "empty": "Je hebt nog niets verstuurd.",
-      "reply": "Antwoord van het TournaONE-team",
+      "reply": "Antwoord van het Teranga Padel-team",
       "sentOn": "Verstuurd op {date}",
       "screenshot": "Schermafbeelding bijgevoegd",
       "write": "Een bericht schrijven"
     },
     "admin": {
-      "kicker": "TournaONE-beheer · alleen zichtbaar voor jou",
+      "kicker": "Teranga Padel-beheer · alleen zichtbaar voor jou",
       "title": "Suggesties en problemen",
       "all": "Alle · {count}",
       "kindsLabel": "Filteren op soort",
@@ -3048,7 +3048,7 @@
   },
   "emails": {
     "feedback": {
-      "adminSubject": "[TournaONE] {kind}: {title}",
+      "adminSubject": "[Teranga Padel] {kind}: {title}",
       "adminIntro": "Nieuw bericht ({kind}) van {author} ({email}).",
       "adminWantsReply": "De auteur wil graag een antwoord per e-mail.",
       "adminNoReply": "De auteur wil geen antwoord per e-mail.",
@@ -3056,11 +3056,11 @@
       "openInbox": "Inbox openen",
       "replySubject": "Antwoord op je bericht: {title}",
       "hello": "Hallo {name},",
-      "replyIntro": "Het TournaONE-team heeft op je bericht geantwoord:",
+      "replyIntro": "Het Teranga Padel-team heeft op je bericht geantwoord:",
       "status": "Status: {status}",
       "yourMessage": "Je bericht:",
       "openRequests": "Mijn aanvragen bekijken",
-      "signature": "Het TournaONE-team"
+      "signature": "Het Teranga Padel-team"
     },
     "waitlist": {
       "subject": "Er is een plaats vrijgekomen: {tournament} · {draw}",
@@ -3069,17 +3069,17 @@
       "pending": "Goed nieuws: er is een plaats vrijgekomen in de categorie {draw} van {tournament}. Ze is gereserveerd voor ‘{team}’: de organisator keurt de inschrijving goed.",
       "withdraw": "Kunt u niet meer meedoen? Trek uw inschrijving in via ‘Mijn aanvragen’ zodat het volgende team de plaats krijgt.",
       "open": "Mijn inschrijving bekijken",
-      "signature": "Het TournaONE-team"
+      "signature": "Het Teranga Padel-team"
     },
     "calls": {
       "subject": "{title} · {tournament}",
       "openMatch": "Bekijk de wedstrijd",
       "openTournament": "Bekijk het toernooi",
-      "whyNoApp": "Je ontvangt deze e-mail omdat je een team hebt ingeschreven voor dit toernooi en de TournaONE-app niet op je telefoon staat (of geen meldingen heeft).",
-      "whyPushOff": "Je ontvangt deze e-mail omdat je de meldingen van de TournaONE-app hebt uitgezet.",
+      "whyNoApp": "Je ontvangt deze e-mail omdat je een team hebt ingeschreven voor dit toernooi en de Teranga Padel-app niet op je telefoon staat (of geen meldingen heeft).",
+      "whyPushOff": "Je ontvangt deze e-mail omdat je de meldingen van de Teranga Padel-app hebt uitgezet.",
       "whyPushFailed": "Je ontvangt deze e-mail omdat de melding je telefoon niet kon bereiken.",
       "stop": "Om ze niet meer te ontvangen: Mijn ruimte → Meldingen.",
-      "signature": "Het TournaONE-team"
+      "signature": "Het Teranga Padel-team"
     },
     "gallery": {
       "subject": "Je foto's van {tournament} worden over 2 dagen verwijderd",
@@ -3088,16 +3088,16 @@
       "intro": "De fotogalerij van {tournament} wordt na {date} definitief verwijderd, inclusief {count, plural, one {de foto die je hebt toegevoegd} other {de # foto's die je hebt toegevoegd}}.",
       "download": "Vergeet niet de foto's te downloaden die je wilt bewaren: 'Alles downloaden' maakt een ZIP-bestand.",
       "open": "Galerij openen",
-      "signature": "Het TournaONE-team"
+      "signature": "Het Teranga Padel-team"
     },
     "accountDeleted": {
-      "subject": "Je TournaONE-account is verwijderd",
+      "subject": "Je Teranga Padel-account is verwijderd",
       "hello": "Hallo {name},",
-      "text": "Je TournaONE-account ({email}) is op jouw verzoek verwijderd, samen met je persoonsgegevens.",
+      "text": "Je Teranga Padel-account ({email}) is op jouw verzoek verwijderd, samen met je persoonsgegevens.",
       "files": "Bestanden die niet meteen gewist konden worden, worden uiterlijk de komende nacht gewist.",
       "notYou": "Heb je deze verwijdering niet aangevraagd? Beantwoord deze e-mail.",
-      "open": "Naar TournaONE",
-      "signature": "Het TournaONE-team"
+      "open": "Naar Teranga Padel",
+      "signature": "Het Teranga Padel-team"
     },
     "sponsors": {
       "supportedBy": "Met de steun van {names}."
@@ -3114,7 +3114,7 @@
       "createAccount": "Mijn account aanmaken",
       "notYou": "Ben jij dit niet? Negeer deze e-mail of annuleer de aanvraag.",
       "cancel": "Aanvraag annuleren",
-      "signature": "Het TournaONE-team"
+      "signature": "Het Teranga Padel-team"
     },
     "registrationDecision": {
       "subjectAccepted": "Inschrijving geaccepteerd: {tournament} · {draw}",
@@ -3139,18 +3139,18 @@
       "howToPayLine": "Zo betaal je: {instructions}",
       "alreadyPaid": "Al betaald? Negeer dit bericht: de organisator werkt de betalingen bij zodra ze binnen zijn.",
       "openTournament": "Bekijk het toernooi",
-      "footer": "Verstuurd door de organisatie van het toernooi ‘{tournament}’ via TournaONE",
+      "footer": "Verstuurd door de organisatie van het toernooi ‘{tournament}’ via Teranga Padel",
       "unsubscribe": "Geen herinneringen meer ontvangen"
     },
     "inactiveAccount": {
-      "subject": "Je TournaONE-account wordt op {date} verwijderd",
+      "subject": "Je Teranga Padel-account wordt op {date} verwijderd",
       "hello": "Hallo {name},",
       "helloAnonymous": "Hallo,",
-      "intro": "Je bent sinds {since} niet meer ingelogd op je TournaONE-account ({email}). Accounts die 3 jaar inactief zijn, worden verwijderd: als je niet inlogt, wordt jouw account op {date} verwijderd, samen met je persoonsgegevens.",
+      "intro": "Je bent sinds {since} niet meer ingelogd op je Teranga Padel-account ({email}). Accounts die 3 jaar inactief zijn, worden verwijderd: als je niet inlogt, wordt jouw account op {date} verwijderd, samen met je persoonsgegevens.",
       "keep": "Om het te behouden, log je gewoon vóór die datum in op de website of in de app. Meer hoef je niet te doen.",
       "tournaments": "{count, plural, one {Het toernooi dat je organiseert, wordt overgedragen aan de eerste co-organisator met een account, of verwijderd als die er niet is.} other {De # toernooien die je organiseert, worden overgedragen aan hun eerste co-organisator met een account, of verwijderd als die er niet is.}}",
       "open": "Inloggen",
-      "signature": "Het TournaONE-team"
+      "signature": "Het Teranga Padel-team"
     },
     "paymentReceipt": {
       "subject": "Betalingsbewijs {number} · {tournament}",
@@ -3174,7 +3174,7 @@
       "tournamentLineNoPlace": "Toernooi {dates}.",
       "notInvoice": "Dit betalingsbewijs bevestigt een betaling die de organisator van het toernooi heeft geregistreerd; het is geen factuur. Klopt er iets niet? Neem contact op met de organisator van het toernooi.",
       "openTournament": "Bekijk het toernooi",
-      "footer": "Verstuurd door de organisatie van het toernooi ‘{tournament}’ via TournaONE"
+      "footer": "Verstuurd door de organisatie van het toernooi ‘{tournament}’ via Teranga Padel"
     }
   },
   "waitlist": {
@@ -3441,7 +3441,7 @@
       "start": "Beginnen",
       "starting": "Even geduld…",
       "keep": "De toegang blijft actief op dit apparaat tot het einde van het toernooi.",
-      "signIn": "Ik heb een TournaONE-account: inloggen",
+      "signIn": "Ik heb een Teranga Padel-account: inloggen",
       "asAccount": "Ingelogd als {name}: de rol wordt aan je account gekoppeld.",
       "already": "Je hoort al bij het team: {role}.",
       "open": "Toernooi openen",
@@ -3471,7 +3471,7 @@
       "open": "Openen",
       "ended": "Afgelopen",
       "none": "Geen toegang op dit apparaat. Open de link van de organisator.",
-      "accountHint": "Met een TournaONE-account kun je ook toernooien volgen, voorspellingen doen en je team inschrijven.",
+      "accountHint": "Met een Teranga Padel-account kun je ook toernooien volgen, voorspellingen doen en je team inschrijven.",
       "createAccount": "Account aanmaken",
       "signIn": "Inloggen",
       "leave": "Dit apparaat afmelden",
@@ -3559,9 +3559,9 @@
       "emailLabel": "Reserve-e-mail",
       "emailHint": "Als een melding niet mogelijk is (geen app, meldingen uit)",
       "devices": "{count, plural, =0 {Nog geen telefoon ontvangt meldingen.} one {# telefoon ontvangt meldingen.} other {# telefoons ontvangen meldingen.}}",
-      "web": "Meldingen komen binnen in de TournaONE-app op je telefoon. Kies hier wat je ontvangt.",
+      "web": "Meldingen komen binnen in de Teranga Padel-app op je telefoon. Kies hier wat je ontvangt.",
       "unavailable": "Meldingen zijn nog niet beschikbaar in deze versie van de app: je krijgt in plaats daarvan een e-mail.",
-      "denied": "Meldingen zijn geblokkeerd in de instellingen van je telefoon: sta ze toe voor TournaONE.",
+      "denied": "Meldingen zijn geblokkeerd in de instellingen van je telefoon: sta ze toe voor Teranga Padel.",
       "openSettings": "Instellingen openen",
       "simulator": "Meldingen hebben een echte telefoon nodig.",
       "saved": "Voorkeuren opgeslagen"
@@ -3597,7 +3597,7 @@
     "empty": "Nog geen foto's.",
     "emptyFilter": "Geen foto's in dit filter.",
     "signInTitle": "Voeg je foto's toe",
-    "signInText": "Log in of maak een TournaONE-account aan om foto's toe te voegen of te melden.",
+    "signInText": "Log in of maak een Teranga Padel-account aan om foto's toe te voegen of te melden.",
     "teamOnly": "Alleen het organisatieteam voegt foto's toe aan dit toernooi.",
     "left": "Je kunt nog {count, plural, one {# foto} other {# foto's}} toevoegen (25 per uur, 300 per toernooi).",
     "full": "Voorlopig kun je niets meer toevoegen: de galerij is vol of je hebt 25 foto's binnen een uur toegevoegd.",
@@ -3652,7 +3652,7 @@
     "who": "Wie foto's kan toevoegen",
     "whoTeam": "Organisatieteam",
     "whoAccounts": "Alle accounts",
-    "whoHint": "'Alle accounts': iedereen die is ingelogd met een TournaONE-account. Toegang zonder account voegt geen foto's toe, behalve het organisatieteam dat via een link is binnengekomen.",
+    "whoHint": "'Alle accounts': iedereen die is ingelogd met een Teranga Padel-account. Toegang zonder account voegt geen foto's toe, behalve het organisatieteam dat via een link is binnengekomen.",
     "moderation": "Foto's goedkeuren vóór publicatie",
     "moderationHint": "Foto's van deelnemers wachten op je goedkeuring",
     "retention": "Bewaartermijn na het einde van het toernooi",
@@ -3704,24 +3704,24 @@
       "filesDelay": "Bestanden (foto’s, logo’s, affiches, schermafbeeldingen) worden meteen gewist; een bestand dat niet gewist kon worden, wordt uiterlijk de volgende nacht gewist.",
       "tournamentsTitle": "Je toernooien",
       "tournamentsNone": "Je bent van geen enkel toernooi eigenaar.",
-      "tournamentsIntro": "Draag elk toernooi over aan een co-organisator met een TournaONE-account, of laat het verwijderen met al zijn bestanden (logo, affiche, foto’s).",
+      "tournamentsIntro": "Draag elk toernooi over aan een co-organisator met een Teranga Padel-account, of laat het verwijderen met al zijn bestanden (logo, affiche, foto’s).",
       "tournamentStats": "{teams, plural, =0 {geen teams} one {# team} other {# teams}} · {photos, plural, =0 {geen foto’s} one {# foto} other {# foto’s}}",
       "choiceLabel": "Wat moet er met „{name}” gebeuren?",
       "choiceDelete": "Verwijderen",
       "choiceTransfer": "Overdragen aan {name}",
       "willDelete": "Wordt verwijderd met zijn tabellen, teams, wedstrijden en bestanden (logo, affiche, foto’s).",
       "willTransfer": "{name} wordt eigenaar en organisator van het toernooi.",
-      "noCandidate": "Geen enkele co-organisator heeft een TournaONE-account: dit toernooi wordt verwijderd met zijn tabellen, teams, wedstrijden en bestanden (logo, affiche, foto’s).",
+      "noCandidate": "Geen enkele co-organisator heeft een Teranga Padel-account: dit toernooi wordt verwijderd met zijn tabellen, teams, wedstrijden en bestanden (logo, affiche, foto’s).",
       "confirmWord": "VERWIJDEREN",
       "confirmLabel": "Typ {word} om te bevestigen",
       "confirmMismatch": "Typ {word} om te bevestigen.",
       "submit": "Mijn account definitief verwijderen",
-      "anonymous": "Je bent binnengekomen via een teamlink, zonder TournaONE-account: er is geen account om te verwijderen. Gebruik „Verlaten” in het toernooi om deze toegang te sluiten.",
+      "anonymous": "Je bent binnengekomen via een teamlink, zonder Teranga Padel-account: er is geen account om te verwijderen. Gebruik „Verlaten” in het toernooi om deze toegang te sluiten.",
       "failed": "Je account is niet verwijderd: probeer het opnieuw."
     },
     "deleted": {
       "title": "Account verwijderd",
-      "text": "Je TournaONE-account en je persoonsgegevens zijn verwijderd. Bedankt voor het gebruiken van TournaONE."
+      "text": "Je Teranga Padel-account en je persoonsgegevens zijn verwijderd. Bedankt voor het gebruiken van Teranga Padel."
     }
   },
   "payments": {

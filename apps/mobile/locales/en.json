@@ -1,7 +1,7 @@
 {
   "ios": {
-    "NSCameraUsageDescription": "TournaONE uses the camera to take the photo for the visual you share. The photo stays on your phone.",
-    "NSPhotoLibraryUsageDescription": "TournaONE accesses your photos so you can choose the background of the visual you share. The photo stays on your phone.",
-    "NSPhotoLibraryAddUsageDescription": "TournaONE saves the visuals you create to your photos."
+    "NSCameraUsageDescription": "Teranga Padel uses the camera to take the photo for the visual you share. The photo stays on your phone.",
+    "NSPhotoLibraryUsageDescription": "Teranga Padel accesses your photos so you can choose the background of the visual you share. The photo stays on your phone.",
+    "NSPhotoLibraryAddUsageDescription": "Teranga Padel saves the visuals you create to your photos."
   }
 }

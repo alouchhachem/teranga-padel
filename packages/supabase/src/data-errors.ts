@@ -194,7 +194,7 @@ const SQL_MESSAGES: { pattern: RegExp; key: string; params?: (match: RegExpExecA
   { pattern: /^Seul l'organisateur gère l'équipe d'organisation\.$/, key: "teamOrganizerOnly" },
   { pattern: /^Le code à 4 chiffres est réservé au lien co-organisateur\.$/, key: "pinCoOrganizerOnly" },
   { pattern: /^Ouvrez une session pour rejoindre l'équipe\.$/, key: "joinNeedsSession" },
-  { pattern: /^Créez un compte TournaONE pour utiliser cette fonction\.$/, key: "accountRequired" },
+  { pattern: /^Créez un compte Teranga Padel pour utiliser cette fonction\.$/, key: "accountRequired" },
   { pattern: /^Valeur invalide\.$/, key: "invalidValue" },
   // Logo et affiche
   { pattern: /^Image d'un autre tournoi\.$/, key: "mediaOtherTournament" },

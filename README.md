@@ -127,7 +127,7 @@ Pour voir l'espace connecté sans backend Supabase, une session factice (Alex Ma
 # mobile : jamais actif dans un build de production (__DEV__)
 cd apps/mobile && EXPO_PUBLIC_DEMO_SESSION=1 npx expo start --clear
 # web : seulement avec `next dev` (NODE_ENV=development)
-cd apps/web && TOURNAONE_DEMO_SESSION=1 npx next dev
+cd apps/web && TERANGA_PADEL_DEMO_SESSION=1 npx next dev
 ```
 
 Sur mobile, « Se déconnecter » quitte la session démo jusqu'au prochain rechargement.

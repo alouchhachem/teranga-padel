@@ -40,9 +40,9 @@ describe("appel des équipes", () => {
 
   it("en-tête : appel, rappel n° 2, rappel automatique, auteur", () => {
     const at = "2026-11-19T12:42:00Z"; // 13:42 à Paris
-    expect(callHeadline(i18nFr, { kind: "call", number: 1, createdAt: at, createdByName: null })).toBe("Appel envoyé à 13:42");
-    expect(callHeadline(i18nFr, { kind: "call", number: 2, createdAt: at, createdByName: "Marc" })).toBe("Rappel envoyé à 13:42 (appel n° 2) · par Marc");
-    expect(callHeadline(testI18n("en"), { kind: "reminder", number: 1, createdAt: at, createdByName: null })).toBe("Automatic reminder sent at 13:42");
+    expect(callHeadline(i18nFr, { kind: "call", number: 1, createdAt: at, createdByName: null })).toBe("Appel envoyé à 12:42");
+    expect(callHeadline(i18nFr, { kind: "call", number: 2, createdAt: at, createdByName: "Marc" })).toBe("Rappel envoyé à 12:42 (appel n° 2) · par Marc");
+    expect(callHeadline(testI18n("en"), { kind: "reminder", number: 1, createdAt: at, createdByName: null })).toBe("Automatic reminder sent at 12:42");
   });
 
   it("bouton : « Appeler » puis « Rappeler » (un rappel automatique ne compte pas)", () => {
@@ -133,7 +133,7 @@ describe("e-mail de secours", () => {
     });
     expect(mail.subject).toBe("📣 C'est à vous ! Court 4 · Open du Lac");
     expect(mail.text).toContain("Voir le match : https://tournaone.com/t/open/direct?match=1");
-    expect(mail.text).toContain("l'app TournaONE n'est pas sur votre téléphone");
+    expect(mail.text).toContain("l'app Teranga Padel n'est pas sur votre téléphone");
     expect(mail.html).toContain("Mon espace → Notifications");
     for (const l of ALL_LOCALES) {
       const i18n = testI18n(l);

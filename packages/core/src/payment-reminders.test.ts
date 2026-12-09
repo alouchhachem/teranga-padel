@@ -179,8 +179,8 @@ describe("équipes à relancer", () => {
     expect(lastReminderLabel(fr, info(), now).text).toBe("Jamais relancée");
     expect(lastReminderLabel(fr, info({ history: [{ id: "r", at: "2026-11-22T11:00:00Z", kind: "manual", channel: "email", by: null, remaining: 1, deliveries: [] }] }), now).text).toBe("Relancée il y a 3 j");
     expect(lastReminderLabel(fr, info({ reach: "none" }), now)).toEqual({ text: "Pas d'e-mail", tone: "danger" });
-    expect(nextReminderLabel(fr, "2026-11-26T09:42:00Z", now)).toBe("Prochaine relance possible demain à 10:42.");
-    expect(nextReminderLabel(testI18n("en"), "2026-11-25T17:00:00Z", now)).toBe("Next reminder possible today at 18:00.");
+    expect(nextReminderLabel(fr, "2026-11-26T09:42:00Z", now)).toBe("Prochaine relance possible demain à 09:42.");
+    expect(nextReminderLabel(testI18n("en"), "2026-11-25T17:00:00Z", now)).toBe("Next reminder possible today at 17:00.");
   });
 
   it("résumé d'un envoi", () => {

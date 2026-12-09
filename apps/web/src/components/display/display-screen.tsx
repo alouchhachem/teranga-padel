@@ -60,7 +60,7 @@ import { QrCode } from "./qr-code";
  *   l'écran (`min(0.8333vw, 1.4815vh)`) : tout est en rem, donc identique en 1280×720 et 3840×2160.
  * - Données : rechargées toutes les 20 s (get_display_board) ; en cas d'échec, l'écran garde les dernières
  *   données et l'indique discrètement. Aucun rechargement de page.
- * - Rotation et horloge suivent l'heure (du tournoi, Europe/Paris) : toutes les télés montrent le même écran.
+ * - Rotation et horloge suivent l'heure (du tournoi, Africa/Dakar) : toutes les télés montrent le même écran.
  */
 
 /** Largeur d'une carte de terrain + marge (rem) : sert à la durée d'un tour de bande. */

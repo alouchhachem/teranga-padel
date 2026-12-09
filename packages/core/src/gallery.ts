@@ -190,7 +190,7 @@ export function zipFileName(slug: string, options: { day?: string | null; part?:
 }
 
 /** Nom d'une photo dans le ZIP (ordre chronologique, unique) : `2026-11-21_14-05_ab12cd34.jpg`. */
-export function photoFileName(photo: Pick<GalleryPhoto, "id" | "createdAt">, timeZone = "Europe/Paris"): string {
+export function photoFileName(photo: Pick<GalleryPhoto, "id" | "createdAt">, timeZone = "Africa/Dakar"): string {
   const date = new Date(photo.createdAt);
   const parts = Object.fromEntries(
     new Intl.DateTimeFormat("en-GB", { timeZone, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" })

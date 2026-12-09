@@ -9,7 +9,7 @@
 --   psql -v ON_ERROR_STOP=1 -f supabase/tests/stub_supabase.sql -f supabase/migrations/… -f supabase/tests/appels.sql
 -- Chaque échec lève une erreur ; « APPELS : tous les tests passent » à la fin.
 \set ON_ERROR_STOP 1
-set timezone to 'Europe/Paris';
+set timezone to 'Africa/Dakar';
 
 -- pg_net simulé : les requêtes sont enregistrées, les réponses écrites à la main par le test.
 create schema net;
@@ -167,7 +167,7 @@ select tests.expect_equal((select url from net.requests where id = 1), 'https://
 select tests.expect_equal((select body -> 0 ->> 'to' from net.requests where id = 1), 'ExponentPushToken[issa-telephone-1]', 'jeton de l''appareil');
 select tests.expect_equal((select body -> 0 ->> 'title' from net.requests where id = 1), '📣 You''re up! Court 4', 'titre en anglais avec le terrain');
 select tests.expect_equal((select body -> 0 ->> 'body' from net.requests where id = 1),
-  'Issa / Zein – Sagne / Diene · P500 Hommes. Your match starts at ' || to_char((select starts_at from public.matches where id = tests.m('tests.d', 1)) at time zone 'Europe/Paris', 'HH24:MI') || ', please head to the court.',
+  'Issa / Zein – Sagne / Diene · P500 Hommes. Your match starts at ' || to_char((select starts_at from public.matches where id = tests.m('tests.d', 1)) at time zone 'Africa/Dakar', 'HH24:MI') || ', please head to the court.',
   'texte : équipes, tableau, heure de Paris');
 select tests.expect_equal((select (body -> 0 -> 'data' ->> 'type') || '/' || (body -> 0 -> 'data' ->> 'matchId') from net.requests where id = 1),
   'call/' || tests.m('tests.d', 1), 'données : ouvrir le match');

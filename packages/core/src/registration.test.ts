@@ -27,10 +27,10 @@ describe("inscriptions par lien", () => {
     expect(registrationState({ ...draw, registrationLink: false }, true, now)).toBe("disabled");
   });
 
-  it("date de clôture saisie à l'heure de Paris", () => {
-    expect(closingDateFromInput("2026-11-20T18:00")).toBe("2026-11-20T17:00:00.000Z");
-    expect(closingDateFromInput("2026-07-01T18:00")).toBe("2026-07-01T16:00:00.000Z");
-    expect(closingDateToInput("2026-11-20T17:00:00.000Z")).toBe("2026-11-20T18:00");
+  it("date de clôture saisie à l'heure de Dakar (UTC+0)", () => {
+    expect(closingDateFromInput("2026-11-20T18:00")).toBe("2026-11-20T18:00:00.000Z");
+    expect(closingDateFromInput("2026-07-01T18:00")).toBe("2026-07-01T18:00:00.000Z");
+    expect(closingDateToInput("2026-11-20T18:00:00.000Z")).toBe("2026-11-20T18:00");
     expect(closingDateFromInput("")).toBeNull();
   });
 

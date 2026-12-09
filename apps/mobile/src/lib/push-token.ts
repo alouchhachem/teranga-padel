@@ -71,7 +71,7 @@ export async function enablePush(ask = true): Promise<PushStatus> {
   try {
     if (Platform.OS === 'android') {
       await Notifications.setNotificationChannelAsync(CALLS_CHANNEL, {
-        name: 'TournaONE',
+        name: 'Teranga Padel',
         importance: AndroidImportance.HIGH,
         sound: 'default',
         vibrationPattern: [0, 250, 250, 250],

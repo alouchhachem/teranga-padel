@@ -52,12 +52,13 @@ const baseCtx = (matches: PlanningMatch[]): PlanningContext => ({
   matches,
 });
 
-describe("heures du tournoi (Europe/Paris)", () => {
+describe("heures du tournoi (Africa/Dakar)", () => {
   it("convertit l'heure locale en ISO et retour, heure d'hiver et d'été", () => {
-    expect(isoFromLocal("2026-11-14", 17 * 60 + 15)).toBe("2026-11-14T16:15:00.000Z");
-    expect(isoFromLocal("2026-07-04", 9 * 60)).toBe("2026-07-04T07:00:00.000Z");
-    expect(localFromIso("2026-11-14T16:15:00.000Z")).toEqual({ day: "2026-11-14", minutes: 1035 });
-    expect(localFromIso("2026-11-14T23:30:00Z")).toEqual({ day: "2026-11-15", minutes: 30 });
+    // Dakar : UTC+0 toute l'année, pas d'heure d'été
+    expect(isoFromLocal("2026-11-14", 17 * 60 + 15)).toBe("2026-11-14T17:15:00.000Z");
+    expect(isoFromLocal("2026-07-04", 9 * 60)).toBe("2026-07-04T09:00:00.000Z");
+    expect(localFromIso("2026-11-14T17:15:00.000Z")).toEqual({ day: "2026-11-14", minutes: 1035 });
+    expect(localFromIso("2026-11-14T23:30:00Z")).toEqual({ day: "2026-11-14", minutes: 23 * 60 + 30 });
     expect(minutesToTime(1035)).toBe("17:15");
   });
 

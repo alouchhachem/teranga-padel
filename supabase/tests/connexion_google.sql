@@ -9,7 +9,7 @@
 --   psql -v ON_ERROR_STOP=1 -f supabase/tests/stub_supabase.sql -f supabase/migrations/… -f supabase/tests/connexion_google.sql
 -- Chaque échec lève une erreur ; « GOOGLE : tous les tests passent » à la fin.
 \set ON_ERROR_STOP 1
-set timezone to 'Europe/Paris';
+set timezone to 'Africa/Dakar';
 
 -- Colonne de Supabase absente du stub : fournisseur du compte.
 alter table auth.users add column if not exists raw_app_meta_data jsonb;

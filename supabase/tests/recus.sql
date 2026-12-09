@@ -10,7 +10,7 @@
 --   psql -v ON_ERROR_STOP=1 -f supabase/tests/stub_supabase.sql -f supabase/migrations/… -f supabase/tests/recus.sql
 -- Chaque échec lève une erreur ; « REÇUS : tous les tests passent » à la fin.
 \set ON_ERROR_STOP 1
-set timezone to 'Europe/Paris';
+set timezone to 'Africa/Dakar';
 
 -- pg_net simulé : les requêtes sont enregistrées, les réponses écrites à la main par le test.
 create schema net;

@@ -1,7 +1,7 @@
 -- =============================================================================
 -- « Suggestions et problèmes » : demandes des personnes connectées et boîte de réception de l'administrateur.
 --
---   app_admins        : comptes administrateurs de TournaONE (jamais modifiable par un utilisateur : pas de
+--   app_admins        : comptes administrateurs de Teranga Padel (jamais modifiable par un utilisateur : pas de
 --                       règle d'écriture ; seulement par SQL / la base).
 --   app_admin_emails  : adresses à rendre administrateur à la création du compte (lue par un déclencheur).
 --   feedback          : demandes (type, message, capture facultative, réponse par e-mail, contexte technique,
@@ -26,7 +26,7 @@ create table public.app_admins (
   user_id uuid primary key references auth.users (id) on delete cascade,
   created_at timestamptz not null default now()
 );
-comment on table public.app_admins is 'Administrateurs de TournaONE (boîte de réception des suggestions). Modifiable seulement en SQL.';
+comment on table public.app_admins is 'Administrateurs de Teranga Padel (boîte de réception des suggestions). Modifiable seulement en SQL.';
 alter table public.app_admins enable row level security;
 create policy "Chacun sait s'il est administrateur"
   on public.app_admins for select to authenticated using (user_id = (select auth.uid()));

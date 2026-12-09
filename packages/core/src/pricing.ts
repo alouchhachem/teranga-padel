@@ -1,5 +1,5 @@
 /**
- * Offres TournaONE, affichées sur la page « Tarifs » du site.
+ * Offres Teranga Padel, affichées sur la page « Tarifs » du site.
  * Prix en euros TTC ; `null` = sur devis. Les textes (nom, étiquette, description, fonctionnalités,
  * bouton) sont dans les messages : `core.plans.<id>.…` (voir `planText`).
  */

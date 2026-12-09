@@ -52,7 +52,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/t/[slug]
     robots: visibility === "private" || preview ? { index: false, follow: false } : undefined,
     openGraph: {
       type: "website",
-      siteName: "TournaONE",
+      siteName: "Teranga Padel",
       title: `${title} · ${city}`,
       description: summary,
       url: siteUrl(SITE_URL, publicTournamentPath(slug)),

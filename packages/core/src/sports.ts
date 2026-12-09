@@ -278,7 +278,8 @@ export const SPORTS = {
 } as const satisfies Record<string, SportSheet>;
 
 export type SportId = keyof typeof SPORTS;
-export const SPORT_IDS = Object.keys(SPORTS) as SportId[];
+/** Sports proposés dans l'application : Teranga Padel ne gère que le padel (les autres fiches restent pour le typage). */
+export const SPORT_IDS: SportId[] = ["padel"];
 
 export function isSportId(value: unknown): value is SportId {
   return typeof value === "string" && Object.prototype.hasOwnProperty.call(SPORTS, value);
