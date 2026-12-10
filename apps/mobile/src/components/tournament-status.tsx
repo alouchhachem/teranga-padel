@@ -19,7 +19,7 @@ export function StatusPill({ status, small = false }: { status: RegistrationStat
   const color = useStatusColor(status);
   return (
     <View style={[styles.pill, small && styles.pillSmall, { borderColor: color }]}>
-      <View style={[styles.dot, { backgroundColor: color }]} />
+      {!small && <View style={[styles.dot, { backgroundColor: color }]} />}
       <Text style={[styles.pillText, small && styles.pillTextSmall, { color }]} numberOfLines={1}>
         {t(status)}
       </Text>
@@ -28,13 +28,15 @@ export function StatusPill({ status, small = false }: { status: RegistrationStat
 }
 
 /** Badge des tournois comptant pour le classement ASPS. */
-export function OfficialBadge() {
+export function OfficialBadge({ small = false }: { small?: boolean }) {
   const styles = useStyles();
   const { colors } = useTheme();
   const t = useTranslations('mobile.tournamentStatus');
   return (
-    <View style={[styles.official, { backgroundColor: colors.accent }]}>
-      <Text style={[styles.officialText, { color: colors.onAccent }]}>{t('official')}</Text>
+    <View style={[styles.official, small && styles.officialSmall, { backgroundColor: colors.accent }]}>
+      <Text style={[styles.officialText, small && styles.officialTextSmall, { color: colors.onAccent }]} numberOfLines={1}>
+        {t('official')}
+      </Text>
     </View>
   );
 }
@@ -74,11 +76,13 @@ export function PlacesChips({ draws, small = false }: { draws: DrawPlaces[]; sma
 
 const useStyles = createThemedStyles(() => ({
   pill: { flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-start', gap: 6, paddingHorizontal: 10, paddingVertical: 4, borderRadius: 999, borderWidth: 1 },
-  pillSmall: { paddingHorizontal: 8, paddingVertical: 2 },
+  pillSmall: { paddingHorizontal: 6, paddingVertical: 2 },
   dot: { width: 7, height: 7, borderRadius: 4 },
   pillText: { fontFamily: fontFamily.bodySemiBold, fontSize: 12, letterSpacing: 0.8, textTransform: 'uppercase' },
-  pillTextSmall: { fontSize: 10.5, letterSpacing: 0.6 },
+  pillTextSmall: { fontSize: 10, letterSpacing: 0.2 },
   official: { alignSelf: 'flex-start', paddingHorizontal: 8, paddingVertical: 3, borderRadius: 6 },
+  officialSmall: { paddingHorizontal: 5, paddingVertical: 2, borderRadius: 5 },
+  officialTextSmall: { fontSize: 10, letterSpacing: 0 },
   officialText: { fontFamily: fontFamily.display, fontSize: 11, letterSpacing: 0.6, fontStyle: 'italic' },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 6 },
   chip: { paddingHorizontal: 8, paddingVertical: 3, borderRadius: 8, borderWidth: 1 },

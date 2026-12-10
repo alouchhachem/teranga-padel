@@ -91,6 +91,7 @@ function FeaturedCard({ tournament, width }: { tournament: FeaturedTournament; w
       <View style={styles.body}>
         <View style={styles.statusRow}>
           <StatusPill status={tournament.registrationStatus} small />
+          {tournament.categories.length > 0 && <OfficialBadge small />}
           {tournament.liveCount > 0 && (
             <>
               <View style={[styles.statusDot, { backgroundColor: CORAL }]} />
@@ -104,7 +105,6 @@ function FeaturedCard({ tournament, width }: { tournament: FeaturedTournament; w
         <Text style={styles.meta} numberOfLines={1}>
           {formatDateArrow(i18n.locale, tournament.startsOn, tournament.endsOn)} · {tournament.venue}
         </Text>
-        {tournament.categories.length > 0 && <OfficialBadge />}
         <PlacesChips draws={tournament.draws} small />
       </View>
     </Pressable>
@@ -116,16 +116,16 @@ const useStyles = createThemedStyles((colors) => ({
   title: { fontFamily: fontFamily.display, fontSize: 18, lineHeight: 22, color: colors.text, fontStyle: 'italic', textTransform: 'uppercase' },
   card: {
     flexDirection: 'row',
-    gap: 12,
+    gap: 10,
     padding: 10,
     borderRadius: 20,
     borderLeftWidth: 4,
     backgroundColor: colors.card,
   },
-  poster: { width: 84, height: 105, borderRadius: 12, backgroundColor: colors.background },
+  poster: { width: 72, height: 90, borderRadius: 12, backgroundColor: colors.background },
   noPoster: { alignItems: 'center', justifyContent: 'center' },
   body: { flex: 1, gap: 3, justifyContent: 'center' },
-  statusRow: { flexDirection: 'row', alignItems: 'center', gap: 6 },
+  statusRow: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 4 },
   statusDot: { width: 7, height: 7, borderRadius: 4 },
   status: { flexShrink: 1, fontFamily: fontFamily.bodySemiBold, fontSize: 11, letterSpacing: 1, textTransform: 'uppercase' },
   name: { fontFamily: fontFamily.display, fontSize: 17, lineHeight: 20, color: colors.text, fontStyle: 'italic', textTransform: 'uppercase' },
