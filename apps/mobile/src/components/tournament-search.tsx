@@ -8,6 +8,7 @@ import { useTranslations } from 'use-intl';
 import { useScreenTopPadding } from '@/components/auth-screen';
 import { webNoOutline } from '@/components/form';
 import { SearchIcon } from '@/components/icons';
+import { StatusPill } from '@/components/tournament-status';
 import { useCoreI18n } from '@/lib/i18n';
 import { supabase } from '@/lib/supabase';
 import { usePublicTournamentSearch, type PublicTournament } from '@/lib/tournaments';
@@ -117,7 +118,10 @@ export function TournamentSearch({
                 <Text style={styles.resultDetails}>
                   {sportLabel(i18n, tournament.sport)} · {tournament.city} · {formatDateArrow(i18n.locale, tournament.startsOn, tournament.endsOn)}
                 </Text>
-                {tournament.liveCount > 0 && <Text style={styles.live}>● {i18n.t('discover.live', { count: tournament.liveCount })}</Text>}
+                <View style={styles.resultStatus}>
+                  <StatusPill status={tournament.registrationStatus} small />
+                  {tournament.liveCount > 0 && <Text style={styles.live}>● {i18n.t('discover.live', { count: tournament.liveCount })}</Text>}
+                </View>
               </Pressable>
               {canFollow && (
               <Pressable
@@ -175,6 +179,7 @@ function Chip({
 
 const useStyles = createThemedStyles((colors) => ({
   root: { flex: 1, backgroundColor: colors.background },
+  resultStatus: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 8, marginTop: 4 },
   content: {
     flexGrow: 1,
     width: '100%',

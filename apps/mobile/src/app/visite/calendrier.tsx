@@ -3,6 +3,7 @@ import { useRouter } from 'expo-router';
 import { Pressable, Text, View } from 'react-native';
 import { useTranslations } from 'use-intl';
 
+import { StatusPill } from '@/components/tournament-status';
 import { LoadState, Muted, Screen } from '@/components/tournament/ui';
 import { useCoreI18n } from '@/lib/i18n';
 import { usePublicTournamentSearch, type PublicTournament } from '@/lib/tournaments';
@@ -51,6 +52,7 @@ export default function VisitorCalendarTab() {
                 <Text style={styles.details}>
                   {sportLabel(i18n, r.sport)} · {r.city} · {formatDateArrow(i18n.locale, r.startsOn, r.endsOn)}
                 </Text>
+                <StatusPill status={r.registrationStatus} small />
                 {r.liveCount > 0 && <Text style={styles.live}>● {i18n.t('discover.live', { count: r.liveCount })}</Text>}
               </Pressable>
             ))}

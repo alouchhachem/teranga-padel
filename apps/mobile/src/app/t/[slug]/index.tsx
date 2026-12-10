@@ -15,7 +15,7 @@ import {
   withAlpha,
   type PublicTab,
 } from '@tournois/core';
-import { followTournament, getDataErrorMessage, type GalleryData, type PredictionsData, type PublicTournamentData } from '@tournois/supabase';
+import { followTournament, getDataErrorMessage, getPublicTournamentStatus, type GalleryData, type PredictionsData, type PublicTournamentData } from '@tournois/supabase';
 import * as Clipboard from 'expo-clipboard';
 import { useLocalSearchParams, useRouter, type Href } from 'expo-router';
 import { useCallback, useMemo, useState } from 'react';
@@ -32,6 +32,7 @@ import { DrawsSection, InfosSection, ProgrammeSection, TeamsSection, shortDay, t
 import { LoadState } from '@/components/tournament/ui';
 import { PresentedBy } from '@/components/sponsors/public-partners';
 import { TournamentLogo } from '@/components/tournament-logo';
+import { OfficialBadge, PlacesChips, StatusPill } from '@/components/tournament-status';
 import { TrophyIcon } from '@/components/trophy-icon';
 import { LiveScoresContext } from '@/components/live/live-context';
 import { useAuth } from '@/lib/auth';
@@ -40,6 +41,7 @@ import { useCoreI18n, useErrorText } from '@/lib/i18n';
 import { publicTournamentUrl, setPendingPath, shareTeamCalendar, usePublicTournament } from '@/lib/public';
 import { supabase } from '@/lib/supabase';
 import { useRouteParam } from '@/lib/tournament-data';
+import { useData } from '@/lib/use-data';
 import { ThemeOverride, createThemedStyles, fontFamily, useTheme } from '@/theme';
 
 /**
@@ -142,6 +144,8 @@ function Page({ data: loaded, slug, today, refresh, offline }: { data: PublicTou
   const [askSignIn, setAskSignIn] = useState(false);
   const [shareOpen, setShareOpen] = useState(false);
   const tm = useTranslations('tournamentMedia');
+  const ts = useTranslations('mobile.tournamentStatus');
+  const status = useData(`tournament-status-${data.publicSlug}`, () => getPublicTournamentStatus(supabase, data.publicSlug));
   const tabs = publicTabs(page, { predictions: data.predictions.enabled && data.predictions.draws.length > 0, photos: data.gallery.enabled });
   // `?onglet=pronostics` / `?onglet=photos` : retour sur l'onglet après la connexion.
   const wanted: PublicTab | null = onglet === 'pronostics' ? 'predictions' : onglet === 'photos' ? 'photos' : null;
@@ -218,8 +222,16 @@ function Page({ data: loaded, slug, today, refresh, offline }: { data: PublicTou
                 <Text style={styles.liveBadgeText}>{t('liveBadge', { count: live.length })}</Text>
               </View>
             )}
+            {status.data && <StatusPill status={status.data.status} />}
+            {status.data?.official && <OfficialBadge />}
             {dayIndex && <Text style={styles.dayIndex}>{i18n.t('core.dates.dayOf', dayIndex)}</Text>}
           </View>
+          {!!status.data?.draws.length && (
+            <View style={styles.places}>
+              <Text style={styles.placesTitle}>{ts('placesTitle')}</Text>
+              <PlacesChips draws={status.data.draws} />
+            </View>
+          )}
           <Pressable
             accessibilityRole="button"
             accessibilityState={{ selected: following, busy: followBusy }}
@@ -422,6 +434,8 @@ const useStyles = createThemedStyles((c) => ({
   logo: { flex: 1, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 5 },
   logoText: { fontFamily: fontFamily.display, fontSize: 16, color: c.text },
   accent: { color: c.accent },
+  places: { gap: 6 },
+  placesTitle: { fontFamily: fontFamily.bodySemiBold, fontSize: 12, color: c.textMuted, textTransform: 'uppercase', letterSpacing: 0.6 },
   poster: { width: '100%', maxWidth: 520, alignSelf: 'center', borderRadius: 20, overflow: 'hidden', backgroundColor: c.card },
   posterImage: { width: '100%', height: '100%' },
   header: { paddingHorizontal: 20, paddingBottom: 20, backgroundColor: c.backgroundDeep, gap: 12 },

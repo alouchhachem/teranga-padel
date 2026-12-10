@@ -192,6 +192,7 @@ export type PublicTournamentSummary = {
   publicSlug: string;
   following: boolean;
   liveCount: number;
+  registrationStatus: RegistrationStatus;
 };
 
 /** Tournois publiés et publics : en cours et à venir d'abord, puis les tournois passés. */
@@ -200,7 +201,7 @@ export async function searchPublicTournaments(
   options: { query?: string; sport?: SportId | null; limit?: number } = {},
 ): Promise<PublicTournamentSummary[]> {
   const rows = await rpc<
-    { id: string; name: string; sport: SportId; city: string; venue: string; organizer_name: string | null; starts_on: string; ends_on: string; public_slug: string; following: boolean; live_count: number }[]
+    { id: string; name: string; sport: SportId; city: string; venue: string; organizer_name: string | null; starts_on: string; ends_on: string; public_slug: string; following: boolean; live_count: number; registration_status: string }[]
   >(
     supabase.rpc("search_public_tournaments", {
       p_query: options.query?.trim() || undefined,
@@ -220,7 +221,48 @@ export async function searchPublicTournaments(
     publicSlug: r.public_slug,
     following: r.following,
     liveCount: r.live_count,
+    registrationStatus: registrationStatusOf(r.registration_status),
   }));
+}
+
+/** Statut d'un tournoi pour les joueurs : inscription ouverte, inscription fermée, clôturé (date de fin passée). */
+export type RegistrationStatus = "open" | "closed" | "closed_final";
+
+/** Places d'un tableau : capacité, paires confirmées et catégorie ASPS éventuelle. */
+export type DrawPlaces = {
+  id: string;
+  name: string;
+  category: string | null;
+  gender: "M" | "F" | null;
+  capacity: number;
+  confirmed: number;
+  open: boolean;
+};
+
+function registrationStatusOf(value: unknown): RegistrationStatus {
+  return value === "open" || value === "closed_final" ? value : "closed";
+}
+
+function drawPlacesOf(value: unknown): DrawPlaces[] {
+  return (Array.isArray(value) ? (value as Record<string, unknown>[]) : []).map((d) => ({
+    id: String(d.id),
+    name: String(d.name ?? ""),
+    category: typeof d.category === "string" ? d.category : null,
+    gender: d.gender === "F" ? "F" : d.gender === "M" ? "M" : null,
+    capacity: Number(d.capacity ?? 0),
+    confirmed: Number(d.confirmed ?? 0),
+    open: d.open === true,
+  }));
+}
+
+/** Statut, tournoi officiel ASPS et places par tableau d'un tournoi publié (page publique). */
+export async function getPublicTournamentStatus(
+  supabase: TypedSupabaseClient,
+  slug: string,
+): Promise<{ status: RegistrationStatus; official: boolean; draws: DrawPlaces[] } | null> {
+  const raw = await rpc<Record<string, unknown> | null>(supabase.rpc("public_tournament_status", { p_slug: slug }));
+  if (!raw) return null;
+  return { status: registrationStatusOf(raw.status), official: raw.official === true, draws: drawPlacesOf(raw.draws) };
 }
 
 /** Tournoi « À l'affiche » (onglet Tournois) : affiche, paires engagées et catégories ASPS. */
@@ -239,6 +281,8 @@ export type FeaturedTournament = {
   media: TournamentMedia;
   /** Catégories ASPS : « P500 M », « P100 F »… */
   categories: { category: string; gender: "M" | "F" }[];
+  registrationStatus: RegistrationStatus;
+  draws: DrawPlaces[];
 };
 
 /** Tournois publics en cours puis à venir, pour le carrousel « À l'affiche ». */
@@ -247,6 +291,7 @@ export async function getFeaturedTournaments(supabase: TypedSupabaseClient, limi
     {
       id: string; name: string; city: string; venue: string; organizer_name: string | null; starts_on: string; ends_on: string;
       public_slug: string; following: boolean; live_count: number; team_count: number; media: Json; categories: string[];
+      registration_status: string; draws: Json;
     }[]
   >(supabase.rpc("featured_tournaments", { p_limit: limit }));
   return (rows ?? []).map((r) => ({
@@ -266,6 +311,8 @@ export async function getFeaturedTournaments(supabase: TypedSupabaseClient, limi
       const [category = "", gender] = c.split(" ");
       return { category, gender: gender === "F" ? "F" : "M" };
     }),
+    registrationStatus: registrationStatusOf(r.registration_status),
+    draws: drawPlacesOf(r.draws),
   }));
 }
 

@@ -1408,11 +1408,19 @@
       "live": "Live",
       "ongoing": "Ongoing",
       "upcoming": "{count, plural, =0 {Today} one {In # day} other {In # days}}",
-      "asps": "ASPS approved",
+      "asps": "OFFICIAL ASPS",
       "men": "{category} Men",
       "women": "{category} Women",
       "pairs": "{count, plural, one {# pair} other {# pairs}}",
       "open": "View tournament"
+    },
+    "tournamentStatus": {
+      "open": "Registration open",
+      "closed": "Registration closed",
+      "closed_final": "Closed",
+      "official": "OFFICIAL ASPS",
+      "places": "{count, plural, =0 {Full} one {# spot} other {# spots}}",
+      "placesTitle": "Spots available"
     }
   },
   "core": {

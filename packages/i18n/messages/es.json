@@ -1408,11 +1408,19 @@
       "live": "En directo",
       "ongoing": "En curso",
       "upcoming": "{count, plural, =0 {Hoy} one {En # día} other {En # días}}",
-      "asps": "Homologado ASPS",
+      "asps": "OFICIAL ASPS",
       "men": "{category} M",
       "women": "{category} F",
       "pairs": "{count, plural, one {# pareja} other {# parejas}}",
       "open": "Ver el torneo"
+    },
+    "tournamentStatus": {
+      "open": "Inscripción abierta",
+      "closed": "Inscripción cerrada",
+      "closed_final": "Finalizado",
+      "official": "OFICIAL ASPS",
+      "places": "{count, plural, =0 {Completo} one {# plaza} other {# plazas}}",
+      "placesTitle": "Plazas disponibles"
     }
   },
   "core": {

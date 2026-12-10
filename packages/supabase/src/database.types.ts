@@ -2612,6 +2612,7 @@ export type Database = {
         Returns: {
           categories: string[]
           city: string
+          draws: Json
           ends_on: string
           following: boolean
           id: string
@@ -2620,6 +2621,7 @@ export type Database = {
           name: string
           organizer_name: string
           public_slug: string
+          registration_status: string
           starts_on: string
           team_count: number
           venue: string
@@ -2893,6 +2895,7 @@ export type Database = {
         Returns: number
       }
       promote_waitlist: { Args: { p_draw_id: string }; Returns: number }
+      public_tournament_status: { Args: { p_slug: string }; Returns: Json }
       publish_computed_ranking: {
         Args: {
           p_as_of: string
@@ -3076,6 +3079,7 @@ export type Database = {
           name: string
           organizer_name: string
           public_slug: string
+          registration_status: string
           sport: Database["public"]["Enums"]["sport"]
           starts_on: string
           venue: string
@@ -3245,6 +3249,14 @@ export type Database = {
         Returns: boolean
       }
       team_mail_summary: { Args: { p_team_id: string }; Returns: Json }
+      tournament_draw_places: {
+        Args: { p_tournament_id: string }
+        Returns: Json
+      }
+      tournament_registration_status: {
+        Args: { p_tournament_id: string }
+        Returns: string
+      }
       unregister_push_token: { Args: { p_token: string }; Returns: undefined }
       update_payment: {
         Args: {
