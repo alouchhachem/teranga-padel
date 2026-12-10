@@ -4,7 +4,7 @@ import { useTranslations } from 'use-intl';
 import { TabBar } from '@/components/tab-bar';
 import { useTheme } from '@/theme';
 
-/** Espace connecté : barre d'onglets du bas (Tournois, Calendrier, Classement au centre, Profil) ; Alertes reste accessible depuis Tournois. */
+/** Espace connecté : barre du bas (Tournois, Classement au centre, Calendrier) ; Profil et Alertes s'ouvrent depuis l'en-tête de Tournois. */
 export default function AppTabsLayout() {
   const { colors } = useTheme();
   const t = useTranslations('mobile.tabs');

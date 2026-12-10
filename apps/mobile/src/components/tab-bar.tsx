@@ -4,23 +4,23 @@ import type { ComponentType } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import { useTranslations } from 'use-intl';
 
-import { CalendarIcon, CupIcon, LogInIcon, PodiumIcon, UserIcon } from '@/components/icons';
+import { CalendarIcon, CupIcon, LogInIcon, PodiumIcon } from '@/components/icons';
 import { createThemedStyles, fontFamily, useTheme } from '@/theme';
 
 type TabIcon = ComponentType<{ size?: number; color: string }>;
 
-type Tab = { name: string; label: 'tournaments' | 'calendar' | 'ranking' | 'profile' | 'signIn'; icon: TabIcon; href?: '/connexion' };
+type Tab = { name: string; label: 'tournaments' | 'calendar' | 'ranking' | 'signIn'; icon: TabIcon; href?: '/connexion' };
 
 type Layout = { left: Tab[]; center: Tab; right: Tab[] };
 
-/** Joueur : Tournois et Calendrier à gauche, Classement au centre (bouton surélevé), Profil à droite. */
+/**
+ * Joueur : Tournois à gauche, Classement au centre (bouton surélevé), Calendrier à droite.
+ * Le Profil s'ouvre depuis l'avatar en haut à droite de l'onglet Tournois.
+ */
 const PLAYER: Layout = {
-  left: [
-    { name: 'accueil', label: 'tournaments', icon: CupIcon },
-    { name: 'calendrier', label: 'calendar', icon: CalendarIcon },
-  ],
+  left: [{ name: 'accueil', label: 'tournaments', icon: CupIcon }],
   center: { name: 'classement', label: 'ranking', icon: PodiumIcon },
-  right: [{ name: 'profil', label: 'profile', icon: UserIcon }],
+  right: [{ name: 'calendrier', label: 'calendar', icon: CalendarIcon }],
 };
 
 /** Visiteur : même barre, sans Profil ; à droite, « Se connecter » ouvre la connexion. */
