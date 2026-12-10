@@ -1,15 +1,21 @@
 import type { BottomTabBarProps } from 'expo-router/js-tabs';
-import { useRouter } from 'expo-router';
+import { useRouter, type Href } from 'expo-router';
 import type { ComponentType } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import { useTranslations } from 'use-intl';
 
-import { CalendarIcon, CupIcon, LogInIcon, PodiumIcon } from '@/components/icons';
+import { CalendarIcon, CupIcon, LogInIcon, PlusIcon, PodiumIcon, TeamIcon } from '@/components/icons';
 import { createThemedStyles, fontFamily, useTheme } from '@/theme';
 
 type TabIcon = ComponentType<{ size?: number; color: string }>;
 
-type Tab = { name: string; label: 'tournaments' | 'calendar' | 'ranking' | 'signIn'; icon: TabIcon; href?: '/connexion' };
+type Tab = {
+  name: string;
+  label: 'tournaments' | 'calendar' | 'ranking' | 'signIn' | 'myTournaments' | 'newTournament' | 'myClub';
+  icon: TabIcon;
+  /** Ouvre un écran hors de la barre (connexion, création de tournoi) au lieu d'un onglet. */
+  href?: Href;
+};
 
 type Layout = { left: Tab[]; center: Tab; right: Tab[] };
 
@@ -33,14 +39,30 @@ const VISITOR: Layout = {
   right: [{ name: 'connexion', label: 'signIn', icon: LogInIcon, href: '/connexion' }],
 };
 
+/** Club : Mes tournois à gauche, « + » au centre (création d'un tournoi du club), Mon club à droite. */
+const CLUB: Layout = {
+  left: [{ name: 'tournois', label: 'myTournaments', icon: CupIcon }],
+  center: { name: 'nouveau', label: 'newTournament', icon: PlusIcon, href: '/nouveau-tournoi?espace=club' },
+  right: [{ name: 'mon-club', label: 'myClub', icon: TeamIcon }],
+};
+
+const LAYOUTS = { player: PLAYER, visitor: VISITOR, club: CLUB };
+
 /** Barre d'onglets du bas (thème Night Court). */
-export function TabBar({ state, emitter, navigateToTab, insets, visitor = false }: BottomTabBarProps & { visitor?: boolean }) {
+export function TabBar({
+  state,
+  emitter,
+  navigateToTab,
+  insets,
+  variant = 'player',
+}: BottomTabBarProps & { variant?: keyof typeof LAYOUTS }) {
   const styles = useStyles();
   const { colors } = useTheme();
   const t = useTranslations('mobile.tabs');
   const router = useRouter();
   const focusedName = state.routes[state.index]?.name;
-  const { left: LEFT, center: CENTER, right: RIGHT } = visitor ? VISITOR : PLAYER;
+  const { left: LEFT, center: CENTER, right: RIGHT } = LAYOUTS[variant];
+  const CenterIcon = CENTER.icon;
 
   const press = (tab: Tab) => {
     if (tab.href) {
@@ -82,13 +104,13 @@ export function TabBar({ state, emitter, navigateToTab, insets, visitor = false 
       style={[styles.bar, { paddingBottom: Math.max(insets.bottom, 12) + 4 }]}>
       <View style={styles.side}>{LEFT.map(item)}</View>
       <Pressable
-        role="tab"
-        aria-selected={centerFocused}
+        role={CENTER.href ? 'button' : 'tab'}
+        aria-selected={CENTER.href ? undefined : centerFocused}
         accessibilityLabel={t(CENTER.label)}
         onPress={() => press(CENTER)}
         style={({ pressed }) => [styles.center, pressed && styles.pressed]}>
         <View style={[styles.centerButton, { backgroundColor: colors.accent }, !centerFocused && styles.centerIdle]}>
-          <PodiumIcon size={28} color={colors.onAccent} />
+          <CenterIcon size={28} color={colors.onAccent} />
         </View>
         <Text style={[styles.label, { color: centerFocused ? colors.accent : colors.textMuted }]} numberOfLines={1}>
           {t(CENTER.label)}

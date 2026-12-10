@@ -169,7 +169,7 @@ function MatchHistory({ userId }: { userId: string | null }) {
               </Pressable>
             );
           })}
-          {items.length > HISTORY_PREVIEW && (
+          {HISTORY_PREVIEW < items.length && (
             <Pressable accessibilityRole="button" onPress={() => setAll((v) => !v)} hitSlop={6}>
               <Text style={styles.more}>{all ? t('historyLess') : t('historyAll', { count: items.length })}</Text>
             </Pressable>

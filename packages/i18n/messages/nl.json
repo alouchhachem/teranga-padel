@@ -1292,7 +1292,10 @@
       "tournaments": "Toernooien",
       "ranking": "Ranglijst",
       "calendar": "Kalender",
-      "signIn": "Inloggen"
+      "signIn": "Inloggen",
+      "myTournaments": "Mijn toernooien",
+      "newTournament": "Maken",
+      "myClub": "Mijn club"
     },
     "alerts": {
       "title": "Meldingen",
@@ -1421,6 +1424,38 @@
       "official": "OFFICIEEL ASPS",
       "places": "{count, plural, =0 {Vol} one {# plaats} other {# plaatsen}}",
       "placesTitle": "Beschikbare plaatsen"
+    },
+    "club": {
+      "space": "Club",
+      "tournamentsTitle": "Mijn toernooien",
+      "manage": "Toernooi beheren",
+      "draft": "Concept",
+      "noDraws": "Nog geen tabel",
+      "empty": "Je club heeft nog geen toernooi. Maak het eerste: het verschijnt hier, klaar om te beheren.",
+      "createFirst": "Toernooi maken",
+      "create": "+ Maken",
+      "current": "{count, plural, =0 {Lopend en gepland} one {Lopend en gepland (#)} other {Lopend en gepland (#)}}",
+      "currentEmpty": "Geen lopend of gepland toernooi.",
+      "past": "{count, plural, one {Afgelopen (#)} other {Afgelopen (#)}}",
+      "roleManager": "Beheerder",
+      "roleStaff": "Team",
+      "statTournaments": "{count, plural, one {toernooi} other {toernooien}}",
+      "statOfficial": "{count, plural, one {officieel ASPS} other {officieel ASPS}}",
+      "statMembers": "{count, plural, one {lid} other {leden}}",
+      "infoTitle": "Gegevens",
+      "editTitle": "Club bewerken",
+      "name": "Clubnaam",
+      "city": "Stad",
+      "address": "Adres",
+      "phone": "Telefoon",
+      "email": "E-mail",
+      "description": "Over de club",
+      "notSet": "Niet ingevuld",
+      "membersTitle": "Leden",
+      "you": "jij",
+      "playerSpace": "Spelersruimte",
+      "playerSpaceHint": "Ranking, kalender en gevolgde toernooien",
+      "openSpace": "Clubruimte"
     }
   },
   "core": {

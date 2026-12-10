@@ -26,3 +26,4 @@ export * from "./queries/payment-reminders";
 export * from "./queries/payment-receipts";
 export * from "./queries/sponsors";
 export * from "./queries/ranking";
+export * from "./queries/clubs";

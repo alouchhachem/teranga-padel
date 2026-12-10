@@ -14,9 +14,9 @@ import {
   type SportId,
   type Visibility,
 } from '@tournois/core';
-import { createTournament, getDataErrorMessage } from '@tournois/supabase';
-import { useRouter } from 'expo-router';
-import { useState } from 'react';
+import { assignTournamentClub, createTournament, getDataErrorMessage } from '@tournois/supabase';
+import { useLocalSearchParams, useRouter } from 'expo-router';
+import { useEffect, useRef, useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import { useTranslations } from 'use-intl';
 
@@ -27,6 +27,7 @@ import { CourtsEditor } from '@/components/tournament/courts-editor';
 import { DateField, TimeField } from '@/components/tournament/date-fields';
 import { Card, Chip, ErrorText, InfoBox, Muted, Screen, ScreenHeader, Strong } from '@/components/tournament/ui';
 import { useDisplayName } from '@/lib/auth';
+import { useMyClubs } from '@/lib/club';
 import { useCoreI18n } from '@/lib/i18n';
 import { supabase } from '@/lib/supabase';
 import { createThemedStyles, fontFamily, useTheme } from '@/theme';
@@ -59,6 +60,19 @@ export default function NewTournamentScreen() {
   const [serverError, setServerError] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
 
+  // Depuis l'espace club (bouton « + ») : le tournoi est rattaché au club, organisateur et lieu préremplis.
+  const fromClub = useLocalSearchParams<{ espace?: string }>().espace === 'club';
+  const { club } = useMyClubs();
+  const prefilled = useRef(false);
+  useEffect(() => {
+    if (!fromClub || !club || prefilled.current) return;
+    prefilled.current = true;
+    setOrganizerName((v) => v || club.name);
+    setVenue((v) => v || club.name);
+    setCity((v) => v || (club.city ?? ''));
+  }, [fromClub, club]);
+  const home = fromClub ? '/club/tournois' : '/accueil';
+
   const values = { name, sport, organizerName, startsOn, endsOn, venue, city, courts, firstMatch, lastMatch, visibility };
 
   const next = () => {
@@ -88,6 +102,8 @@ export default function NewTournamentScreen() {
     setSaving(true);
     try {
       const id = await createTournament(supabase, r.data);
+      // Rattachement au club : en cas d'échec, le tournoi reste créé (pas de doublon en réessayant).
+      if (fromClub && club) await assignTournamentClub(supabase, id, club.id).catch(() => undefined);
       router.replace({ pathname: '/tournoi/[id]', params: { id } });
     } catch (error) {
       setServerError(getDataErrorMessage(error));
@@ -121,7 +137,7 @@ export default function NewTournamentScreen() {
     <Screen footer={footer}>
       {step < 4 ? (
         <>
-          <ScreenHeader icon="close" fallback="/accueil" kicker={t('step', { step, total: 3 })} plainKicker title={title} />
+          <ScreenHeader icon="close" fallback={home} kicker={t('step', { step, total: 3 })} plainKicker title={title} />
           <View style={styles.progress} aria-hidden>
             {[1, 2, 3].map((i) => (
               <View key={i} style={[styles.progressPart, i <= step && styles.progressDone]} />

@@ -7,8 +7,9 @@ import { useLocale, useTranslations } from 'use-intl';
 import { useScreenTopPadding } from '@/components/auth-screen';
 import { Button } from '@/components/button';
 import { ProfilePlayerCard } from '@/components/profile-player-card';
-import { ChevronRightIcon, PaletteIcon, PenIcon, TeamIcon } from '@/components/icons';
+import { ChevronRightIcon, CupIcon, PaletteIcon, PenIcon, TeamIcon } from '@/components/icons';
 import { useAuth } from '@/lib/auth';
+import { useMyClubs, useSpacePreference } from '@/lib/club';
 import { createThemedStyles, fontFamily, useTheme } from '@/theme';
 
 /** Profil : carte joueur (nom officiel, photo, classement ASPS), e-mail, liens (Apparence, Notifications…), suppression du compte et déconnexion. */
@@ -27,6 +28,13 @@ export default function ProfileScreen() {
   const paddingTop = useScreenTopPadding();
   const { signOut, demo } = useAuth();
   const [signingOut, setSigningOut] = useState(false);
+  const { club } = useMyClubs();
+  const { choose } = useSpacePreference();
+  const clubT = useTranslations('mobile.club');
+  const openClubSpace = async () => {
+    await choose('club');
+    router.replace('/club/tournois');
+  };
 
   async function handleSignOut() {
     setSigningOut(true);
@@ -41,6 +49,20 @@ export default function ProfileScreen() {
       </Text>
 
       <ProfilePlayerCard />
+
+      {club && (
+        <Pressable
+          accessibilityRole="link"
+          onPress={openClubSpace}
+          style={({ pressed }) => [styles.row, styles.clubRow, { borderColor: colors.accent }, pressed && styles.pressed]}>
+          <CupIcon color={colors.accent} />
+          <View style={styles.rowText}>
+            <Text style={styles.rowTitle}>{clubT('openSpace')}</Text>
+            <Text style={styles.rowSubtitle}>{club.name}</Text>
+          </View>
+          <ChevronRightIcon color={colors.textMuted} />
+        </Pressable>
+      )}
 
       <Pressable
         accessibilityRole="link"
@@ -165,6 +187,7 @@ const useStyles = createThemedStyles((colors) => ({
     backgroundColor: colors.card,
   },
   pressed: { opacity: 0.8 },
+  clubRow: { borderWidth: 1 },
   rowText: { flex: 1, gap: 2 },
   emoji: { width: 22, fontSize: 18, textAlign: 'center' },
   rowTitle: { fontFamily: fontFamily.bodySemiBold, fontSize: 16, color: colors.text },

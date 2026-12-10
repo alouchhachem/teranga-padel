@@ -162,23 +162,35 @@ export type Database = {
       }
       clubs: {
         Row: {
+          address: string | null
           city: string
           created_at: string
+          description: string | null
+          email: string | null
           id: string
           name: string
+          phone: string | null
         }
         ComputedFields: never
         Insert: {
+          address?: string | null
           city?: string
           created_at?: string
+          description?: string | null
+          email?: string | null
           id?: string
           name: string
+          phone?: string | null
         }
         Update: {
+          address?: string | null
           city?: string
           created_at?: string
+          description?: string | null
+          email?: string | null
           id?: string
           name?: string
+          phone?: string | null
         }
         Relationships: []
       }
@@ -2490,6 +2502,10 @@ export type Database = {
         }
         Returns: number
       }
+      assign_tournament_club: {
+        Args: { p_club: string; p_tournament: string }
+        Returns: undefined
+      }
       call_match: { Args: { p_match_id: string }; Returns: Json }
       can_delete_tournament_photo: {
         Args: { p_name: string }
@@ -2540,6 +2556,33 @@ export type Database = {
       }
       clear_draw_generation: { Args: { p_draw_id: string }; Returns: undefined }
       clear_match_result: { Args: { p_match_id: string }; Returns: undefined }
+      club_member_list: {
+        Args: { p_club: string }
+        Returns: {
+          display_name: string
+          is_me: boolean
+          role: Database["public"]["Enums"]["club_role"]
+          user_id: string
+        }[]
+      }
+      club_tournaments: {
+        Args: { p_club: string }
+        Returns: {
+          city: string
+          draws: Json
+          ends_on: string
+          id: string
+          media: Json
+          name: string
+          official: boolean
+          public_slug: string
+          registration_status: string
+          starts_on: string
+          status: Database["public"]["Enums"]["tournament_status"]
+          team_count: number
+          venue: string
+        }[]
+      }
       compute_ranking: {
         Args: {
           p_as_of: string
@@ -2815,6 +2858,22 @@ export type Database = {
         Returns: Record<string, unknown>
       }
       match_score_winner: { Args: { p_score: Json }; Returns: string }
+      my_clubs: {
+        Args: Record<PropertyKey, never>
+        Returns: {
+          address: string
+          city: string
+          description: string
+          email: string
+          id: string
+          member_count: number
+          name: string
+          official_count: number
+          phone: string
+          role: Database["public"]["Enums"]["club_role"]
+          tournament_count: number
+        }[]
+      }
       my_followed_tournaments: {
         Args: Record<PropertyKey, never>
         Returns: Json
@@ -3258,6 +3317,18 @@ export type Database = {
         Returns: string
       }
       unregister_push_token: { Args: { p_token: string }; Returns: undefined }
+      update_club: {
+        Args: {
+          p_address: string
+          p_city: string
+          p_club: string
+          p_description: string
+          p_email: string
+          p_name: string
+          p_phone: string
+        }
+        Returns: undefined
+      }
       update_payment: {
         Args: {
           p_amount: number

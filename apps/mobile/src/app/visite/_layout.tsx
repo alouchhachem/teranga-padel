@@ -10,7 +10,7 @@ export default function VisitorTabsLayout() {
   const t = useTranslations('mobile.tabs');
   return (
     <Tabs
-      tabBar={(props) => <TabBar {...props} visitor />}
+      tabBar={(props) => <TabBar {...props} variant="visitor" />}
       screenOptions={{ headerShown: false, sceneStyle: { backgroundColor: colors.background } }}>
       <Tabs.Screen name="tournois" options={{ title: t('tournaments') }} />
       <Tabs.Screen name="calendrier" options={{ title: t('calendar') }} />

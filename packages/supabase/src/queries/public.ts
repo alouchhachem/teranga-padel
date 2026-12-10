@@ -239,11 +239,11 @@ export type DrawPlaces = {
   open: boolean;
 };
 
-function registrationStatusOf(value: unknown): RegistrationStatus {
+export function registrationStatusOf(value: unknown): RegistrationStatus {
   return value === "open" || value === "closed_final" ? value : "closed";
 }
 
-function drawPlacesOf(value: unknown): DrawPlaces[] {
+export function drawPlacesOf(value: unknown): DrawPlaces[] {
   return (Array.isArray(value) ? (value as Record<string, unknown>[]) : []).map((d) => ({
     id: String(d.id),
     name: String(d.name ?? ""),

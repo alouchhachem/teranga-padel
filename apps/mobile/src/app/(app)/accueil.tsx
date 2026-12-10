@@ -1,4 +1,4 @@
-import { useFocusEffect, useRouter, type Href } from 'expo-router';
+import { Redirect, useFocusEffect, useRouter, type Href } from 'expo-router';
 import { useCallback } from 'react';
 import { ScrollView, Text, View } from 'react-native';
 import { useTranslations } from 'use-intl';
@@ -17,6 +17,7 @@ import {
 import { FeaturedTournaments } from '@/components/featured-tournaments';
 import { LoadState } from '@/components/tournament/ui';
 import { useAuth, useDisplayName } from '@/lib/auth';
+import { useMyClubs, useSpacePreference } from '@/lib/club';
 import { useCoreI18n } from '@/lib/i18n';
 import { takePendingPath } from '@/lib/public';
 import { useDashboardData } from '@/lib/tournaments';
@@ -34,6 +35,9 @@ export default function DashboardScreen() {
   const i18n = useCoreI18n();
   const { live, followed, followedCount, loading, error, reload } = useDashboardData(session?.user.id ?? null, i18n);
   const isNew = !loading && !error && !live && followed.length === 0;
+  // Compte de club : l'accueil est « Mes tournois » du club, sauf s'il a choisi l'espace joueur.
+  const { space } = useSpacePreference();
+  const { clubs, loading: clubsLoading } = useMyClubs();
   // Page publique d'un tournoi suivi ; « Tout voir » : la recherche (tournois suivis marqués).
   const openFollowed = (slug: string) => router.push({ pathname: '/t/[slug]', params: { slug } });
   const openSearch = () => router.push('/recherche');
@@ -44,6 +48,9 @@ export default function DashboardScreen() {
       if (pending) router.push(pending as Href);
     }, [router]),
   );
+
+  if (space === 'club' && clubs.length !== 0) return <Redirect href="/club/tournois" />;
+  if (space === null || (clubsLoading && clubs.length === 0)) return <View style={styles.root} />;
 
   return (
     <ScrollView style={styles.root} contentContainerStyle={[styles.content, { paddingTop }]}>

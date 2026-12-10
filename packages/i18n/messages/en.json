@@ -1292,7 +1292,10 @@
       "tournaments": "Tournaments",
       "ranking": "Ranking",
       "calendar": "Calendar",
-      "signIn": "Sign in"
+      "signIn": "Sign in",
+      "myTournaments": "My tournaments",
+      "newTournament": "Create",
+      "myClub": "My club"
     },
     "alerts": {
       "title": "Alerts",
@@ -1421,6 +1424,38 @@
       "official": "OFFICIAL ASPS",
       "places": "{count, plural, =0 {Full} one {# spot} other {# spots}}",
       "placesTitle": "Spots available"
+    },
+    "club": {
+      "space": "Club",
+      "tournamentsTitle": "My tournaments",
+      "manage": "Manage the tournament",
+      "draft": "Draft",
+      "noDraws": "No draw yet",
+      "empty": "Your club has no tournament yet. Create the first one: it will show up here, ready to manage.",
+      "createFirst": "Create a tournament",
+      "create": "+ Create",
+      "current": "{count, plural, =0 {Ongoing and upcoming} one {Ongoing and upcoming (#)} other {Ongoing and upcoming (#)}}",
+      "currentEmpty": "No ongoing or upcoming tournament.",
+      "past": "{count, plural, one {Finished (#)} other {Finished (#)}}",
+      "roleManager": "Manager",
+      "roleStaff": "Staff",
+      "statTournaments": "{count, plural, one {tournament} other {tournaments}}",
+      "statOfficial": "{count, plural, one {ASPS official} other {ASPS official}}",
+      "statMembers": "{count, plural, one {member} other {members}}",
+      "infoTitle": "Details",
+      "editTitle": "Edit club",
+      "name": "Club name",
+      "city": "City",
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "description": "About",
+      "notSet": "Not set",
+      "membersTitle": "Members",
+      "you": "you",
+      "playerSpace": "Player space",
+      "playerSpaceHint": "Ranking, calendar and followed tournaments",
+      "openSpace": "Club space"
     }
   },
   "core": {

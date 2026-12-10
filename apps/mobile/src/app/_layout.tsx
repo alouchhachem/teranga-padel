@@ -77,6 +77,8 @@ function ThemedApp() {
 
         <Stack.Protected guard={account} redirectTo="/">
           <Stack.Screen name="(app)" />
+          {/* Espace club : Mes tournois · + · Mon club (comptes membres d'un club). */}
+          <Stack.Screen name="club" />
           <Stack.Screen name="recherche" options={{ animation: 'fade' }} />
           <Stack.Screen name="nouveau-mot-de-passe" />
           <Stack.Screen name="nouveau-tournoi" options={{ animation: 'slide_from_bottom' }} />

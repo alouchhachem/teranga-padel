@@ -1292,7 +1292,10 @@
       "tournaments": "Tournois",
       "ranking": "Classement",
       "calendar": "Calendrier",
-      "signIn": "Se connecter"
+      "signIn": "Se connecter",
+      "myTournaments": "Mes tournois",
+      "newTournament": "Créer",
+      "myClub": "Mon club"
     },
     "alerts": {
       "title": "Alertes",
@@ -1421,6 +1424,38 @@
       "official": "OFFICIEL ASPS",
       "places": "{count, plural, =0 {Complet} one {# place} other {# places}}",
       "placesTitle": "Places disponibles"
+    },
+    "club": {
+      "space": "Club",
+      "tournamentsTitle": "Mes tournois",
+      "manage": "Gérer le tournoi",
+      "draft": "Brouillon",
+      "noDraws": "Aucun tableau pour l’instant",
+      "empty": "Votre club n’a pas encore de tournoi. Créez le premier : il apparaîtra ici, prêt à être géré.",
+      "createFirst": "Créer un tournoi",
+      "create": "+ Créer",
+      "current": "{count, plural, =0 {En cours et à venir} one {En cours et à venir (#)} other {En cours et à venir (#)}}",
+      "currentEmpty": "Aucun tournoi en cours ou à venir.",
+      "past": "{count, plural, one {Terminé (#)} other {Terminés (#)}}",
+      "roleManager": "Gérant",
+      "roleStaff": "Équipe",
+      "statTournaments": "{count, plural, one {tournoi} other {tournois}}",
+      "statOfficial": "{count, plural, one {officiel ASPS} other {officiels ASPS}}",
+      "statMembers": "{count, plural, one {membre} other {membres}}",
+      "infoTitle": "Informations",
+      "editTitle": "Modifier le club",
+      "name": "Nom du club",
+      "city": "Ville",
+      "address": "Adresse",
+      "phone": "Téléphone",
+      "email": "E-mail",
+      "description": "Présentation",
+      "notSet": "Non renseigné",
+      "membersTitle": "Membres",
+      "you": "vous",
+      "playerSpace": "Espace joueur",
+      "playerSpaceHint": "Classement, calendrier et tournois suivis",
+      "openSpace": "Espace club"
     }
   },
   "core": {

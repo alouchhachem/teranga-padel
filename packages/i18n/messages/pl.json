@@ -1292,7 +1292,10 @@
       "tournaments": "Turnieje",
       "ranking": "Ranking",
       "calendar": "Kalendarz",
-      "signIn": "Zaloguj się"
+      "signIn": "Zaloguj się",
+      "myTournaments": "Moje turnieje",
+      "newTournament": "Utwórz",
+      "myClub": "Mój klub"
     },
     "alerts": {
       "title": "Powiadomienia",
@@ -1421,6 +1424,38 @@
       "official": "OFICJALNY ASPS",
       "places": "{count, plural, =0 {Brak miejsc} one {# miejsce} few {# miejsca} many {# miejsc} other {# miejsca}}",
       "placesTitle": "Wolne miejsca"
+    },
+    "club": {
+      "space": "Klub",
+      "tournamentsTitle": "Moje turnieje",
+      "manage": "Zarządzaj turniejem",
+      "draft": "Szkic",
+      "noDraws": "Brak drabinki",
+      "empty": "Twój klub nie ma jeszcze turnieju. Utwórz pierwszy: pojawi się tutaj, gotowy do zarządzania.",
+      "createFirst": "Utwórz turniej",
+      "create": "+ Utwórz",
+      "current": "{count, plural, =0 {Trwające i nadchodzące} one {Trwające i nadchodzące (#)} few {Trwające i nadchodzące (#)} many {Trwające i nadchodzące (#)} other {Trwające i nadchodzące (#)}}",
+      "currentEmpty": "Brak trwających lub nadchodzących turniejów.",
+      "past": "{count, plural, one {Zakończony (#)} few {Zakończone (#)} many {Zakończone (#)} other {Zakończone (#)}}",
+      "roleManager": "Kierownik",
+      "roleStaff": "Zespół",
+      "statTournaments": "{count, plural, one {turniej} few {turnieje} many {turniejów} other {turnieju}}",
+      "statOfficial": "{count, plural, one {oficjalny ASPS} few {oficjalne ASPS} many {oficjalnych ASPS} other {oficjalnego ASPS}}",
+      "statMembers": "{count, plural, one {członek} few {członków} many {członków} other {członka}}",
+      "infoTitle": "Informacje",
+      "editTitle": "Edytuj klub",
+      "name": "Nazwa klubu",
+      "city": "Miasto",
+      "address": "Adres",
+      "phone": "Telefon",
+      "email": "E-mail",
+      "description": "Opis",
+      "notSet": "Nie podano",
+      "membersTitle": "Członkowie",
+      "you": "ty",
+      "playerSpace": "Strefa gracza",
+      "playerSpaceHint": "Ranking, kalendarz i obserwowane turnieje",
+      "openSpace": "Strefa klubu"
     }
   },
   "core": {
