@@ -1,12 +1,12 @@
-import { BRAND_NAME, formatDateArrow } from '@tournois/core';
+import { formatDateArrow } from '@tournois/core';
 import type { ClubTournament, MyClub } from '@tournois/supabase';
 import { useRouter } from 'expo-router';
 import { Image, Pressable, Text, View } from 'react-native';
 import { useLocale, useTranslations } from 'use-intl';
 
 import { CupIcon } from '@/components/icons';
+import { BrandLogo } from '@/components/logo';
 import { OfficialBadge, PlacesChips, StatusPill } from '@/components/tournament-status';
-import { TrophyIcon } from '@/components/trophy-icon';
 import { useCoreI18n } from '@/lib/i18n';
 import { createThemedStyles, fontFamily, useTheme } from '@/theme';
 
@@ -19,12 +19,8 @@ export function ClubHeader({ club }: { club: MyClub | null }) {
   const initial = club?.name.trim().charAt(0).toLocaleUpperCase(locale) || '?';
   return (
     <View style={styles.header}>
-      <View style={styles.logo} accessibilityRole="header" accessibilityLabel="Teranga Padel">
-        <TrophyIcon size={30} />
-        <Text style={styles.logoText}>
-          {BRAND_NAME.start}
-          <Text style={styles.accentText}>{BRAND_NAME.end}</Text>
-        </Text>
+      <View style={styles.logo}>
+        <BrandLogo />
       </View>
       <View style={styles.spaceTag}>
         <Text style={styles.spaceTagText}>{t('space')}</Text>
@@ -95,8 +91,6 @@ export function ClubTournamentCard({ tournament }: { tournament: ClubTournament 
 const useStyles = createThemedStyles((colors) => ({
   header: { flexDirection: 'row', alignItems: 'center', gap: 10 },
   logo: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: 6 },
-  logoText: { fontFamily: fontFamily.display, fontSize: 22, color: colors.text },
-  accentText: { color: colors.accent },
   spaceTag: {
     paddingHorizontal: 10,
     paddingVertical: 5,

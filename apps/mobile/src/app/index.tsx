@@ -6,10 +6,9 @@ import { Pressable, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useTranslations } from 'use-intl';
 
-import { BrandTitle } from '@/components/brand-title';
 import { Button } from '@/components/button';
 import { GlowBackground } from '@/components/glow-background';
-import { TrophyIcon } from '@/components/trophy-icon';
+import { LogoFull } from '@/components/logo';
 import { takeAccountDeletedNotice } from '@/lib/account';
 import { useAuth } from '@/lib/auth';
 import { useCoreI18n } from '@/lib/i18n';
@@ -62,8 +61,7 @@ export default function WelcomeScreen() {
           </View>
         )}
         <View style={styles.hero}>
-          <TrophyIcon size={184} />
-          <BrandTitle />
+          <LogoFull width={260} />
           <Text style={styles.tagline}>{t('tagline')}</Text>
           {anonymous && access.length > 0 && (
             <View style={styles.access}>

@@ -1,11 +1,11 @@
-import { BRAND_NAME, sportLabel, withAlpha } from '@tournois/core';
+import { sportLabel, withAlpha } from '@tournois/core';
 import { useRouter, type Href } from 'expo-router';
 import type { ReactNode } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import { useLocale, useTranslations } from 'use-intl';
 
 import { BellIcon, PlusIcon, SearchIcon } from '@/components/icons';
-import { TrophyIcon } from '@/components/trophy-icon';
+import { BrandLogo } from '@/components/logo';
 import { useCoreI18n } from '@/lib/i18n';
 import type { FollowedTournament, LiveTournament, OrganizedTournament } from '@/lib/tournaments';
 import { createThemedStyles, fontFamily, useTheme } from '@/theme';
@@ -19,12 +19,8 @@ export function DashboardHeader({ displayName }: { displayName: string }) {
   const initial = displayName.trim().charAt(0).toLocaleUpperCase(useLocale()) || '?';
   return (
     <View style={styles.header}>
-      <View style={styles.logo} accessibilityRole="header" accessibilityLabel="Teranga Padel">
-        <TrophyIcon size={30} />
-        <Text style={styles.logoText}>
-          {BRAND_NAME.start}
-          <Text style={styles.accentText}>{BRAND_NAME.end}</Text>
-        </Text>
+      <View style={styles.logo}>
+        <BrandLogo />
       </View>
       <Pressable
         accessibilityRole="button"
@@ -242,8 +238,6 @@ const useStyles = createThemedStyles((colors) => ({
   pressed: { opacity: 0.8 },
   header: { flexDirection: 'row', alignItems: 'center', gap: 10 },
   logo: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: 6 },
-  logoText: { fontFamily: fontFamily.display, fontSize: 22, color: colors.text },
-  accentText: { color: colors.accent },
   roundButton: {
     width: 44,
     height: 44,

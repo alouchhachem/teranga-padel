@@ -1,9 +1,20 @@
-import { logoMark, type Scene, type SceneNode, type ShareFont } from '@tournois/core';
+import { type Scene, type SceneNode, type ShareFont } from '@tournois/core';
 import type { ComponentRef, Ref } from 'react';
 import { Image, Text, View, type TextStyle } from 'react-native';
-import Svg, { Defs, LinearGradient, Path, RadialGradient, Rect, Stop } from 'react-native-svg';
+import Svg, { Defs, LinearGradient, RadialGradient, Rect, Stop } from 'react-native-svg';
 
 import { fontFamily } from '@/theme';
+
+const LOGO_WHITE = require('../../../assets/images/logo-mark-white.png');
+const LOGO_GREEN = require('../../../assets/images/logo-mark-green.png');
+
+/** Couleur claire (luminance > 0,5) : le logo blanc s'y voit, sinon le vert. */
+function isLight(hex: string) {
+  const m = /^#?([0-9a-f]{6})/i.exec(hex);
+  if (!m) return true;
+  const n = parseInt(m[1], 16);
+  return (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255 > 0.5;
+}
 
 /*
  * Rendu React Native d'une scène de visuel (`shareScene`, @tournois/core) : mêmes positions et tailles que
@@ -118,15 +129,13 @@ function Node({ node, index, scene, s, photoUri }: { node: SceneNode; index: num
         </View>
       );
     case 'logo':
+      // Nouveau logo (image) : blanc si le texte du visuel est clair, vert sinon ; centré dans le carré prévu.
       return (
-        <Svg style={{ position: 'absolute', left: node.x * s, top: node.y * s }} width={node.size * s} height={node.size * s} viewBox={logoMark.viewBox}>
-          {logoMark.accent.map((d) => (
-            <Path key={d} d={d} fill={node.accent} />
-          ))}
-          {logoMark.ink.map((d) => (
-            <Path key={d} d={d} fill={node.ink} />
-          ))}
-        </Svg>
+        <Image
+          source={isLight(node.ink) ? LOGO_WHITE : LOGO_GREEN}
+          resizeMode="contain"
+          style={{ position: 'absolute', left: node.x * s, top: node.y * s, width: node.size * s, height: node.size * s }}
+        />
       );
     case 'image':
       // Logo du tournoi ou d'un sponsor (image publique), contenu dans le rectangle.

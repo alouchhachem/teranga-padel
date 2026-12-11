@@ -1,6 +1,5 @@
 import {
   withLiveStatuses,
-  BRAND_NAME,
   canShareMatch,
   canSharePalmares,
   formatDateArrow,
@@ -26,6 +25,7 @@ import { useTranslations } from 'use-intl';
 import { useScreenTopPadding } from '@/components/auth-screen';
 import { PublicAnnouncements } from '@/components/calls/public-announcements';
 import { ChevronLeftIcon, ShareIcon } from '@/components/icons';
+import { BrandLogo } from '@/components/logo';
 import { GallerySection } from '@/components/public/gallery-section';
 import { PredictionsSection } from '@/components/public/predictions-section';
 import { DrawsSection, InfosSection, ProgrammeSection, TeamsSection, shortDay, type ShareOpener } from '@/components/public/public-sections';
@@ -33,7 +33,6 @@ import { LoadState } from '@/components/tournament/ui';
 import { PresentedBy } from '@/components/sponsors/public-partners';
 import { TournamentLogo } from '@/components/tournament-logo';
 import { OfficialBadge, PlacesChips, StatusPill } from '@/components/tournament-status';
-import { TrophyIcon } from '@/components/trophy-icon';
 import { LiveScoresContext } from '@/components/live/live-context';
 import { useAuth } from '@/lib/auth';
 import { useLiveScores } from '@/lib/live';
@@ -79,12 +78,8 @@ function TopBar({ onShare }: { onShare?: () => void }) {
         style={({ pressed }) => [styles.round, pressed && styles.pressed]}>
         <ChevronLeftIcon color={colors.text} />
       </Pressable>
-      <View style={styles.logo} accessibilityLabel="Teranga Padel">
-        <TrophyIcon size={20} />
-        <Text style={styles.logoText}>
-          {BRAND_NAME.start}
-          <Text style={styles.accent}>{BRAND_NAME.end}</Text>
-        </Text>
+      <View style={styles.logo}>
+        <BrandLogo markHeight={20} fontSize={15} />
       </View>
       {onShare ? (
         <Pressable accessibilityRole="button" accessibilityLabel={t('shareTitle')} onPress={onShare} style={({ pressed }) => [styles.round, pressed && styles.pressed]}>
@@ -432,8 +427,6 @@ const useStyles = createThemedStyles((c) => ({
   round: { width: 44, height: 44, borderRadius: 22, borderWidth: 1, borderColor: c.fieldBorder, backgroundColor: c.card, alignItems: 'center', justifyContent: 'center' },
   roundPlaceholder: { width: 44, height: 44 },
   logo: { flex: 1, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 5 },
-  logoText: { fontFamily: fontFamily.display, fontSize: 16, color: c.text },
-  accent: { color: c.accent },
   places: { gap: 6 },
   placesTitle: { fontFamily: fontFamily.bodySemiBold, fontSize: 12, color: c.textMuted, textTransform: 'uppercase', letterSpacing: 0.6 },
   poster: { width: '100%', maxWidth: 520, alignSelf: 'center', borderRadius: 20, overflow: 'hidden', backgroundColor: c.card },
